@@ -1382,3 +1382,24 @@ ts_utc,name,status,bytes,content_type,sha256_12,archived,data_links,error
 2026-11-27T19:56:29Z,ctgov_ai_count,200,14551,application/json,9ff5b94f82af,True,,
 2026-11-27T19:56:29Z,openfda_enforcement_sample,200,1840,application/json,b84770f514a4,unchanged,,
 2026-11-27T19:56:29Z,fda_ai_devices_page,200,416694,text/html,49d6048319a7,False,,
+2026-11-28T18:55:59Z,dpd_brand_advil,200,12735,application/json,05ba7e6e6538,unchanged,,
+2026-11-28T18:55:59Z,dpd_ingredient_acetaminophen,200,177000,application/json,bae827cce538,True,,
+2026-11-28T18:55:59Z,hc_recalls_opendata,200,15916646,application/json,11e40ed6f619,True,,
+2026-11-28T18:55:59Z,phac_wastewater_aggregate,0,0,,,False,,URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-11-28T18:55:59Z,phac_wastewater_covid_trend,0,0,,,False,,URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-11-28T18:55:59Z,phac_wastewater_page,0,0,,,False,,URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-11-28T18:55:59Z,aqhi_calgary_bbox,200,58307,application/json,e069fed38ae6,True,,
+2026-11-28T18:55:59Z,qc_er_dataset_meta,200,11402,application/json,a80c9a6e7229,unchanged,,
+2026-11-28T18:55:59Z,qc_er_resource_page,200,39566,text/html,1bb9940b1475,False,https://www.msss.gouv.qc.ca/professionnels/statistiques/documents/urgences/Releve_horaire_urgences_7jours.csv,
+2026-11-28T18:55:59Z,qc_er_hourly_7day,403,0,text/html,,False,,HTTP 403: <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> </body> </html>
+2026-11-28T18:55:59Z,qc_er_hourly_7day_headcount,403,0,text/html,,False,,HTTP 403: <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> </body> </html>
+2026-11-28T18:55:59Z,cdc_nhsn_admissions_meta,200,43833,application/json,9378a6a258c4,True,,
+2026-11-28T18:55:59Z,cdc_nhsn_admissions_sample,200,2948,application/json,196a0f97c075,unchanged,,
+2026-11-28T18:55:59Z,cdc_wastewater_fluA_sample,200,5654,application/json,1ce531758bcb,unchanged,,
+2026-11-28T18:55:59Z,cdc_wastewater_covid_sample,200,6197,application/json,71b3a4ecacfd,unchanged,,
+2026-11-28T18:55:59Z,cdc_wastewater_rsv_sample,200,5726,application/json,bfda2543b400,unchanged,,
+2026-11-28T18:55:59Z,phac_resp_surveillance_page,0,0,,,False,,URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-11-28T18:55:59Z,pubmed_ai_rct_count,200,79,application/json,ec8fccdf098b,unchanged,,
+2026-11-28T18:55:59Z,ctgov_ai_count,200,14551,application/json,9ff5b94f82af,unchanged,,
+2026-11-28T18:55:59Z,openfda_enforcement_sample,200,1840,application/json,b84770f514a4,unchanged,,
+2026-11-28T18:55:59Z,fda_ai_devices_page,200,416789,text/html,5ad76c4c0218,False,,

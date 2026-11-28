@@ -1,0 +1,15 @@
+{
+ "cik": "0000876343",
+ "exchanges": [
+  "NYSE"
+ ],
+ "fetched": "2026-11-28",
+ "files_periodic_reports": true,
+ "name": "Lineage Cell Therapeutics, Inc.",
+ "sic": "2836",
+ "sic_description": "Biological Products, (No Diagnostic Substances)",
+ "state_of_incorporation": "CA",
+ "tickers": [
+  "LCTX"
+ ]
+}

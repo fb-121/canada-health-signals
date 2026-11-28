@@ -1,4 +1,4 @@
-# HealthSignal, November 27, 2026
+# HealthSignal, November 28, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,15 +28,18 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-11-27T19:58Z; live request unproven 0 filings read, 0 unreadable; no new index to read this run, so no filing was retrieved
-- openFDA 510(k) clearances: newest source record 2026-11-13; pipeline last ran 2026-11-27T19:58Z; live request ok 23 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-06-29; pipeline last ran 2026-11-27T19:58Z; live request ok 1614 rows read from the FDA list
+- SEC Form D daily index: newest source record 2026-11-27; pipeline last ran 2026-11-28T19:02Z; live request ok 129 filings read, 0 unreadable
+- openFDA 510(k) clearances: newest source record 2026-11-13; pipeline last ran 2026-11-28T19:01Z; live request ok 22 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-06-29; pipeline last ran 2026-11-28T19:01Z; live request ok 1614 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-11-16T04:11Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-11-27T19:58Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-11-28T19:01Z. This does not show any source is reachable.
 
-## Today (0 records in 0 stories)
+## Today (1 records in 1 stories)
 
-No new records today.
+1. **Lineage Cell Therapeutics, Inc. reports $2.1M sold in a public-company private placement** (money)
+   - Lineage Cell Therapeutics, Inc. reports $2.1M sold in a public-company private placement [recent | official filing | public-company private placement | listed (NYSE: LCTX)]
+     First sale 2026-11-12, filed 2026-11-27. Sold $2.1M of $26.6M offering to 5 investors. Securities: equity. Ownership: listed (NYSE: LCTX).
+     Dates: event 2026-11-12, filed 2026-11-27, detected 2026-11-28. Record Form D 0001193125-26-480345: https://www.sec.gov/Archives/edgar/data/876343/000119312526480345/0001193125-26-480345-index.htm
 
 ## Open data-quality issues
 
@@ -78,20 +81,9 @@ No new records today.
 - Matchpoint Therapeutics Inc. reports $68.4M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1950915/000195091526000002/0001950915-26-000002-index.htm
 - Klothea Bio, Inc. amended its offering: $8.6M sold (other securities) (money): https://www.sec.gov/Archives/edgar/data/2042705/000204270526000007/0002042705-26-000007-index.htm
 
-### 2026-11-20
-- Laza Medical, Inc. reports $70.5M sold in a mixed equity and debt (money): https://www.sec.gov/Archives/edgar/data/2003996/000090514826005062/0000905148-26-005062-index.htm
-- Spencer Investco, Inc. reports $10.0M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2159762/000215976226000001/0002159762-26-000001-index.htm
-- Mosaic Biosciences, Inc. reports $3.0M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1526054/000152605426000004/0001526054-26-000004-index.htm
-- Pathos AI, Inc. reports $237.5M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1967854/000196785426000002/0001967854-26-000002-index.htm
-- INFLAMMATIX, INC. reports $47.4M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/1801477/000123191926001616/0001231919-26-001616-index.htm
-- Stereotaxis, Inc. reports $12.0M sold in a public-company private placement (money): https://www.sec.gov/Archives/edgar/data/1289340/000095013826000035/0000950138-26-000035-index.htm
-- Anuncia Medical, Inc. amended its offering: $16.2M sold (other securities) (money): https://www.sec.gov/Archives/edgar/data/1889938/000188993826000002/0001889938-26-000002-index.htm
-- RxWare, Inc. amended its offering: $6.3M sold (other securities) (money): https://www.sec.gov/Archives/edgar/data/1790134/000179013426000002/0001790134-26-000002-index.htm
-- BFKW, LLC amended its offering: $2.6M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/1579495/000157949526000003/0001579495-26-000003-index.htm
-
 
 ## Data quality
 
-1 of 1 checks passed.
+7 of 7 checks passed.
 
-Build: content id 402e6800b4, schema 2, generated 2026-11-27T19:58Z, workflow commit 2e24ec6. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id e785e104e6, schema 2, generated 2026-11-28T19:02Z, workflow commit 9d19df9. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.

@@ -1,0 +1,42 @@
+[
+ {
+  "schema": 2,
+  "section": "money",
+  "headline": "Lineage Cell Therapeutics, Inc. reports $2.1M sold in a public-company private placement",
+  "detail": "First sale 2026-11-12, filed 2026-11-27. Sold $2.1M of $26.6M offering to 5 investors. Securities: equity. Ownership: listed (NYSE: LCTX).",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/876343/000119312526480345/0001193125-26-480345-index.htm",
+  "event_date": "2026-11-12",
+  "key": "formd:0001193125-26-480345",
+  "filing_date": "2026-11-27",
+  "signed_date": null,
+  "published_date": "2026-11-27",
+  "first_detected": "2026-11-28",
+  "briefing_date": "2026-11-28",
+  "why": null,
+  "watch": null,
+  "company_id": "cik:0000876343",
+  "company": "Lineage Cell Therapeutics, Inc.",
+  "category": "public-company private placement",
+  "ownership": "listed (NYSE: LCTX)",
+  "kind": "new offering",
+  "amount": 2140260.0,
+  "offering": 26555869.0,
+  "remaining": 24415609.0,
+  "investors": 5.0,
+  "industry": "Biotechnology",
+  "security_types": [
+   "equity"
+  ],
+  "late_days": 0,
+  "deadline": "2026-11-27",
+  "entity_type": "Corporation",
+  "jurisdiction": "CALIFORNIA",
+  "state": "CALIFORNIA",
+  "previous_accession": null,
+  "source": "SEC Form D",
+  "form": "D",
+  "accession": "0001193125-26-480345",
+  "evidence": "official filing",
+  "recency": "recent"
+ }
+]
