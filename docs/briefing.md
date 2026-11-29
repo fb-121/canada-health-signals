@@ -1,4 +1,4 @@
-# HealthSignal, November 28, 2026
+# HealthSignal, November 29, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,18 +28,15 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record 2026-11-27; pipeline last ran 2026-11-28T19:02Z; live request ok 129 filings read, 0 unreadable
-- openFDA 510(k) clearances: newest source record 2026-11-13; pipeline last ran 2026-11-28T19:01Z; live request ok 22 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-06-29; pipeline last ran 2026-11-28T19:01Z; live request ok 1614 rows read from the FDA list
+- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-11-29T19:15Z; live request unproven 0 filings read, 0 unreadable; no new index to read this run, so no filing was retrieved
+- openFDA 510(k) clearances: newest source record 2026-11-13; pipeline last ran 2026-11-29T19:15Z; live request ok 21 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-06-29; pipeline last ran 2026-11-29T19:15Z; live request ok 1614 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-11-16T04:11Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-11-28T19:01Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-11-29T19:15Z. This does not show any source is reachable.
 
-## Today (1 records in 1 stories)
+## Today (0 records in 0 stories)
 
-1. **Lineage Cell Therapeutics, Inc. reports $2.1M sold in a public-company private placement** (money)
-   - Lineage Cell Therapeutics, Inc. reports $2.1M sold in a public-company private placement [recent | official filing | public-company private placement | listed (NYSE: LCTX)]
-     First sale 2026-11-12, filed 2026-11-27. Sold $2.1M of $26.6M offering to 5 investors. Securities: equity. Ownership: listed (NYSE: LCTX).
-     Dates: event 2026-11-12, filed 2026-11-27, detected 2026-11-28. Record Form D 0001193125-26-480345: https://www.sec.gov/Archives/edgar/data/876343/000119312526480345/0001193125-26-480345-index.htm
+No new records today.
 
 ## Open data-quality issues
 
@@ -56,6 +53,9 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 - [low] Public positioning (deferred to after the pilot (decision 2026-11-16)): The site root (index.html) is the earlier Canadian wastewater page, rebuilt daily by build_site.py, and does not link to HealthSignal, which lives at /briefing.html. Left unchanged for the pilot. After 2026-11-23 the direction is HealthSignal as the main offering, with the wastewater project kept as a separate archive. The GitHub repository description was set to the HealthSignal wording on 2026-11-16.
 
 ## Past week
+
+### 2026-11-28
+- Lineage Cell Therapeutics, Inc. reports $2.1M sold in a public-company private placement (money): https://www.sec.gov/Archives/edgar/data/876343/000119312526480345/0001193125-26-480345-index.htm
 
 ### 2026-11-26
 - Bloom Surgical, Inc. reports $3.0M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2166666/000216666626000001/0002166666-26-000001-index.htm
@@ -77,13 +77,9 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 - XaTek, Inc. reports $3.5M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/2166010/000216601026000001/0002166010-26-000001-index.htm
 - Kaliber Labs Inc. reports $2.7M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2120054/000212005426000002/0002120054-26-000002-index.htm
 
-### 2026-11-21
-- Matchpoint Therapeutics Inc. reports $68.4M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1950915/000195091526000002/0001950915-26-000002-index.htm
-- Klothea Bio, Inc. amended its offering: $8.6M sold (other securities) (money): https://www.sec.gov/Archives/edgar/data/2042705/000204270526000007/0002042705-26-000007-index.htm
-
 
 ## Data quality
 
-7 of 7 checks passed.
+1 of 1 checks passed.
 
-Build: content id e785e104e6, schema 2, generated 2026-11-28T19:02Z, workflow commit 9d19df9. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id e785e104e6, schema 2, generated 2026-11-29T19:15Z, workflow commit 3e84335. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
