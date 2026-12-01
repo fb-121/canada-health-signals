@@ -97,14 +97,35 @@ ul.q{display:flex;flex-direction:column;gap:4px;list-style:disc;padding-left:18p
 </head><body style="margin:0">
 <main class="wrap">
   <header>
-    <span class="kicker">Sunday, November 29, 2026</span>
+    <span class="kicker">Tuesday, December 1, 2026</span>
     <h1>HealthSignal</h1>
     <p class="summary">North American Healthcare Technology Intelligence. US-first, Canada-aware.</p>
-    <p class="summary">Nothing new passed the filter today.</p>
+    <p class="summary">First detected today: <b>3</b> FDA clearances and <b>0</b> new financing filings. <b>2</b> records are new (event within 14 days of detection); the rest are recent or historical backfill. Analysis written for <b>0</b> stories.</p>
   </header>
   <section aria-labelledby="t-today">
     <h2 id="t-today">Today</h2>
-    <p class="empty">No new FDA AI clearances or health financings were found since the last run.</p>
+    <ol class="items"><li class="item"><h3>FDA clears qCT-CAC (Qure.ai Technologies)</h3><div class="record">
+  <div class="chips"><span class="chip sec-rules">FDA</span><span class="chip rec-new">New</span><span class="chip named">Manufacturer-reported</span></div>
+  
+  <p class="detail">Product code JAK. The device or company name says AI. Not yet checked against FDA documents.</p>
+  
+  
+  <p class="meta"><span class="id">K262558</span><span><span class="dl">Cleared</span> Nov 20, 2026</span><span><span class="dl">Received by FDA</span> Jul 24, 2026</span><span><span class="dl">Detected</span> Dec 1, 2026</span><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262558" target="_blank" rel="noopener">Official record</a></p>
+</div></li><li class="item"><h3>FDA clears Diagnocat 2D Imaging (DGNCT, LLC)</h3><div class="record">
+  <div class="chips"><span class="chip sec-rules">FDA</span><span class="chip rec-new">New</span><span class="chip inf">Inferred</span></div>
+  
+  <p class="detail">Product code QIH. Not on FDA&#x27;s AI list. Guess from product code QIH, where 89% of clearances since 2016 are AI.</p>
+  
+  
+  <p class="meta"><span class="id">K262189</span><span><span class="dl">Cleared</span> Nov 20, 2026</span><span><span class="dl">Received by FDA</span> Jun 29, 2026</span><span><span class="dl">Detected</span> Dec 1, 2026</span><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262189" target="_blank" rel="noopener">Official record</a></p>
+</div></li><li class="item"><h3>FDA clears DTX Studio Assist (Nobel Biocare AB)</h3><div class="record">
+  <div class="chips"><span class="chip sec-rules">FDA</span><span class="chip rec-recent">Recent</span><span class="chip inf">Inferred</span></div>
+  
+  <p class="detail">Product code MYN. Not on FDA&#x27;s AI list. Guess from product code MYN, where 93% of clearances since 2016 are AI.</p>
+  
+  
+  <p class="meta"><span class="id">K262589</span><span><span class="dl">Cleared</span> Nov 16, 2026</span><span><span class="dl">Received by FDA</span> Jul 27, 2026</span><span><span class="dl">Detected</span> Dec 1, 2026</span><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262589" target="_blank" rel="noopener">Official record</a></p>
+</div></li></ol>
   </section>
   
   <section aria-labelledby="t-week">
@@ -113,7 +134,7 @@ ul.q{display:flex;flex-direction:column;gap:4px;list-style:disc;padding-left:18p
   </section>
   <section aria-labelledby="t-fresh">
     <h2 id="t-fresh">Source freshness</h2>
-    <div class="scroll"><table><thead><tr><th>Source</th><th>Newest source record</th><th>Pipeline last ran</th><th>Live request</th></tr></thead><tbody><tr><td>SEC Form D daily index<br><span class="label">posted each business day</span></td><td class="">n/a</td><td class="ok">2026-11-29T19:15Z<br>0 h ago</td><td class="">unproven<br><span class="label">0 filings read, 0 unreadable; no new index to read this run, so no filing was retrieved</span></td></tr><tr><td>openFDA 510(k) clearances<br><span class="label">refreshed weekly, lags the FDA decision</span></td><td class="ok">Nov 13, 2026<br>16 days old</td><td class="ok">2026-11-29T19:15Z<br>0 h ago</td><td class="ok">ok<br><span class="label">21 clearances returned by the API</span></td></tr><tr><td>FDA AI-enabled device list<br><span class="label">FDA updates it every few months</span></td><td class="ok">Jun 29, 2026<br>153 days old</td><td class="ok">2026-11-29T19:15Z<br>0 h ago</td><td class="ok">ok<br><span class="label">1614 rows read from the FDA list</span></td></tr><tr><td>FDA 510(k) summaries<br><span class="label">read on demand</span></td><td class="">n/a</td><td class="stale">2026-11-16T04:11Z<br>327 h ago (pipeline stale)</td><td class="stale">blocked<br><span class="label">FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use</span></td></tr></tbody></table></div><p class="empty">Unit tests (fixtures, no network): 70 of 70 passed, ran 2026-11-29T19:15Z. Passing says the logic is right on those fixtures. It does not say any source is reachable: that is the Live column.</p>
+    <div class="scroll"><table><thead><tr><th>Source</th><th>Newest source record</th><th>Pipeline last ran</th><th>Live request</th></tr></thead><tbody><tr><td>SEC Form D daily index<br><span class="label">posted each business day</span></td><td class="">n/a</td><td class="ok">2026-12-01T00:05Z<br>0 h ago</td><td class="">unproven<br><span class="label">0 filings read, 0 unreadable; daily index not retrieved for 2026-11-30 (HTTP 403)</span></td></tr><tr><td>openFDA 510(k) clearances<br><span class="label">refreshed weekly, lags the FDA decision</span></td><td class="ok">Nov 20, 2026<br>11 days old</td><td class="ok">2026-12-01T00:05Z<br>0 h ago</td><td class="ok">ok<br><span class="label">26 clearances returned by the API</span></td></tr><tr><td>FDA AI-enabled device list<br><span class="label">FDA updates it every few months</span></td><td class="ok">Jun 29, 2026<br>155 days old</td><td class="ok">2026-12-01T00:05Z<br>0 h ago</td><td class="ok">ok<br><span class="label">1614 rows read from the FDA list</span></td></tr><tr><td>FDA 510(k) summaries<br><span class="label">read on demand</span></td><td class="">n/a</td><td class="stale">2026-11-16T04:11Z<br>356 h ago (pipeline stale)</td><td class="stale">blocked<br><span class="label">FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use</span></td></tr></tbody></table></div><p class="empty">Unit tests (fixtures, no network): 70 of 70 passed, ran 2026-12-01T00:05Z. Passing says the logic is right on those fixtures. It does not say any source is reachable: that is the Live column.</p>
   </section>
   <section aria-labelledby="t-issues">
     <h2 id="t-issues">Open data-quality issues</h2>
@@ -127,8 +148,8 @@ ul.q{display:flex;flex-direction:column;gap:4px;list-style:disc;padding-left:18p
     <p><b>Facts versus analysis.</b> Everything outside the shaded analysis boxes comes from an official record. Analysis boxes are interpretation, written by a reviewer, labelled with who wrote them and whether they were reviewed.</p>
     <p><b>FDA labels.</b> FDA-listed: on FDA's AI-enabled device list. Document-verified: the FDA 510(k) summary describes AI or machine learning (the summary may name a method such as computer vision). Manufacturer-reported: the device or company name claims AI, unchecked. Inferred: a guess from an AI-heavy product code. AI unknown: no evidence either way.</p>
     <p><b>Financing labels.</b> Derived from the Form D's own security-type flags and an EDGAR lookup. A listed company's private placement is not a startup round. An amendment updates an existing offering and is not a new raise. Late means more than 15 days after the first sale, adjusted for weekends only. Startups that file under Other Technology are missed.</p>
-    <p>1 of 1 data checks passed. Built 2026-11-29 19:15 UTC from public records. Each record appears once, on the day it was first detected. A record that later gains evidence is shown again under Updated records, labelled as an update.</p>
-    <p class="stamp" data-content-id="e785e104e6" data-schema="2">Build: content id e785e104e6, schema 2, 0 records today, generated 2026-11-29T19:15Z, workflow commit 3e84335. Copies fetched through a cache can be minutes behind; compare the content id. Test and live-check status: <a href="status.json">status.json</a>.</p>
+    <p>13 of 13 data checks passed. Built 2026-12-01 00:05 UTC from public records. Each record appears once, on the day it was first detected. A record that later gains evidence is shown again under Updated records, labelled as an update.</p>
+    <p class="stamp" data-content-id="b323bfe67f" data-schema="2">Build: content id b323bfe67f, schema 2, 3 records today, generated 2026-12-01T00:05Z, workflow commit b79a3e9. Copies fetched through a cache can be minutes behind; compare the content id. Test and live-check status: <a href="status.json">status.json</a>.</p>
   </section>
 </main>
 </body></html>

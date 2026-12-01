@@ -1,4 +1,4 @@
-# HealthSignal, November 29, 2026
+# HealthSignal, December 1, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,15 +28,26 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-11-29T19:15Z; live request unproven 0 filings read, 0 unreadable; no new index to read this run, so no filing was retrieved
-- openFDA 510(k) clearances: newest source record 2026-11-13; pipeline last ran 2026-11-29T19:15Z; live request ok 21 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-06-29; pipeline last ran 2026-11-29T19:15Z; live request ok 1614 rows read from the FDA list
+- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-01T00:05Z; live request unproven 0 filings read, 0 unreadable; daily index not retrieved for 2026-11-30 (HTTP 403)
+- openFDA 510(k) clearances: newest source record 2026-11-20; pipeline last ran 2026-12-01T00:05Z; live request ok 26 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-06-29; pipeline last ran 2026-12-01T00:05Z; live request ok 1614 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-11-16T04:11Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-11-29T19:15Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-01T00:05Z. This does not show any source is reachable.
 
-## Today (0 records in 0 stories)
+## Today (3 records in 3 stories)
 
-No new records today.
+1. **FDA clears qCT-CAC (Qure.ai Technologies)** (rules)
+   - FDA clears qCT-CAC (Qure.ai Technologies) [new | manufacturer_reported]
+     Product code JAK. The device or company name says AI. Not yet checked against FDA documents.
+     Dates: event 2026-11-20, filed None, detected 2026-12-01. Record K262558: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262558
+2. **FDA clears Diagnocat 2D Imaging (DGNCT, LLC)** (rules)
+   - FDA clears Diagnocat 2D Imaging (DGNCT, LLC) [new | inferred]
+     Product code QIH. Not on FDA's AI list. Guess from product code QIH, where 89% of clearances since 2016 are AI.
+     Dates: event 2026-11-20, filed None, detected 2026-12-01. Record K262189: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262189
+3. **FDA clears DTX Studio Assist (Nobel Biocare AB)** (rules)
+   - FDA clears DTX Studio Assist (Nobel Biocare AB) [recent | inferred]
+     Product code MYN. Not on FDA's AI list. Guess from product code MYN, where 93% of clearances since 2016 are AI.
+     Dates: event 2026-11-16, filed None, detected 2026-12-01. Record K262589: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262589
 
 ## Open data-quality issues
 
@@ -80,6 +91,6 @@ No new records today.
 
 ## Data quality
 
-1 of 1 checks passed.
+13 of 13 checks passed.
 
-Build: content id e785e104e6, schema 2, generated 2026-11-29T19:15Z, workflow commit 3e84335. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id b323bfe67f, schema 2, generated 2026-12-01T00:05Z, workflow commit b79a3e9. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.

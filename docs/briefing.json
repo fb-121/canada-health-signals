@@ -1,8 +1,8 @@
 {
  "title": "HealthSignal",
  "schema_version": 2,
- "generated_utc": "2026-11-29T19:15Z",
- "date": "2026-11-29",
+ "generated_utc": "2026-12-01T00:05Z",
+ "date": "2026-12-01",
  "method": {
   "what_this_is": "HealthSignal is a source-linked healthcare technology intelligence briefing for founders, operators and people interested in the future of medicine. It is designed from a Canadian perspective and is US-first: current coverage is FDA clearances of AI-enabled medical devices and private financings by healthcare companies from SEC Form D filings, both US sources. It does not yet cover Canadian regulatory or financing data. Every record links to an official source. Facts come from those records. Analysis is written by a reviewer and labelled as interpretation. Nothing here is investment or legal advice.",
   "evidence_classes": {
@@ -39,11 +39,11 @@
   ]
  },
  "build": {
-  "generated_utc": "2026-11-29T19:15Z",
+  "generated_utc": "2026-12-01T00:05Z",
   "schema_version": 2,
-  "records_today": 0,
-  "content_id": "e785e104e6",
-  "workflow_commit": "3e84335"
+  "records_today": 3,
+  "content_id": "b323bfe67f",
+  "workflow_commit": "b79a3e9"
  },
  "source_freshness": {
   "fda_510k_summaries": {
@@ -61,27 +61,27 @@
    "verdict": "access_restriction"
   },
   "fda_ai_device_list": {
-   "checked_at": "2026-11-29T19:15Z",
+   "checked_at": "2026-12-01T00:05Z",
    "devices": 1614,
    "latest_decision_date": "2026-06-29",
    "live": "ok",
    "live_detail": "1614 rows read from the FDA list"
   },
   "openfda_510k": {
-   "checked_at": "2026-11-29T19:15Z",
+   "checked_at": "2026-12-01T00:05Z",
    "errors": 0,
-   "fetched": 21,
-   "latest_decision_date": "2026-11-13",
+   "fetched": 26,
+   "latest_decision_date": "2026-11-20",
    "live": "ok",
-   "live_detail": "21 clearances returned by the API"
+   "live_detail": "26 clearances returned by the API"
   },
   "sec_form_d": {
-   "checked_at": "2026-11-29T19:15Z",
+   "checked_at": "2026-12-01T00:05Z",
    "filings_read": 0,
    "items": 0,
    "latest_index_date": null,
    "live": "unproven",
-   "live_detail": "0 filings read, 0 unreadable; no new index to read this run, so no filing was retrieved",
+   "live_detail": "0 filings read, 0 unreadable; daily index not retrieved for 2026-11-30 (HTTP 403)",
    "unreadable": 0
   }
  },
@@ -92,12 +92,12 @@
    "failures": 0,
    "errors": 0,
    "passed": 70,
-   "ran_at": "2026-11-29T19:15Z"
+   "ran_at": "2026-12-01T00:05Z"
   },
   "note": "Fixture tests use reconstructed records and no network. They do not show a source is reachable. See live in source_freshness."
  },
  "data_quality": {
-  "checks_run": 1,
+  "checks_run": 13,
   "issues": [],
   "open_issues": [
    {
@@ -191,10 +191,216 @@
   ]
  },
  "today": {
-  "count": 0,
-  "story_count": 0,
-  "stories": [],
-  "items": [],
+  "count": 3,
+  "story_count": 3,
+  "stories": [
+   {
+    "rank": 1,
+    "shown_on_page": true,
+    "company_id": "fda:qure-ai-technologies",
+    "section": "rules",
+    "headline": "FDA clears qCT-CAC (Qure.ai Technologies)",
+    "analysis": null,
+    "records": [
+     {
+      "section": "rules",
+      "headline": "FDA clears qCT-CAC (Qure.ai Technologies)",
+      "detail": "Product code JAK. The device or company name says AI. Not yet checked against FDA documents.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262558",
+      "event_date": "2026-11-20",
+      "key": "510k:K262558",
+      "filing_date": null,
+      "signed_date": null,
+      "published_date": null,
+      "first_detected": "2026-12-01",
+      "why": null,
+      "watch": null,
+      "company_id": "fda:qure-ai-technologies",
+      "company": "Qure.ai Technologies",
+      "evidence": "manufacturer_reported",
+      "record_id": "K262558",
+      "product_code": "JAK",
+      "code_ai_share": 0.349,
+      "specialty": "Radiology",
+      "received_date": "2026-07-24",
+      "review_days": 119,
+      "applicant_country": "IN",
+      "clearance_type": "Traditional",
+      "summary_available": true,
+      "source": "openFDA 510(k)",
+      "recency": "new"
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "shown_on_page": true,
+    "company_id": "fda:dgnct",
+    "section": "rules",
+    "headline": "FDA clears Diagnocat 2D Imaging (DGNCT, LLC)",
+    "analysis": null,
+    "records": [
+     {
+      "section": "rules",
+      "headline": "FDA clears Diagnocat 2D Imaging (DGNCT, LLC)",
+      "detail": "Product code QIH. Not on FDA's AI list. Guess from product code QIH, where 89% of clearances since 2016 are AI.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262189",
+      "event_date": "2026-11-20",
+      "key": "510k:K262189",
+      "filing_date": null,
+      "signed_date": null,
+      "published_date": null,
+      "first_detected": "2026-12-01",
+      "why": null,
+      "watch": null,
+      "company_id": "fda:dgnct",
+      "company": "DGNCT, LLC",
+      "evidence": "inferred",
+      "record_id": "K262189",
+      "product_code": "QIH",
+      "code_ai_share": 0.894,
+      "specialty": "Radiology",
+      "received_date": "2026-06-29",
+      "review_days": 144,
+      "applicant_country": "US",
+      "clearance_type": "Traditional",
+      "summary_available": true,
+      "source": "openFDA 510(k)",
+      "recency": "new"
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "shown_on_page": true,
+    "company_id": "fda:nobel-biocare-ab",
+    "section": "rules",
+    "headline": "FDA clears DTX Studio Assist (Nobel Biocare AB)",
+    "analysis": null,
+    "records": [
+     {
+      "section": "rules",
+      "headline": "FDA clears DTX Studio Assist (Nobel Biocare AB)",
+      "detail": "Product code MYN. Not on FDA's AI list. Guess from product code MYN, where 93% of clearances since 2016 are AI.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262589",
+      "event_date": "2026-11-16",
+      "key": "510k:K262589",
+      "filing_date": null,
+      "signed_date": null,
+      "published_date": null,
+      "first_detected": "2026-12-01",
+      "why": null,
+      "watch": null,
+      "company_id": "fda:nobel-biocare-ab",
+      "company": "Nobel Biocare AB",
+      "evidence": "inferred",
+      "record_id": "K262589",
+      "product_code": "MYN",
+      "code_ai_share": 0.929,
+      "specialty": "Radiology",
+      "received_date": "2026-07-27",
+      "review_days": 112,
+      "applicant_country": "SE",
+      "clearance_type": "Traditional",
+      "summary_available": true,
+      "source": "openFDA 510(k)",
+      "recency": "recent"
+     }
+    ]
+   }
+  ],
+  "items": [
+   {
+    "section": "rules",
+    "headline": "FDA clears qCT-CAC (Qure.ai Technologies)",
+    "detail": "Product code JAK. The device or company name says AI. Not yet checked against FDA documents.",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262558",
+    "event_date": "2026-11-20",
+    "key": "510k:K262558",
+    "filing_date": null,
+    "signed_date": null,
+    "published_date": null,
+    "first_detected": "2026-12-01",
+    "why": null,
+    "watch": null,
+    "company_id": "fda:qure-ai-technologies",
+    "company": "Qure.ai Technologies",
+    "evidence": "manufacturer_reported",
+    "record_id": "K262558",
+    "product_code": "JAK",
+    "code_ai_share": 0.349,
+    "specialty": "Radiology",
+    "received_date": "2026-07-24",
+    "review_days": 119,
+    "applicant_country": "IN",
+    "clearance_type": "Traditional",
+    "summary_available": true,
+    "source": "openFDA 510(k)",
+    "recency": "new",
+    "rank": 1,
+    "shown_on_page": true
+   },
+   {
+    "section": "rules",
+    "headline": "FDA clears Diagnocat 2D Imaging (DGNCT, LLC)",
+    "detail": "Product code QIH. Not on FDA's AI list. Guess from product code QIH, where 89% of clearances since 2016 are AI.",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262189",
+    "event_date": "2026-11-20",
+    "key": "510k:K262189",
+    "filing_date": null,
+    "signed_date": null,
+    "published_date": null,
+    "first_detected": "2026-12-01",
+    "why": null,
+    "watch": null,
+    "company_id": "fda:dgnct",
+    "company": "DGNCT, LLC",
+    "evidence": "inferred",
+    "record_id": "K262189",
+    "product_code": "QIH",
+    "code_ai_share": 0.894,
+    "specialty": "Radiology",
+    "received_date": "2026-06-29",
+    "review_days": 144,
+    "applicant_country": "US",
+    "clearance_type": "Traditional",
+    "summary_available": true,
+    "source": "openFDA 510(k)",
+    "recency": "new",
+    "rank": 2,
+    "shown_on_page": true
+   },
+   {
+    "section": "rules",
+    "headline": "FDA clears DTX Studio Assist (Nobel Biocare AB)",
+    "detail": "Product code MYN. Not on FDA's AI list. Guess from product code MYN, where 93% of clearances since 2016 are AI.",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262589",
+    "event_date": "2026-11-16",
+    "key": "510k:K262589",
+    "filing_date": null,
+    "signed_date": null,
+    "published_date": null,
+    "first_detected": "2026-12-01",
+    "why": null,
+    "watch": null,
+    "company_id": "fda:nobel-biocare-ab",
+    "company": "Nobel Biocare AB",
+    "evidence": "inferred",
+    "record_id": "K262589",
+    "product_code": "MYN",
+    "code_ai_share": 0.929,
+    "specialty": "Radiology",
+    "received_date": "2026-07-27",
+    "review_days": 112,
+    "applicant_country": "SE",
+    "clearance_type": "Traditional",
+    "summary_available": true,
+    "source": "openFDA 510(k)",
+    "recency": "recent",
+    "rank": 3,
+    "shown_on_page": true
+   }
+  ],
   "updated_records": []
  },
  "past_week": [
