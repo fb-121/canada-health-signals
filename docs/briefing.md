@@ -1,4 +1,4 @@
-# HealthSignal, December 2, 2026
+# HealthSignal, December 3, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,46 +28,26 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record 2026-12-01; pipeline last ran 2026-12-02T09:03Z; live request ok 461 filings read, 0 unreadable
-- openFDA 510(k) clearances: newest source record 2026-11-20; pipeline last ran 2026-12-02T09:01Z; live request ok 26 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-06-29; pipeline last ran 2026-12-02T09:01Z; live request ok 1614 rows read from the FDA list
-- FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-11-16T04:11Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-02T09:01Z. This does not show any source is reachable.
+- SEC Form D daily index: newest source record 2026-12-02; pipeline last ran 2026-12-03T13:23Z; live request ok 267 filings read, 0 unreadable
+- openFDA 510(k) clearances: newest source record 2026-11-20; pipeline last ran 2026-12-03T13:22Z; live request ok 26 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-06-29; pipeline last ran 2026-12-03T13:22Z; live request ok 1614 rows read from the FDA list
+- FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-03T05:17Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-03T13:22Z. This does not show any source is reachable.
 
-## Today (8 records in 8 stories)
+## Today (3 records in 3 stories)
 
-1. **BellatrixBio, Inc. reports $12.4M sold in a equity round** (money)
-   - BellatrixBio, Inc. reports $12.4M sold in a equity round [new | official filing | equity round | no listing or SEC reporting found (not verified private)]
-     First sale 2026-11-24, filed 2026-12-01. Sold $12.4M of $12.4M offering to 7 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-11-24, filed 2026-12-01, detected 2026-12-02. Record Form D 0002167426-26-000001: https://www.sec.gov/Archives/edgar/data/2167426/000216742626000001/0002167426-26-000001-index.htm
-2. **Nexo Therapeutics, Inc. reports $7.8M sold in a equity round** (money)
-   - Nexo Therapeutics, Inc. reports $7.8M sold in a equity round [new | official filing | equity round | no listing or SEC reporting found (not verified private)]
-     First sale 2026-11-24, filed 2026-12-01. Sold $7.8M of $7.8M offering to 7 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-11-24, filed 2026-12-01, detected 2026-12-02. Record Form D 0001955319-26-000003: https://www.sec.gov/Archives/edgar/data/1955319/000195531926000003/0001955319-26-000003-index.htm
-3. **Reprise Biomedical, Inc. reports $3.2M sold in a debt financing** (money)
-   - Reprise Biomedical, Inc. reports $3.2M sold in a debt financing [new | official filing | debt financing | no listing or SEC reporting found (not verified private)]
-     First sale 2026-11-23, filed 2026-11-30. Sold $3.2M of $5.0M offering to 15 investors. Securities: debt. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-11-23, filed 2026-11-30, detected 2026-12-02. Record Form D 0001782236-26-000006: https://www.sec.gov/Archives/edgar/data/1782236/000178223626000006/0001782236-26-000006-index.htm
-4. **MiramBio, Inc. reports $2.8M sold in a equity round** (money)
-   - MiramBio, Inc. reports $2.8M sold in a equity round [new | official filing | equity round | no listing or SEC reporting found (not verified private)]
-     First sale 2026-11-24, filed 2026-12-01. Sold $2.8M of $2.8M offering to 5 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-11-24, filed 2026-12-01, detected 2026-12-02. Record Form D 0002167433-26-000001: https://www.sec.gov/Archives/edgar/data/2167433/000216743326000001/0002167433-26-000001-index.htm
-5. **Great Many, Inc. reports $7.8M sold in a equity round** (money)
-   - Great Many, Inc. reports $7.8M sold in a equity round [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 62 days late]
-     First sale 2026-09-14, filed 2026-11-30, 62 days after the 2026-09-29 deadline. Sold $7.8M of $7.8M offering to 8 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-09-14, filed 2026-11-30, detected 2026-12-02. Record Form D 0002161214-26-000001: https://www.sec.gov/Archives/edgar/data/2161214/000216121426000001/0002161214-26-000001-index.htm
-6. **BioDynamik, Inc. reports $3.5M sold in a option-based (SAFE or warrant, not stated)** (money)
-   - BioDynamik, Inc. reports $3.5M sold in a option-based (SAFE or warrant, not stated) [historical | official filing | option-based (SAFE or warrant, not stated) | no listing or SEC reporting found (not verified private) | filed 624 days late]
-     First sale 2025-02-28, filed 2026-12-01, 624 days after the 2025-03-17 deadline. Sold $3.5M of $4.0M offering to 22 investors. Securities: option to acquire. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2025-02-28, filed 2026-12-01, detected 2026-12-02. Record Form D 0002015593-26-000004: https://www.sec.gov/Archives/edgar/data/2015593/000201559326000004/0002015593-26-000004-index.htm
-7. **Simergent, LLC amended its offering: $9.4M sold (equity round)** (money)
-   - Simergent, LLC amended its offering: $9.4M sold (equity round) [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 960 days late]
-     First sale 2024-03-29, filed 2026-12-01, 960 days after the 2024-04-15 deadline. Sold $9.4M of $11.4M offering to 58 investors. Securities: equity. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2024-03-29, filed 2026-12-01, detected 2026-12-02. Record Form D 0002021363-26-000004: https://www.sec.gov/Archives/edgar/data/2021363/000202136326000004/0002021363-26-000004-index.htm
-8. **Resolute Science, Inc. amended its offering: $4.0M sold (debt financing)** (money)
-   - Resolute Science, Inc. amended its offering: $4.0M sold (debt financing) [historical | official filing | debt financing | no listing or SEC reporting found (not verified private) | filed 651 days late]
-     First sale 2025-02-03, filed 2026-12-01, 651 days after the 2025-02-18 deadline. Sold $4.0M of $5.0M offering to 33 investors. Securities: debt. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2025-02-03, filed 2026-12-01, detected 2026-12-02. Record Form D 0002023638-26-000003: https://www.sec.gov/Archives/edgar/data/2023638/000202363826000003/0002023638-26-000003-index.htm
+1. **Traversal Health, Inc. reports $37.0M sold in a equity round** (money)
+   - Traversal Health, Inc. reports $37.0M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 15 days late]
+     First sale 2026-11-02, filed 2026-12-02, 15 days after the 2026-11-17 deadline. Sold $37.0M of $37.0M offering to 37 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-02, filed 2026-12-02, detected 2026-12-03. Record Form D 0002167471-26-000001: https://www.sec.gov/Archives/edgar/data/2167471/000216747126000001/0002167471-26-000001-index.htm
+2. **Flintspark Therapeutics, Inc. reports $15.0M sold in a equity round** (money)
+   - Flintspark Therapeutics, Inc. reports $15.0M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private)]
+     First sale 2026-11-17, filed 2026-12-02. Sold $15.0M of $15.0M offering to 3 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-17, filed 2026-12-02, detected 2026-12-03. Record Form D 0001231919-26-001665: https://www.sec.gov/Archives/edgar/data/2168047/000123191926001665/0001231919-26-001665-index.htm
+3. **Medaica Inc. reports $3.1M sold in a other securities** (money)
+   - Medaica Inc. reports $3.1M sold in a other securities [historical | official filing | other securities | no listing or SEC reporting found (not verified private) | filed 205 days late]
+     First sale 2026-04-24, filed 2026-12-02, 205 days after the 2026-05-11 deadline. Sold $3.1M of $3.1M offering to 2 investors. Securities: other (Simple Agreements for Future Equity (SAFEs)). Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-04-24, filed 2026-12-02, detected 2026-12-03. Record Form D 0001104659-26-133490: https://www.sec.gov/Archives/edgar/data/1856541/000110465926133490/0001104659-26-133490-index.htm
 
 ## Open data-quality issues
 
@@ -85,6 +65,16 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 
 ## Past week
 
+### 2026-12-02
+- BellatrixBio, Inc. reports $12.4M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2167426/000216742626000001/0002167426-26-000001-index.htm
+- Nexo Therapeutics, Inc. reports $7.8M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1955319/000195531926000003/0001955319-26-000003-index.htm
+- Reprise Biomedical, Inc. reports $3.2M sold in a debt financing (money): https://www.sec.gov/Archives/edgar/data/1782236/000178223626000006/0001782236-26-000006-index.htm
+- MiramBio, Inc. reports $2.8M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2167433/000216743326000001/0002167433-26-000001-index.htm
+- Great Many, Inc. reports $7.8M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2161214/000216121426000001/0002161214-26-000001-index.htm
+- BioDynamik, Inc. reports $3.5M sold in a option-based (SAFE or warrant, not stated) (money): https://www.sec.gov/Archives/edgar/data/2015593/000201559326000004/0002015593-26-000004-index.htm
+- Simergent, LLC amended its offering: $9.4M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/2021363/000202136326000004/0002021363-26-000004-index.htm
+- Resolute Science, Inc. amended its offering: $4.0M sold (debt financing) (money): https://www.sec.gov/Archives/edgar/data/2023638/000202363826000003/0002023638-26-000003-index.htm
+
 ### 2026-12-01
 - FDA clears qCT-CAC (Qure.ai Technologies) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262558
 - FDA clears Diagnocat 2D Imaging (DGNCT, LLC) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262189
@@ -97,16 +87,9 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 - Bloom Surgical, Inc. reports $3.0M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2166666/000216666626000001/0002166666-26-000001-index.htm
 - Aptevo Therapeutics Inc. reports $3.0M sold in a public-company private placement (money): https://www.sec.gov/Archives/edgar/data/1671584/000119312526478470/0001193125-26-478470-index.htm
 
-### 2026-11-25
-- Brij Medical, Inc. amended its offering: $6.8M sold (other securities) (money): https://www.sec.gov/Archives/edgar/data/1872429/000114036126045404/0001140361-26-045404-index.htm
-- CLEARFLOW, Inc amended its offering: $4.6M sold (other securities) (money): https://www.sec.gov/Archives/edgar/data/1441046/000144104626000003/0001441046-26-000003-index.htm
-- AKADEUM LIFE SCIENCES, INC. amended its offering: $3.9M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/1622872/000162287226000002/0001622872-26-000002-index.htm
-- FDA clears a2z-Omni-Triage (A2z Radiology Ai, Inc.) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262765
-- FDA clears Bunkerhill NCCT Carotid (BunkerHill Health) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261206
-
 
 ## Data quality
 
-49 of 49 checks passed.
+19 of 19 checks passed.
 
-Build: content id cb6647e16c, schema 2, generated 2026-12-02T09:03Z, workflow commit 4dbf3ef. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id c6ed02473a, schema 2, generated 2026-12-03T13:23Z, workflow commit 48f0b4d. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
