@@ -1,4 +1,4 @@
-# HealthSignal, December 3, 2026
+# HealthSignal, December 4, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,26 +28,26 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record 2026-12-02; pipeline last ran 2026-12-03T13:23Z; live request ok 267 filings read, 0 unreadable
-- openFDA 510(k) clearances: newest source record 2026-11-20; pipeline last ran 2026-12-03T13:22Z; live request ok 26 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-06-29; pipeline last ran 2026-12-03T13:22Z; live request ok 1614 rows read from the FDA list
-- FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-03T05:17Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-03T13:22Z. This does not show any source is reachable.
+- SEC Form D daily index: newest source record 2026-12-03; pipeline last ran 2026-12-04T19:45Z; live request ok 230 filings read, 0 unreadable
+- openFDA 510(k) clearances: newest source record 2026-11-20; pipeline last ran 2026-12-04T19:44Z; live request ok 26 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-06-29; pipeline last ran 2026-12-04T19:44Z; live request ok 1614 rows read from the FDA list
+- FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-04T06:06Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-04T19:44Z. This does not show any source is reachable.
 
 ## Today (3 records in 3 stories)
 
-1. **Traversal Health, Inc. reports $37.0M sold in a equity round** (money)
-   - Traversal Health, Inc. reports $37.0M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 15 days late]
-     First sale 2026-11-02, filed 2026-12-02, 15 days after the 2026-11-17 deadline. Sold $37.0M of $37.0M offering to 37 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-11-02, filed 2026-12-02, detected 2026-12-03. Record Form D 0002167471-26-000001: https://www.sec.gov/Archives/edgar/data/2167471/000216747126000001/0002167471-26-000001-index.htm
-2. **Flintspark Therapeutics, Inc. reports $15.0M sold in a equity round** (money)
-   - Flintspark Therapeutics, Inc. reports $15.0M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private)]
-     First sale 2026-11-17, filed 2026-12-02. Sold $15.0M of $15.0M offering to 3 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-11-17, filed 2026-12-02, detected 2026-12-03. Record Form D 0001231919-26-001665: https://www.sec.gov/Archives/edgar/data/2168047/000123191926001665/0001231919-26-001665-index.htm
-3. **Medaica Inc. reports $3.1M sold in a other securities** (money)
-   - Medaica Inc. reports $3.1M sold in a other securities [historical | official filing | other securities | no listing or SEC reporting found (not verified private) | filed 205 days late]
-     First sale 2026-04-24, filed 2026-12-02, 205 days after the 2026-05-11 deadline. Sold $3.1M of $3.1M offering to 2 investors. Securities: other (Simple Agreements for Future Equity (SAFEs)). Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-04-24, filed 2026-12-02, detected 2026-12-03. Record Form D 0001104659-26-133490: https://www.sec.gov/Archives/edgar/data/1856541/000110465926133490/0001104659-26-133490-index.htm
+1. **ExtRNA, Inc. reports $19.0M sold in a other securities** (money)
+   - ExtRNA, Inc. reports $19.0M sold in a other securities [new | official filing | other securities | no listing or SEC reporting found (not verified private)]
+     First sale 2026-11-25, filed 2026-12-03. Sold $19.0M of $20.5M offering to 4 investors. Securities: equity, other (SAFE). Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-25, filed 2026-12-03, detected 2026-12-04. Record Form D 0002168463-26-000001: https://www.sec.gov/Archives/edgar/data/2168463/000216846326000001/0002168463-26-000001-index.htm
+2. **Ventaris Surgical, Inc. reports $18.0M sold in a equity round** (money)
+   - Ventaris Surgical, Inc. reports $18.0M sold in a equity round [new | official filing | equity round | no listing or SEC reporting found (not verified private)]
+     First sale 2026-11-23, filed 2026-12-03. Sold $18.0M of $18.0M offering to 3 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-23, filed 2026-12-03, detected 2026-12-04. Record Form D 0001231919-26-001667: https://www.sec.gov/Archives/edgar/data/2109704/000123191926001667/0001231919-26-001667-index.htm
+3. **Ceresti Health, Inc. amended its offering: $16.0M sold (equity round)** (money)
+   - Ceresti Health, Inc. amended its offering: $16.0M sold (equity round) [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 199 days late]
+     First sale 2026-05-01, filed 2026-12-03, 199 days after the 2026-05-18 deadline. Sold $16.0M of $16.0M offering to 13 investors. Securities: equity. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-05-01, filed 2026-12-03, detected 2026-12-04. Record Form D 0001748143-26-000002: https://www.sec.gov/Archives/edgar/data/1748143/000174814326000002/0001748143-26-000002-index.htm
 
 ## Open data-quality issues
 
@@ -64,6 +64,11 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 - [low] Public positioning (deferred to after the pilot (decision 2026-11-16)): The site root (index.html) is the earlier Canadian wastewater page, rebuilt daily by build_site.py, and does not link to HealthSignal, which lives at /briefing.html. Left unchanged for the pilot. After 2026-11-23 the direction is HealthSignal as the main offering, with the wastewater project kept as a separate archive. The GitHub repository description was set to the HealthSignal wording on 2026-11-16.
 
 ## Past week
+
+### 2026-12-03
+- Traversal Health, Inc. reports $37.0M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2167471/000216747126000001/0002167471-26-000001-index.htm
+- Flintspark Therapeutics, Inc. reports $15.0M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2168047/000123191926001665/0001231919-26-001665-index.htm
+- Medaica Inc. reports $3.1M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/1856541/000110465926133490/0001104659-26-133490-index.htm
 
 ### 2026-12-02
 - BellatrixBio, Inc. reports $12.4M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2167426/000216742626000001/0002167426-26-000001-index.htm
@@ -83,13 +88,9 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 ### 2026-11-28
 - Lineage Cell Therapeutics, Inc. reports $2.1M sold in a public-company private placement (money): https://www.sec.gov/Archives/edgar/data/876343/000119312526480345/0001193125-26-480345-index.htm
 
-### 2026-11-26
-- Bloom Surgical, Inc. reports $3.0M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2166666/000216666626000001/0002166666-26-000001-index.htm
-- Aptevo Therapeutics Inc. reports $3.0M sold in a public-company private placement (money): https://www.sec.gov/Archives/edgar/data/1671584/000119312526478470/0001193125-26-478470-index.htm
-
 
 ## Data quality
 
 19 of 19 checks passed.
 
-Build: content id c6ed02473a, schema 2, generated 2026-12-03T13:23Z, workflow commit 48f0b4d. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id 8216db5ff4, schema 2, generated 2026-12-04T19:45Z, workflow commit 7f232ef. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
