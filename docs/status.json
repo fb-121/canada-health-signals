@@ -1,16 +1,16 @@
 {
- "checked_utc": "2026-12-04T19:46Z",
+ "checked_utc": "2026-12-05T19:18Z",
  "build_checked": {
   "schema_version": 2,
-  "content_id": "8216db5ff4",
-  "generated_utc": "2026-12-04T19:45Z",
+  "content_id": "457ac49f76",
+  "generated_utc": "2026-12-05T19:17Z",
   "age_hours": 0.0,
   "is_current": true
  },
  "build": {
   "status": "ok",
-  "run_utc": "2026-12-04T19:45Z",
-  "run_url": "https://github.com/fb-121/canada-health-signals/actions/runs/47411089563",
+  "run_utc": "2026-12-05T19:17Z",
+  "run_url": "https://github.com/fb-121/canada-health-signals/actions/runs/47558423834",
   "critical": {
    "tests": "success",
    "build": "success"
@@ -26,8 +26,8 @@
   "optional_failed": [],
   "published": {
    "is_current": true,
-   "generated_utc": "2026-12-04T19:45Z",
-   "content_id": "8216db5ff4"
+   "generated_utc": "2026-12-05T19:17Z",
+   "content_id": "457ac49f76"
   }
  },
  "fixture_unit_tests": {
@@ -36,7 +36,7 @@
   "failures": 0,
   "errors": 0,
   "passed": 70,
-  "ran_at": "2026-12-04T19:44Z",
+  "ran_at": "2026-12-05T19:16Z",
   "meaning": "Logic checked on reconstructed records with no network. Says nothing about live sources."
  },
  "live_sources": {
@@ -53,17 +53,17 @@
   "fda_ai_device_list": {
    "live": "ok",
    "live_detail": "1614 rows read from the FDA list",
-   "checked_at": "2026-12-04T19:44Z"
+   "checked_at": "2026-12-05T19:16Z"
   },
   "openfda_510k": {
    "live": "ok",
-   "live_detail": "26 clearances returned by the API",
-   "checked_at": "2026-12-04T19:44Z"
+   "live_detail": "23 clearances returned by the API",
+   "checked_at": "2026-12-05T19:16Z"
   },
   "sec_form_d": {
    "live": "ok",
-   "live_detail": "230 filings read, 0 unreadable",
-   "checked_at": "2026-12-04T19:45Z"
+   "live_detail": "303 filings read, 0 unreadable",
+   "checked_at": "2026-12-05T19:17Z"
   }
  },
  "public_copies": {
@@ -72,22 +72,22 @@
    "canonical": {
     "url": "https://fb-121.github.io/canada-health-signals/briefing.json",
     "http": 200,
-    "content_id": "8216db5ff4",
-    "generated_utc": "2026-12-04T19:45Z",
+    "content_id": "457ac49f76",
+    "generated_utc": "2026-12-05T19:17Z",
     "headers": {
      "cache-control": "max-age=600",
      "age": "0",
      "x-cache": "MISS",
-     "last-modified": "Fri, 04 Dec 2026 19:46:26 GMT",
-     "etag": "\"6b131892-a204\"",
-     "expires": "Fri, 04 Dec 2026 19:56:34 GMT",
-     "x-served-by": "cache-iad-kcgs7200132-IAD"
+     "last-modified": "Sat, 05 Dec 2026 19:18:09 GMT",
+     "etag": "\"6b146371-116ee\"",
+     "expires": "Sat, 05 Dec 2026 19:28:31 GMT",
+     "x-served-by": "cache-chi-kmdw8640088-CHI"
     }
    },
    "origin": {
     "http": 200,
-    "content_id": "8216db5ff4",
-    "generated_utc": "2026-12-04T19:45Z"
+    "content_id": "457ac49f76",
+    "generated_utc": "2026-12-05T19:17Z"
    }
   },
   "pages md": {
@@ -95,22 +95,22 @@
    "canonical": {
     "url": "https://fb-121.github.io/canada-health-signals/briefing.md",
     "http": 200,
-    "content_id": "8216db5ff4",
-    "generated_utc": "2026-12-04T19:45Z",
+    "content_id": "457ac49f76",
+    "generated_utc": "2026-12-05T19:17Z",
     "headers": {
      "cache-control": "max-age=600",
      "age": "0",
      "x-cache": "MISS",
-     "last-modified": "Fri, 04 Dec 2026 19:46:26 GMT",
-     "etag": "\"6b131892-343c\"",
-     "expires": "Fri, 04 Dec 2026 19:56:34 GMT",
-     "x-served-by": "cache-iad-kcgs7200153-IAD"
+     "last-modified": "Sat, 05 Dec 2026 19:18:09 GMT",
+     "etag": "\"6b146371-4ac2\"",
+     "expires": "Sat, 05 Dec 2026 19:28:31 GMT",
+     "x-served-by": "cache-chi-kmdw8640032-CHI"
     }
    },
    "origin": {
     "http": 200,
-    "content_id": "8216db5ff4",
-    "generated_utc": "2026-12-04T19:45Z"
+    "content_id": "457ac49f76",
+    "generated_utc": "2026-12-05T19:17Z"
    }
   },
   "pages html": {
@@ -118,22 +118,22 @@
    "canonical": {
     "url": "https://fb-121.github.io/canada-health-signals/briefing.html",
     "http": 200,
-    "content_id": "8216db5ff4",
-    "generated_utc": "2026-12-04T19:45Z",
+    "content_id": "457ac49f76",
+    "generated_utc": "2026-12-05T19:17Z",
     "headers": {
      "cache-control": "max-age=600",
      "age": "0",
      "x-cache": "MISS",
-     "last-modified": "Fri, 04 Dec 2026 19:46:26 GMT",
-     "etag": "\"6b131892-6951\"",
-     "expires": "Fri, 04 Dec 2026 19:56:34 GMT",
-     "x-served-by": "cache-iad-kcgs7200039-IAD"
+     "last-modified": "Sat, 05 Dec 2026 19:18:09 GMT",
+     "etag": "\"6b146371-85bd\"",
+     "expires": "Sat, 05 Dec 2026 19:28:31 GMT",
+     "x-served-by": "cache-chi-kmdw8640055-CHI"
     }
    },
    "origin": {
     "http": 200,
-    "content_id": "8216db5ff4",
-    "generated_utc": "2026-12-04T19:45Z"
+    "content_id": "457ac49f76",
+    "generated_utc": "2026-12-05T19:17Z"
    }
   },
   "raw json": {
@@ -141,20 +141,20 @@
    "canonical": {
     "url": "https://raw.githubusercontent.com/fb-121/canada-health-signals/main/docs/briefing.json",
     "http": 200,
-    "content_id": "8216db5ff4",
-    "generated_utc": "2026-12-04T19:45Z",
+    "content_id": "457ac49f76",
+    "generated_utc": "2026-12-05T19:17Z",
     "headers": {
      "cache-control": "max-age=300",
      "x-cache": "MISS",
-     "etag": "\"9b56671870173339da8ed81bec08f251ab8ffc30f46a489d8589c63c401b3cd4\"",
-     "expires": "Fri, 04 Dec 2026 19:50:48 GMT",
-     "x-served-by": "cache-iad-kcgs7200109-IAD"
+     "etag": "\"7c86e885b32242b1ccbc6a81b7a48737614a37c93c863ec4b28805ea102db32c\"",
+     "expires": "Sat, 05 Dec 2026 19:22:46 GMT",
+     "x-served-by": "cache-chi-kmdw8640056-CHI"
     }
    },
    "origin": {
     "http": 200,
-    "content_id": "8216db5ff4",
-    "generated_utc": "2026-12-04T19:45Z"
+    "content_id": "457ac49f76",
+    "generated_utc": "2026-12-05T19:17Z"
    }
   },
   "raw md": {
@@ -162,20 +162,20 @@
    "canonical": {
     "url": "https://raw.githubusercontent.com/fb-121/canada-health-signals/main/docs/briefing.md",
     "http": 200,
-    "content_id": "8216db5ff4",
-    "generated_utc": "2026-12-04T19:45Z",
+    "content_id": "457ac49f76",
+    "generated_utc": "2026-12-05T19:17Z",
     "headers": {
      "cache-control": "max-age=300",
      "x-cache": "MISS",
-     "etag": "\"bc8b8ffb3d15ff8debfbde7615e741216c5a78fc8c111c46d249470f565e2b14\"",
-     "expires": "Fri, 04 Dec 2026 19:50:49 GMT",
-     "x-served-by": "cache-iad-kcgs7200116-IAD"
+     "etag": "\"331f0f6bb435435ffee05e9347f2cb181fc9cc4afb559cbced5fa0a55264e97d\"",
+     "expires": "Sat, 05 Dec 2026 19:22:46 GMT",
+     "x-served-by": "cache-chi-kmdw8640036-CHI"
     }
    },
    "origin": {
     "http": 200,
-    "content_id": "8216db5ff4",
-    "generated_utc": "2026-12-04T19:45Z"
+    "content_id": "457ac49f76",
+    "generated_utc": "2026-12-05T19:17Z"
    }
   }
  },
