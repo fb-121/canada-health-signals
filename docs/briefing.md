@@ -1,4 +1,4 @@
-# HealthSignal, December 4, 2026
+# HealthSignal, December 5, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,26 +28,56 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record 2026-12-03; pipeline last ran 2026-12-04T19:45Z; live request ok 230 filings read, 0 unreadable
-- openFDA 510(k) clearances: newest source record 2026-11-20; pipeline last ran 2026-12-04T19:44Z; live request ok 26 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-06-29; pipeline last ran 2026-12-04T19:44Z; live request ok 1614 rows read from the FDA list
+- SEC Form D daily index: newest source record 2026-12-04; pipeline last ran 2026-12-05T19:17Z; live request ok 303 filings read, 0 unreadable
+- openFDA 510(k) clearances: newest source record 2026-11-20; pipeline last ran 2026-12-05T19:16Z; live request ok 23 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-06-29; pipeline last ran 2026-12-05T19:16Z; live request ok 1614 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-04T06:06Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-04T19:44Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-05T19:16Z. This does not show any source is reachable.
 
-## Today (3 records in 3 stories)
+## Today (11 records in 9 stories)
 
-1. **ExtRNA, Inc. reports $19.0M sold in a other securities** (money)
-   - ExtRNA, Inc. reports $19.0M sold in a other securities [new | official filing | other securities | no listing or SEC reporting found (not verified private)]
-     First sale 2026-11-25, filed 2026-12-03. Sold $19.0M of $20.5M offering to 4 investors. Securities: equity, other (SAFE). Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-11-25, filed 2026-12-03, detected 2026-12-04. Record Form D 0002168463-26-000001: https://www.sec.gov/Archives/edgar/data/2168463/000216846326000001/0002168463-26-000001-index.htm
-2. **Ventaris Surgical, Inc. reports $18.0M sold in a equity round** (money)
-   - Ventaris Surgical, Inc. reports $18.0M sold in a equity round [new | official filing | equity round | no listing or SEC reporting found (not verified private)]
-     First sale 2026-11-23, filed 2026-12-03. Sold $18.0M of $18.0M offering to 3 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-11-23, filed 2026-12-03, detected 2026-12-04. Record Form D 0001231919-26-001667: https://www.sec.gov/Archives/edgar/data/2109704/000123191926001667/0001231919-26-001667-index.htm
-3. **Ceresti Health, Inc. amended its offering: $16.0M sold (equity round)** (money)
-   - Ceresti Health, Inc. amended its offering: $16.0M sold (equity round) [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 199 days late]
-     First sale 2026-05-01, filed 2026-12-03, 199 days after the 2026-05-18 deadline. Sold $16.0M of $16.0M offering to 13 investors. Securities: equity. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-05-01, filed 2026-12-03, detected 2026-12-04. Record Form D 0001748143-26-000002: https://www.sec.gov/Archives/edgar/data/1748143/000174814326000002/0001748143-26-000002-index.htm
+1. **Adara Therapeutics, LLC reports $3.5M sold in a equity round** (money)
+   - Adara Therapeutics, LLC reports $3.5M sold in a equity round [new | official filing | equity round | no listing or SEC reporting found (not verified private)]
+     First sale 2026-11-24, filed 2026-12-04. Sold $3.5M of $5.0M offering to 5 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-24, filed 2026-12-04, detected 2026-12-05. Record Form D 0002168139-26-000001: https://www.sec.gov/Archives/edgar/data/2168139/000216813926000001/0002168139-26-000001-index.htm
+2. **Jana Care, Inc. reports $2.1M sold in a other securities** (money)
+   - Jana Care, Inc. reports $2.1M sold in a other securities [new | official filing | other securities | no listing or SEC reporting found (not verified private)]
+     First sale 2026-11-25, filed 2026-12-04. Sold $2.1M of $9.0M offering to 8 investors. Securities: debt, option to acquire. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-25, filed 2026-12-04, detected 2026-12-05. Record Form D 0001696563-26-000005: https://www.sec.gov/Archives/edgar/data/1696563/000169656326000005/0001696563-26-000005-index.htm
+3. **PeopleOne Health, Inc.: 2 filings for the same company** (money)
+   - PeopleOne Health, Inc. reports $35.1M sold in a other securities [recent | official filing | other securities | no listing or SEC reporting found (not verified private)]
+     First sale 2026-11-20, filed 2026-12-04. Sold $35.1M of $62.7M offering to 4 investors. Securities: equity, option to acquire. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-20, filed 2026-12-04, detected 2026-12-05. Record Form D 0001681977-26-000006: https://www.sec.gov/Archives/edgar/data/1681977/000168197726000006/0001681977-26-000006-index.htm
+   - PeopleOne Health, Inc. reports $8.8M sold in a option-based (SAFE or warrant, not stated) [historical | official filing | option-based (SAFE or warrant, not stated) | no listing or SEC reporting found (not verified private) | filed 155 days late]
+     First sale 2026-06-17, filed 2026-12-04, 155 days after the 2026-07-02 deadline. Sold $8.8M of $8.8M offering to 2 investors. Securities: option to acquire. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-06-17, filed 2026-12-04, detected 2026-12-05. Record Form D 0001681977-26-000005: https://www.sec.gov/Archives/edgar/data/1681977/000168197726000005/0001681977-26-000005-index.htm
+4. **MediBeacon Inc.: 2 filings for the same company** (money)
+   - MediBeacon Inc. reports $8.5M sold in a other securities [recent | official filing | other securities | no listing or SEC reporting found (not verified private)]
+     First sale 2026-11-19, filed 2026-12-04. Sold $8.5M of $21.8M offering to 14 investors. Securities: other (Convertible debt.). Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-19, filed 2026-12-04, detected 2026-12-05. Record Form D 0001601807-26-000004: https://www.sec.gov/Archives/edgar/data/1601807/000160180726000004/0001601807-26-000004-index.htm
+   - MediBeacon Inc. reports $13.3M sold in a other securities [historical | official filing | other securities | no listing or SEC reporting found (not verified private) | filed 420 days late]
+     First sale 2025-09-25, filed 2026-12-04, 420 days after the 2025-10-10 deadline. Sold $13.3M of $22.6M offering to 38 investors. Securities: other (Convertible debt.). Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2025-09-25, filed 2026-12-04, detected 2026-12-05. Record Form D 0001601807-26-000003: https://www.sec.gov/Archives/edgar/data/1601807/000160180726000003/0001601807-26-000003-index.htm
+5. **PacePoint Medical Inc. reports $5.8M sold in a equity round** (money)
+   - PacePoint Medical Inc. reports $5.8M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private)]
+     First sale 2026-11-20, filed 2026-12-04. Sold $5.8M of $8.1M offering to 28 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-20, filed 2026-12-04, detected 2026-12-05. Record Form D 0002168588-26-000001: https://www.sec.gov/Archives/edgar/data/2168588/000216858826000001/0002168588-26-000001-index.htm
+6. **Concerto Biosciences, Inc. reports $5.2M sold in a equity round** (money)
+   - Concerto Biosciences, Inc. reports $5.2M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private)]
+     First sale 2026-11-20, filed 2026-12-04. Sold $5.2M of $16.1M offering to 22 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-20, filed 2026-12-04, detected 2026-12-05. Record Form D 0001918491-26-000002: https://www.sec.gov/Archives/edgar/data/1918491/000191849126000002/0001918491-26-000002-index.htm
+7. **BigRiver Systems, Inc. reports $2.0M sold in a other securities** (money)
+   - BigRiver Systems, Inc. reports $2.0M sold in a other securities [recent | official filing | other securities | no listing or SEC reporting found (not verified private)]
+     First sale 2026-11-19, filed 2026-12-04. Sold $2.0M of $10.0M offering to 1 investors. Securities: other (Simple Agreement for Future Equity (SAFE)). Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-19, filed 2026-12-04, detected 2026-12-05. Record Form D 0002168683-26-000001: https://www.sec.gov/Archives/edgar/data/2168683/000216868326000001/0002168683-26-000001-index.htm
+8. **Sivotec, Inc. reports $7.2M sold in a equity round** (money)
+   - Sivotec, Inc. reports $7.2M sold in a equity round [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 498 days late]
+     First sale 2025-07-09, filed 2026-12-04, 498 days after the 2025-07-24 deadline. Sold $7.2M of $15.0M offering to 16 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2025-07-09, filed 2026-12-04, detected 2026-12-05. Record Form D 0001376474-26-000744: https://www.sec.gov/Archives/edgar/data/2167670/000137647426000744/0001376474-26-000744-index.htm
+9. **Dualitas Therapeutics, Inc. amended its offering: $56.6M sold (equity round)** (money)
+   - Dualitas Therapeutics, Inc. amended its offering: $56.6M sold (equity round) [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 512 days late]
+     First sale 2025-06-25, filed 2026-12-04, 512 days after the 2025-07-10 deadline. Sold $56.6M of $66.6M offering to 7 investors. Securities: equity. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2025-06-25, filed 2026-12-04, detected 2026-12-05. Record Form D 0001231919-26-001674: https://www.sec.gov/Archives/edgar/data/2091994/000123191926001674/0001231919-26-001674-index.htm
 
 ## Open data-quality issues
 
@@ -64,6 +94,11 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 - [low] Public positioning (deferred to after the pilot (decision 2026-11-16)): The site root (index.html) is the earlier Canadian wastewater page, rebuilt daily by build_site.py, and does not link to HealthSignal, which lives at /briefing.html. Left unchanged for the pilot. After 2026-11-23 the direction is HealthSignal as the main offering, with the wastewater project kept as a separate archive. The GitHub repository description was set to the HealthSignal wording on 2026-11-16.
 
 ## Past week
+
+### 2026-12-04
+- ExtRNA, Inc. reports $19.0M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/2168463/000216846326000001/0002168463-26-000001-index.htm
+- Ventaris Surgical, Inc. reports $18.0M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2109704/000123191926001667/0001231919-26-001667-index.htm
+- Ceresti Health, Inc. amended its offering: $16.0M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/1748143/000174814326000002/0001748143-26-000002-index.htm
 
 ### 2026-12-03
 - Traversal Health, Inc. reports $37.0M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2167471/000216747126000001/0002167471-26-000001-index.htm
@@ -91,6 +126,6 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 
 ## Data quality
 
-19 of 19 checks passed.
+67 of 67 checks passed.
 
-Build: content id 8216db5ff4, schema 2, generated 2026-12-04T19:45Z, workflow commit 7f232ef. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id 457ac49f76, schema 2, generated 2026-12-05T19:17Z, workflow commit fae1dc6. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
