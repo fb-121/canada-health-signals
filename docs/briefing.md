@@ -1,4 +1,4 @@
-# HealthSignal, December 6, 2026
+# HealthSignal, December 8, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,15 +28,38 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-06T19:17Z; live request unproven 0 filings read, 0 unreadable; no new index to read this run, so no filing was retrieved
-- openFDA 510(k) clearances: newest source record 2026-11-20; pipeline last ran 2026-12-06T19:17Z; live request ok 19 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-06-29; pipeline last ran 2026-12-06T19:17Z; live request ok 1614 rows read from the FDA list
+- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-08T00:32Z; live request unproven 0 filings read, 0 unreadable; daily index not retrieved for 2026-12-07 (HTTP 403)
+- openFDA 510(k) clearances: newest source record 2026-11-29; pipeline last ran 2026-12-08T00:32Z; live request ok 25 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-06-29; pipeline last ran 2026-12-08T00:32Z; live request ok 1614 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-04T06:06Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-06T19:17Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-08T00:32Z. This does not show any source is reachable.
 
-## Today (0 records in 0 stories)
+## Today (6 records in 6 stories)
 
-No new records today.
+1. **FDA clears Visage AI Mammography (Visage Imaging GmbH)** (rules)
+   - FDA clears Visage AI Mammography (Visage Imaging GmbH) [new | manufacturer_reported]
+     Product code QDQ. The device or company name says AI. Not yet checked against FDA documents.
+     Dates: event 2026-11-24, filed None, detected 2026-12-08. Record K252918: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252918
+2. **FDA clears B-Right Views (v2) (Brightheart)** (rules)
+   - FDA clears B-Right Views (v2) (Brightheart) [new | inferred]
+     Product code QIH. Not on FDA's AI list. Guess from product code QIH, where 89% of clearances since 2016 are AI.
+     Dates: event 2026-11-27, filed None, detected 2026-12-08. Record K262499: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262499
+3. **FDA clears uOmnispace.MI (Shanghai United Imaging Healthcare Co., Ltd.)** (rules)
+   - FDA clears uOmnispace.MI (Shanghai United Imaging Healthcare Co., Ltd.) [new | inferred]
+     Product code QIH. Not on FDA's AI list. Guess from product code QIH, where 89% of clearances since 2016 are AI.
+     Dates: event 2026-11-27, filed None, detected 2026-12-08. Record K261750: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261750
+4. **FDA clears Sonic DL (GE Medical Systems, LLC)** (rules)
+   - FDA clears Sonic DL (GE Medical Systems, LLC) [new | inferred]
+     Product code LNH. Not on FDA's AI list. Guess from product code LNH, where 34% of clearances since 2016 are AI.
+     Dates: event 2026-11-25, filed None, detected 2026-12-08. Record K261527: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261527
+5. **FDA clears Rapid Aortic Dissection A, Rapid Aortic Dissection B (iSchemaview)** (rules)
+   - FDA clears Rapid Aortic Dissection A, Rapid Aortic Dissection B (iSchemaview) [recent | inferred]
+     Product code QAS. Not on FDA's AI list. Guess from product code QAS, where 93% of clearances since 2016 are AI.
+     Dates: event 2026-11-23, filed None, detected 2026-12-08. Record K262882: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262882
+6. **FDA clears AISAP Abdomen (Aisap)** (rules)
+   - FDA clears AISAP Abdomen (Aisap) [recent | inferred]
+     Product code QIH. Not on FDA's AI list. Guess from product code QIH, where 89% of clearances since 2016 are AI.
+     Dates: event 2026-11-23, filed None, detected 2026-12-08. Record K262719: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262719
 
 ## Open data-quality issues
 
@@ -95,6 +118,6 @@ No new records today.
 
 ## Data quality
 
-1 of 1 checks passed.
+25 of 25 checks passed.
 
-Build: content id fcf2f1c81f, schema 2, generated 2026-12-06T19:17Z, workflow commit e382214. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id 2e0f4d904c, schema 2, generated 2026-12-08T00:32Z, workflow commit f3ef3b4. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.

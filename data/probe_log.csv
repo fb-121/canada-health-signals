@@ -1550,3 +1550,24 @@ ts_utc,name,status,bytes,content_type,sha256_12,archived,data_links,error
 2026-12-06T19:15:54Z,ctgov_ai_count,200,7146,application/json,f57ff696b4f1,unchanged,,
 2026-12-06T19:15:54Z,openfda_enforcement_sample,200,1840,application/json,5b780fafd376,unchanged,,
 2026-12-06T19:15:54Z,fda_ai_devices_page,200,416686,text/html,bed92f8f2b68,False,,
+2026-12-08T00:30:31Z,dpd_brand_advil,200,12735,application/json,05ba7e6e6538,unchanged,,
+2026-12-08T00:30:31Z,dpd_ingredient_acetaminophen,200,177000,application/json,05ae77784e72,True,,
+2026-12-08T00:30:31Z,hc_recalls_opendata,200,15941124,application/json,162d3d66f2e5,True,,
+2026-12-08T00:30:31Z,phac_wastewater_aggregate,200,8741327,text/csv,04ec541a042e,unchanged,,
+2026-12-08T00:30:31Z,phac_wastewater_covid_trend,200,4222,text/csv,b380e6ba4be5,unchanged,,
+2026-12-08T00:30:31Z,phac_wastewater_page,200,76993,text/html,b8db99286495,False,/src/data/covidLive/wastewater/covid19-wastewater-trend.csv;/src/data/wastewater/wastewater_aggregate.csv;/src/data/wastewater/wastewater_trend.csv;/src/data/covidLive/wastewater/covid19-wastewater-data-dictionary-en.csv,
+2026-12-08T00:30:31Z,aqhi_calgary_bbox,200,58802,application/json,98c7968fe615,True,,
+2026-12-08T00:30:31Z,qc_er_dataset_meta,200,11821,application/json,62d31c6ae88e,True,,
+2026-12-08T00:30:31Z,qc_er_resource_page,200,39871,text/html,de8e4d98605f,False,https://www.msss.gouv.qc.ca/professionnels/statistiques/documents/urgences/Releve_horaire_urgences_7jours.csv,
+2026-12-08T00:30:31Z,qc_er_hourly_7day,403,0,text/html,,False,,HTTP 403: <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> </body> </html>
+2026-12-08T00:30:31Z,qc_er_hourly_7day_headcount,403,0,text/html,,False,,HTTP 403: <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> </body> </html>
+2026-12-08T00:30:31Z,cdc_nhsn_admissions_meta,200,44502,application/json,9da3c4d4cffb,True,,
+2026-12-08T00:30:31Z,cdc_nhsn_admissions_sample,200,2948,application/json,196a0f97c075,unchanged,,
+2026-12-08T00:30:31Z,cdc_wastewater_fluA_sample,500,0,application/json,,False,,"HTTP 500: {""message"":""Internal error: please include code f47ee3b1-41b4-4d44-9d25-48ac0e197957 if you report the error"",""errorCode"":""internal-error"",""data"":{""tag"":""f47ee3b1-41b4-4d44-9d25-48ac0e197957""}}"
+2026-12-08T00:30:31Z,cdc_wastewater_covid_sample,500,0,application/json,,False,,"HTTP 500: {""message"":""Internal error: please include code fae8b694-a0c2-47a7-85b3-b67b7c84a785 if you report the error"",""errorCode"":""internal-error"",""data"":{""tag"":""fae8b694-a0c2-47a7-85b3-b67b7c84a785""}}"
+2026-12-08T00:30:31Z,cdc_wastewater_rsv_sample,200,5662,application/json,7b468f4a692e,unchanged,,
+2026-12-08T00:30:31Z,phac_resp_surveillance_page,200,68453,text/html,1051415bb8f6,False,,
+2026-12-08T00:30:31Z,pubmed_ai_rct_count,200,79,application/json,02e2c75663dc,True,,
+2026-12-08T00:30:31Z,ctgov_ai_count,200,19897,application/json,a66af0052923,True,,
+2026-12-08T00:30:31Z,openfda_enforcement_sample,200,1840,application/json,f443d7181587,True,,
+2026-12-08T00:30:31Z,fda_ai_devices_page,200,416684,text/html,ef73978dae6f,False,,
