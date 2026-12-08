@@ -1,7 +1,7 @@
 {
  "title": "HealthSignal",
  "schema_version": 2,
- "generated_utc": "2026-12-08T00:32Z",
+ "generated_utc": "2026-12-08T22:24Z",
  "date": "2026-12-08",
  "method": {
   "what_this_is": "HealthSignal is a source-linked healthcare technology intelligence briefing for founders, operators and people interested in the future of medicine. It is designed from a Canadian perspective and is US-first: current coverage is FDA clearances of AI-enabled medical devices and private financings by healthcare companies from SEC Form D filings, both US sources. It does not yet cover Canadian regulatory or financing data. Every record links to an official source. Facts come from those records. Analysis is written by a reviewer and labelled as interpretation. Nothing here is investment or legal advice.",
@@ -39,11 +39,11 @@
   ]
  },
  "build": {
-  "generated_utc": "2026-12-08T00:32Z",
+  "generated_utc": "2026-12-08T22:24Z",
   "schema_version": 2,
   "records_today": 6,
   "content_id": "2e0f4d904c",
-  "workflow_commit": "f3ef3b4"
+  "workflow_commit": "d76d1ee"
  },
  "source_freshness": {
   "fda_510k_summaries": {
@@ -61,14 +61,14 @@
    "verdict": "access_restriction"
   },
   "fda_ai_device_list": {
-   "checked_at": "2026-12-08T00:32Z",
+   "checked_at": "2026-12-08T22:24Z",
    "devices": 1614,
    "latest_decision_date": "2026-06-29",
    "live": "ok",
    "live_detail": "1614 rows read from the FDA list"
   },
   "openfda_510k": {
-   "checked_at": "2026-12-08T00:32Z",
+   "checked_at": "2026-12-08T22:24Z",
    "errors": 0,
    "fetched": 25,
    "latest_decision_date": "2026-11-29",
@@ -76,7 +76,7 @@
    "live_detail": "25 clearances returned by the API"
   },
   "sec_form_d": {
-   "checked_at": "2026-12-08T00:32Z",
+   "checked_at": "2026-12-08T22:24Z",
    "filings_read": 0,
    "items": 0,
    "latest_index_date": null,
@@ -92,7 +92,7 @@
    "failures": 0,
    "errors": 0,
    "passed": 70,
-   "ran_at": "2026-12-08T00:32Z"
+   "ran_at": "2026-12-08T22:24Z"
   },
   "note": "Fixture tests use reconstructed records and no network. They do not show a source is reachable. See live in source_freshness."
  },

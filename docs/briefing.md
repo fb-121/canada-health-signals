@@ -28,11 +28,11 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-08T00:32Z; live request unproven 0 filings read, 0 unreadable; daily index not retrieved for 2026-12-07 (HTTP 403)
-- openFDA 510(k) clearances: newest source record 2026-11-29; pipeline last ran 2026-12-08T00:32Z; live request ok 25 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-06-29; pipeline last ran 2026-12-08T00:32Z; live request ok 1614 rows read from the FDA list
+- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-08T22:24Z; live request unproven 0 filings read, 0 unreadable; daily index not retrieved for 2026-12-07 (HTTP 403)
+- openFDA 510(k) clearances: newest source record 2026-11-29; pipeline last ran 2026-12-08T22:24Z; live request ok 25 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-06-29; pipeline last ran 2026-12-08T22:24Z; live request ok 1614 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-04T06:06Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-08T00:32Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-08T22:24Z. This does not show any source is reachable.
 
 ## Today (6 records in 6 stories)
 
@@ -120,4 +120,4 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 
 25 of 25 checks passed.
 
-Build: content id 2e0f4d904c, schema 2, generated 2026-12-08T00:32Z, workflow commit f3ef3b4. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id 2e0f4d904c, schema 2, generated 2026-12-08T22:24Z, workflow commit d76d1ee. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
