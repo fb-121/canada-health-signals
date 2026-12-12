@@ -1,4 +1,4 @@
-# HealthSignal, December 11, 2026
+# HealthSignal, December 12, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,11 +28,11 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-11T04:24Z; live request unproven 0 filings read, 0 unreadable; daily index not retrieved for 2026-12-07 (HTTP 403), 2026-12-08 (HTTP 403), 2026-12-09 (HTTP 403), 2026-12-10 (HTTP 403)
-- openFDA 510(k) clearances: newest source record 2026-11-29; pipeline last ran 2026-12-11T04:24Z; live request ok 25 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-11T04:24Z; live request ok 1709 rows read from the FDA list
+- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-12T04:12Z; live request unproven 0 filings read, 0 unreadable; daily index not retrieved for 2026-12-07 (HTTP 403), 2026-12-08 (HTTP 403), 2026-12-09 (HTTP 403), 2026-12-10 (HTTP 403), 2026-12-11 (HTTP 403)
+- openFDA 510(k) clearances: newest source record 2026-11-29; pipeline last ran 2026-12-12T04:12Z; live request ok 25 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-12T04:12Z; live request ok 1709 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-04T06:06Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-11T04:24Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-12T04:12Z. This does not show any source is reachable.
 
 ## Today (0 records in 0 stories)
 
@@ -172,14 +172,9 @@ No new records today.
 - Sivotec, Inc. reports $7.2M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2167670/000137647426000744/0001376474-26-000744-index.htm
 - Dualitas Therapeutics, Inc. amended its offering: $56.6M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/2091994/000123191926001674/0001231919-26-001674-index.htm
 
-### 2026-12-04
-- ExtRNA, Inc. reports $19.0M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/2168463/000216846326000001/0002168463-26-000001-index.htm
-- Ventaris Surgical, Inc. reports $18.0M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2109704/000123191926001667/0001231919-26-001667-index.htm
-- Ceresti Health, Inc. amended its offering: $16.0M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/1748143/000174814326000002/0001748143-26-000002-index.htm
-
 
 ## Data quality
 
 1 of 1 checks passed.
 
-Build: content id 360c68c44a, schema 2, generated 2026-12-11T04:24Z, workflow commit 5c47852. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id 360c68c44a, schema 2, generated 2026-12-12T04:12Z, workflow commit 79912d3. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
