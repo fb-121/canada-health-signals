@@ -1,4 +1,4 @@
-# HealthSignal, December 12, 2026
+# HealthSignal, December 13, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,11 +28,11 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-12T04:12Z; live request unproven 0 filings read, 0 unreadable; daily index not retrieved for 2026-12-07 (HTTP 403), 2026-12-08 (HTTP 403), 2026-12-09 (HTTP 403), 2026-12-10 (HTTP 403), 2026-12-11 (HTTP 403)
-- openFDA 510(k) clearances: newest source record 2026-11-29; pipeline last ran 2026-12-12T04:12Z; live request ok 25 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-12T04:12Z; live request ok 1709 rows read from the FDA list
+- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-13T02:52Z; live request unproven 0 filings read, 0 unreadable; daily index not retrieved for 2026-12-07 (HTTP 403), 2026-12-08 (HTTP 403), 2026-12-09 (HTTP 403), 2026-12-10 (HTTP 403), 2026-12-11 (HTTP 403)
+- openFDA 510(k) clearances: newest source record 2026-11-29; pipeline last ran 2026-12-13T02:52Z; live request ok 21 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-13T02:52Z; live request ok 1709 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-04T06:06Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-12T04:12Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-13T02:52Z. This does not show any source is reachable.
 
 ## Today (0 records in 0 stories)
 
@@ -159,22 +159,9 @@ No new records today.
 - FDA clears Rapid Aortic Dissection A, Rapid Aortic Dissection B (iSchemaview) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262882
 - FDA clears AISAP Abdomen (Aisap) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262719
 
-### 2026-12-05
-- Adara Therapeutics, LLC reports $3.5M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2168139/000216813926000001/0002168139-26-000001-index.htm
-- Jana Care, Inc. reports $2.1M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/1696563/000169656326000005/0001696563-26-000005-index.htm
-- PeopleOne Health, Inc. reports $35.1M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/1681977/000168197726000006/0001681977-26-000006-index.htm
-- MediBeacon Inc. reports $8.5M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/1601807/000160180726000004/0001601807-26-000004-index.htm
-- PacePoint Medical Inc. reports $5.8M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2168588/000216858826000001/0002168588-26-000001-index.htm
-- Concerto Biosciences, Inc. reports $5.2M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1918491/000191849126000002/0001918491-26-000002-index.htm
-- BigRiver Systems, Inc. reports $2.0M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/2168683/000216868326000001/0002168683-26-000001-index.htm
-- MediBeacon Inc. reports $13.3M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/1601807/000160180726000003/0001601807-26-000003-index.htm
-- PeopleOne Health, Inc. reports $8.8M sold in a option-based (SAFE or warrant, not stated) (money): https://www.sec.gov/Archives/edgar/data/1681977/000168197726000005/0001681977-26-000005-index.htm
-- Sivotec, Inc. reports $7.2M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2167670/000137647426000744/0001376474-26-000744-index.htm
-- Dualitas Therapeutics, Inc. amended its offering: $56.6M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/2091994/000123191926001674/0001231919-26-001674-index.htm
-
 
 ## Data quality
 
 1 of 1 checks passed.
 
-Build: content id 360c68c44a, schema 2, generated 2026-12-12T04:12Z, workflow commit 79912d3. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id 56d2316f00, schema 2, generated 2026-12-13T02:52Z, workflow commit a5dd1f4. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
