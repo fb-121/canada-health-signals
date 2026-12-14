@@ -1,4 +1,4 @@
-# HealthSignal, December 13, 2026
+# HealthSignal, December 14, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,11 +28,11 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-13T02:52Z; live request unproven 0 filings read, 0 unreadable; daily index not retrieved for 2026-12-07 (HTTP 403), 2026-12-08 (HTTP 403), 2026-12-09 (HTTP 403), 2026-12-10 (HTTP 403), 2026-12-11 (HTTP 403)
-- openFDA 510(k) clearances: newest source record 2026-11-29; pipeline last ran 2026-12-13T02:52Z; live request ok 21 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-13T02:52Z; live request ok 1709 rows read from the FDA list
+- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-14T02:29Z; live request unproven 0 filings read, 0 unreadable; daily index not retrieved for 2026-12-07 (HTTP 403), 2026-12-08 (HTTP 403), 2026-12-09 (HTTP 403), 2026-12-10 (HTTP 403), 2026-12-11 (HTTP 403)
+- openFDA 510(k) clearances: newest source record 2026-11-29; pipeline last ran 2026-12-14T02:29Z; live request ok 19 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-14T02:29Z; live request ok 1709 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-04T06:06Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-13T02:52Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-14T02:29Z. This does not show any source is reachable.
 
 ## Today (0 records in 0 stories)
 
@@ -164,4 +164,4 @@ No new records today.
 
 1 of 1 checks passed.
 
-Build: content id 56d2316f00, schema 2, generated 2026-12-13T02:52Z, workflow commit a5dd1f4. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id 56d2316f00, schema 2, generated 2026-12-14T02:29Z, workflow commit 9c5533c. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
