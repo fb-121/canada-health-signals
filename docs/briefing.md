@@ -1,4 +1,4 @@
-# HealthSignal, December 14, 2026
+# HealthSignal, December 15, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,15 +28,94 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-14T02:29Z; live request unproven 0 filings read, 0 unreadable; daily index not retrieved for 2026-12-07 (HTTP 403), 2026-12-08 (HTTP 403), 2026-12-09 (HTTP 403), 2026-12-10 (HTTP 403), 2026-12-11 (HTTP 403)
-- openFDA 510(k) clearances: newest source record 2026-11-29; pipeline last ran 2026-12-14T02:29Z; live request ok 19 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-14T02:29Z; live request ok 1709 rows read from the FDA list
+- SEC Form D daily index: newest source record 2026-12-14; pipeline last ran 2026-12-15T08:47Z; live request ok 1392 filings read, 0 unreadable
+- openFDA 510(k) clearances: newest source record 2026-12-04; pipeline last ran 2026-12-15T08:40Z; live request ok 29 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-15T08:40Z; live request ok 1709 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-04T06:06Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-14T02:29Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-15T08:40Z. This does not show any source is reachable.
 
-## Today (0 records in 0 stories)
+## Today (20 records in 20 stories)
 
-No new records today.
+1. **FDA clears a2z-Head-Triage (A2z Radiology Ai, Inc.)** (rules)
+   - FDA clears a2z-Head-Triage (A2z Radiology Ai, Inc.) [new | manufacturer_reported]
+     Product code QAS. The device or company name says AI. Not yet checked against FDA documents.
+     Dates: event 2026-12-04, filed None, detected 2026-12-15. Record K262771: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262771
+2. **FDA clears HipCheck 3D (Stryker Endoscopy)** (rules)
+   - FDA clears HipCheck 3D (Stryker Endoscopy) [new | inferred]
+     Product code QIH. Not on FDA's AI list. Guess from product code QIH, where 96% of clearances since 2016 are AI.
+     Dates: event 2026-12-03, filed None, detected 2026-12-15. Record K263215: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K263215
+3. **FDA clears Neurophet AQUA AD Plus (Neurophet., Inc.)** (rules)
+   - FDA clears Neurophet AQUA AD Plus (Neurophet., Inc.) [new | inferred]
+     Product code QIH. Not on FDA's AI list. Guess from product code QIH, where 96% of clearances since 2016 are AI.
+     Dates: event 2026-12-02, filed None, detected 2026-12-15. Record K262831: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262831
+4. **FDA clears NeuroBell Luna (NeuroBell, Ltd.)** (rules)
+   - FDA clears NeuroBell Luna (NeuroBell, Ltd.) [new | inferred]
+     Product code OMB. Not on FDA's AI list. Guess from product code OMB, where 36% of clearances since 2016 are AI.
+     Dates: event 2026-12-02, filed None, detected 2026-12-15. Record K262480: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262480
+5. **Vivace Therapeutics, Inc. reports $151.2M sold in a equity round** (money)
+   - Vivace Therapeutics, Inc. reports $151.2M sold in a equity round [new | official filing | equity round | no listing or SEC reporting found (not verified private)]
+     First sale 2026-12-07, filed 2026-12-14. Sold $151.2M of $151.2M offering to 8 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-12-07, filed 2026-12-14, detected 2026-12-15. Record Form D 0001630575-26-000005: https://www.sec.gov/Archives/edgar/data/1630575/000163057526000005/0001630575-26-000005-index.htm
+6. **Phoenix Kinetics Holdings, Inc. reports $6.2M sold in a equity round** (money)
+   - Phoenix Kinetics Holdings, Inc. reports $6.2M sold in a equity round [new | official filing | equity round | no listing or SEC reporting found (not verified private)]
+     First sale 2026-12-08, filed 2026-12-14. Sold $6.2M of $15.4M offering to 68 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-12-08, filed 2026-12-14, detected 2026-12-15. Record Form D 0002166970-26-000001: https://www.sec.gov/Archives/edgar/data/2166970/000216697026000001/0002166970-26-000001-index.htm
+7. **Cymbiotika Inc. reports $69.8M sold in a other securities** (money)
+   - Cymbiotika Inc. reports $69.8M sold in a other securities [recent | official filing | other securities | no listing or SEC reporting found (not verified private)]
+     First sale 2026-11-24, filed 2026-12-08. Sold $69.8M of $92.5M offering to 122 investors. Securities: equity, other (Conversion of SAFE's). Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-24, filed 2026-12-08, detected 2026-12-15. Record Form D 0002168456-26-000001: https://www.sec.gov/Archives/edgar/data/2168456/000216845626000001/0002168456-26-000001-index.htm
+8. **Magnus Medical, Inc. reports $19.0M sold in a equity round** (money)
+   - Magnus Medical, Inc. reports $19.0M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private)]
+     First sale 2026-11-24, filed 2026-12-08. Sold $19.0M of $35.0M offering to 5 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-24, filed 2026-12-08, detected 2026-12-15. Record Form D 0002057312-26-000003: https://www.sec.gov/Archives/edgar/data/2057312/000205731226000003/0002057312-26-000003-index.htm
+9. **Goldfinch Health Inc. reports $10.6M sold in a equity round** (money)
+   - Goldfinch Health Inc. reports $10.6M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private)]
+     First sale 2026-11-25, filed 2026-12-10. Sold $10.6M of $10.7M offering to 41 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-25, filed 2026-12-10, detected 2026-12-15. Record Form D 0001849219-26-000004: https://www.sec.gov/Archives/edgar/data/1849219/000184921926000004/0001849219-26-000004-index.htm
+10. **Archimedes Vascular, Inc. reports $9.4M sold in a equity round** (money)
+   - Archimedes Vascular, Inc. reports $9.4M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private)]
+     First sale 2026-11-30, filed 2026-12-14. Sold $9.4M of $16.6M offering to 20 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-30, filed 2026-12-14, detected 2026-12-15. Record Form D 0002169698-26-000001: https://www.sec.gov/Archives/edgar/data/2169698/000216969826000001/0002169698-26-000001-index.htm
+11. **KeyCare, Inc. reports $6.6M sold in a equity round** (money)
+   - KeyCare, Inc. reports $6.6M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 1 days late]
+     First sale 2026-11-20, filed 2026-12-08, 1 days after the 2026-12-07 deadline. Sold $6.6M of $12.0M offering to 19 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-20, filed 2026-12-08, detected 2026-12-15. Record Form D 0001898572-26-000003: https://www.sec.gov/Archives/edgar/data/1898572/000189857226000003/0001898572-26-000003-index.htm
+12. **ADENOCYTE INC. reports $5.7M sold in a equity round** (money)
+   - ADENOCYTE INC. reports $5.7M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 11 days late]
+     First sale 2026-11-12, filed 2026-12-08, 11 days after the 2026-11-27 deadline. Sold $5.7M of $10.1M offering to 8 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-12, filed 2026-12-08, detected 2026-12-15. Record Form D 0001214659-26-015209: https://www.sec.gov/Archives/edgar/data/2167600/000121465926015209/0001214659-26-015209-index.htm
+13. **Linus Biotechnology Inc. reports $4.0M sold in a equity round** (money)
+   - Linus Biotechnology Inc. reports $4.0M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private)]
+     First sale 2026-11-23, filed 2026-12-08. Sold $4.0M of $6.4M offering to 13 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-23, filed 2026-12-08, detected 2026-12-15. Record Form D 0001918153-26-000001: https://www.sec.gov/Archives/edgar/data/1918153/000191815326000001/0001918153-26-000001-index.htm
+14. **Balosmark, Inc. reports $2.9M sold in a equity round** (money)
+   - Balosmark, Inc. reports $2.9M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private)]
+     First sale 2026-11-30, filed 2026-12-09. Sold $2.9M of $2.9M offering to 28 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-30, filed 2026-12-09, detected 2026-12-15. Record Form D 0002080612-26-000072: https://www.sec.gov/Archives/edgar/data/2168397/000208061226000072/0002080612-26-000072-index.htm
+15. **Inbox Health Corp. reports $2.0M sold in a other securities** (money)
+   - Inbox Health Corp. reports $2.0M sold in a other securities [recent | official filing | other securities | no listing or SEC reporting found (not verified private)]
+     First sale 2026-11-24, filed 2026-12-09. Sold $2.0M of $5.0M offering to 6 investors. Securities: debt, option to acquire. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-24, filed 2026-12-09, detected 2026-12-15. Record Form D 0001693862-26-000002: https://www.sec.gov/Archives/edgar/data/1693862/000169386226000002/0001693862-26-000002-index.htm
+16. **AJNA BioSciences PBC reports $2.5M sold in a mixed equity and debt** (money)
+   - AJNA BioSciences PBC reports $2.5M sold in a mixed equity and debt [historical | official filing | mixed equity and debt | no listing or SEC reporting found (not verified private) | filed 425 days late]
+     First sale 2025-09-30, filed 2026-12-14, 425 days after the 2025-10-15 deadline. Sold $2.5M of an open-ended offering to 25 investors. Securities: equity, debt. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2025-09-30, filed 2026-12-14, detected 2026-12-15. Record Form D 0001900590-26-000004: https://www.sec.gov/Archives/edgar/data/1900590/000190059026000004/0001900590-26-000004-index.htm
+17. **Bionano Genomics, Inc. reports $25.0M sold in a public-company private placement** (money)
+   - Bionano Genomics, Inc. reports $25.0M sold in a public-company private placement [new | official filing | public-company private placement | listed (Nasdaq: BNGO)]
+     First sale 2026-12-01, filed 2026-12-11. Sold $25.0M of $25.0M offering to 9 investors. Securities: equity, option to acquire. Ownership: listed (Nasdaq: BNGO).
+     Dates: event 2026-12-01, filed 2026-12-11, detected 2026-12-15. Record Form D 0001411690-26-000064: https://www.sec.gov/Archives/edgar/data/1411690/000141169026000064/0001411690-26-000064-index.htm
+18. **Pneuma Respiratory, Inc. amended its offering: $18.9M sold (other securities)** (money)
+   - Pneuma Respiratory, Inc. amended its offering: $18.9M sold (other securities) [historical | official filing | other securities | no listing or SEC reporting found (not verified private) | filed 161 days late]
+     First sale 2026-06-18, filed 2026-12-11, 161 days after the 2026-07-03 deadline. Sold $18.9M of an open-ended offering to 91 investors. Securities: equity, option to acquire, other (Common Stock and Warrants to Purchase Common Stock). Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-06-18, filed 2026-12-11, detected 2026-12-15. Record Form D 0000935836-26-000669: https://www.sec.gov/Archives/edgar/data/1701794/000093583626000669/0000935836-26-000669-index.htm
+19. **Biomimetics Innovations Ltd amended its offering: $4.3M sold (equity round)** (money)
+   - Biomimetics Innovations Ltd amended its offering: $4.3M sold (equity round) [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 475 days late]
+     First sale 2025-08-06, filed 2026-12-09, 475 days after the 2025-08-21 deadline. Sold $4.3M of $11.4M offering to 19 investors. Securities: equity. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2025-08-06, filed 2026-12-09, detected 2026-12-15. Record Form D 0002080802-26-000001: https://www.sec.gov/Archives/edgar/data/2080802/000208080226000001/0002080802-26-000001-index.htm
+20. **Luminary Therapeutics, Inc. amended its offering: $3.0M sold (other securities)** (money)
+   - Luminary Therapeutics, Inc. amended its offering: $3.0M sold (other securities) [historical | official filing | other securities | no listing or SEC reporting found (not verified private) | filed 407 days late]
+     First sale 2025-10-14, filed 2026-12-10, 407 days after the 2025-10-29 deadline. Sold $3.0M of $12.4M offering to 26 investors. Securities: equity, option to acquire. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2025-10-14, filed 2026-12-10, detected 2026-12-15. Record Form D 0001437749-26-039376: https://www.sec.gov/Archives/edgar/data/1793860/000143774926039376/0001437749-26-039376-index.htm
 
 ## Open data-quality issues
 
@@ -162,6 +241,6 @@ No new records today.
 
 ## Data quality
 
-1 of 1 checks passed.
+113 of 113 checks passed.
 
-Build: content id 56d2316f00, schema 2, generated 2026-12-14T02:29Z, workflow commit 9c5533c. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id 27d9a09521, schema 2, generated 2026-12-15T08:47Z, workflow commit ec82d29. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.

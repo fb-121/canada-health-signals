@@ -1,0 +1,15 @@
+{
+ "cik": "0001411690",
+ "exchanges": [
+  "Nasdaq"
+ ],
+ "fetched": "2026-12-15",
+ "files_periodic_reports": true,
+ "name": "Bionano Genomics, Inc.",
+ "sic": "3826",
+ "sic_description": "Laboratory Analytical Instruments",
+ "state_of_incorporation": "DE",
+ "tickers": [
+  "BNGO"
+ ]
+}
