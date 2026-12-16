@@ -28,11 +28,11 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record 2026-12-15; pipeline last ran 2026-12-16T05:03Z; live request ok 287 filings read, 0 unreadable
-- openFDA 510(k) clearances: newest source record 2026-12-04; pipeline last ran 2026-12-16T05:02Z; live request ok 29 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-16T05:02Z; live request ok 1709 rows read from the FDA list
+- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-16T20:17Z; live request unproven 0 filings read, 0 unreadable; no new index to read this run, so no filing was retrieved
+- openFDA 510(k) clearances: newest source record 2026-12-04; pipeline last ran 2026-12-16T20:17Z; live request ok 29 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-16T20:17Z; live request ok 1709 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-04T06:06Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-16T05:02Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-16T20:17Z. This does not show any source is reachable.
 
 ## Today (7 records in 7 stories)
 
@@ -205,4 +205,4 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 
 43 of 43 checks passed.
 
-Build: content id 037a78b819, schema 2, generated 2026-12-16T05:03Z, workflow commit be04704. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id 037a78b819, schema 2, generated 2026-12-16T20:17Z, workflow commit 05e68b5. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.

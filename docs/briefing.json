@@ -1,7 +1,7 @@
 {
  "title": "HealthSignal",
  "schema_version": 2,
- "generated_utc": "2026-12-16T05:03Z",
+ "generated_utc": "2026-12-16T20:17Z",
  "date": "2026-12-16",
  "method": {
   "what_this_is": "HealthSignal is a source-linked healthcare technology intelligence briefing for founders, operators and people interested in the future of medicine. It is designed from a Canadian perspective and is US-first: current coverage is FDA clearances of AI-enabled medical devices and private financings by healthcare companies from SEC Form D filings, both US sources. It does not yet cover Canadian regulatory or financing data. Every record links to an official source. Facts come from those records. Analysis is written by a reviewer and labelled as interpretation. Nothing here is investment or legal advice.",
@@ -39,11 +39,11 @@
   ]
  },
  "build": {
-  "generated_utc": "2026-12-16T05:03Z",
+  "generated_utc": "2026-12-16T20:17Z",
   "schema_version": 2,
   "records_today": 7,
   "content_id": "037a78b819",
-  "workflow_commit": "be04704"
+  "workflow_commit": "05e68b5"
  },
  "source_freshness": {
   "fda_510k_summaries": {
@@ -61,14 +61,14 @@
    "verdict": "access_restriction"
   },
   "fda_ai_device_list": {
-   "checked_at": "2026-12-16T05:02Z",
+   "checked_at": "2026-12-16T20:17Z",
    "devices": 1709,
    "latest_decision_date": "2026-09-30",
    "live": "ok",
    "live_detail": "1709 rows read from the FDA list"
   },
   "openfda_510k": {
-   "checked_at": "2026-12-16T05:02Z",
+   "checked_at": "2026-12-16T20:17Z",
    "errors": 0,
    "fetched": 29,
    "latest_decision_date": "2026-12-04",
@@ -76,12 +76,12 @@
    "live_detail": "29 clearances returned by the API"
   },
   "sec_form_d": {
-   "checked_at": "2026-12-16T05:03Z",
-   "filings_read": 287,
-   "items": 7,
-   "latest_index_date": "2026-12-15",
-   "live": "ok",
-   "live_detail": "287 filings read, 0 unreadable",
+   "checked_at": "2026-12-16T20:17Z",
+   "filings_read": 0,
+   "items": 0,
+   "latest_index_date": null,
+   "live": "unproven",
+   "live_detail": "0 filings read, 0 unreadable; no new index to read this run, so no filing was retrieved",
    "unreadable": 0
   }
  },
@@ -92,7 +92,7 @@
    "failures": 0,
    "errors": 0,
    "passed": 70,
-   "ran_at": "2026-12-16T05:02Z"
+   "ran_at": "2026-12-16T20:17Z"
   },
   "note": "Fixture tests use reconstructed records and no network. They do not show a source is reachable. See live in source_freshness."
  },
