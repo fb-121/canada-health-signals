@@ -1,0 +1,501 @@
+nct_id,title,category,study_type,sponsor,sponsor_class,completion_date,years_since_completion,posted_results,linked_result_publication,dark
+NCT00011583,Robot Assisted Upper Limb Neuro-Rehabilitation,rehab_robotics,INTERVENTIONAL,US Department of Veterans Affairs,FED,2003-12,23.0,False,False,True
+NCT00343304,Pilot Study - Comparison of Upper Body Ergometer Vs. Robot in Upper Extremity Motor Recovery Post-Stroke,surgical_robotics,INTERVENTIONAL,Burke Rehabilitation Hospital,OTHER,2006-05,20.6,False,False,True
+NCT00729625,Air Muscle and Task Practice in Upper Limb Stroke Rehab,exoskeletons,INTERVENTIONAL,Eunice Kennedy Shriver National Institute of Child Health and Human Development (NICHD),NIH,2007-03,19.8,False,False,True
+NCT00454831,Efficacy and Safety of HEP-40 Chitosan for Mild to Moderately Elevated Cholesterol,exoskeletons,INTERVENTIONAL,DNP Canada,INDUSTRY,2007-09,19.3,False,False,True
+NCT00396708,Wearable Robotic Functional Assistance for Stroke Rehabilitation,rehab_robotics,INTERVENTIONAL,Myomo,INDUSTRY,2007-12,19.0,False,False,True
+NCT00627107,A Study Testing Safety and Tolerance of the ReWalk Exoskeleton Suit,exoskeletons,INTERVENTIONAL,"ReWalk Robotics, Inc.",INDUSTRY,2009-01,17.9,False,False,True
+NCT00792961,Real Time Microscopic Imaging During Robot Assisted Prostate Cancer Surgery,surgical_robotics,INTERVENTIONAL,Peter Delaney,INDUSTRY,2009-12,17.0,False,False,True
+NCT01338948,Image-guided Minimally Invasive Robotic Surgery Using Preoperative CT Scan for Gastric Cancer Patients,surgical_robotics,INTERVENTIONAL,Yonsei University,OTHER,2009-12,17.0,False,False,True
+NCT00872053,Effect of Robot-assisted Training on Foot Drop in Multiple Sclerosis,rehab_robotics,INTERVENTIONAL,US Department of Veterans Affairs,FED,2010-01,16.9,False,False,True
+NCT00843128,The Effectiveness of Locomotor Therapy Using Robot-Driven Gait Orthosis System in Multiple Sclerosis Patients,rehab_robotics,INTERVENTIONAL,Hadassah Medical Organization,OTHER,2010-08,16.3,False,False,True
+NCT00918762,Transoral Robotic Surgery or Standard Surgery in Treating Patients With Benign or Malignant Tumors of the Larynx and Pharynx,surgical_robotics,INTERVENTIONAL,Barbara Ann Karmanos Cancer Institute,OTHER,2010-10,16.2,False,False,True
+NCT01088230,The Impact of Botox® During Robotic Rehabilitation of the Wrist Following Stroke,rehab_robotics,INTERVENTIONAL,New York Presbyterian Hospital,OTHER,2010-11,16.1,False,False,True
+NCT01042743,Laparoscopic Surgery Versus Robot Surgery for Right-side Colon Cancer: Short-term Outcome of a Randomised Clinical Trial,surgical_robotics,INTERVENTIONAL,Kyungpook National University Hospital,OTHER,2011-12,15.0,False,False,True
+NCT02711566,Robot-based Rehabilitation of Upper Limb Impairment in Multiple Sclerosis,rehab_robotics,INTERVENTIONAL,Fondazione Don Carlo Gnocchi ETS,OTHER,2011-12,15.0,False,False,True
+NCT01495130,Transrectal Ultrasound (TRUS) in Finding Tumors During Robotic-Assisted Laparoscopic Surgery,surgical_robotics,INTERVENTIONAL,University of Southern California,OTHER,2012-12,14.0,False,False,True
+NCT01251549,Safety and Performance Evaluation of ReWalk Reciprocating Gait Orthosis (RGO),exoskeletons,INTERVENTIONAL,"ReWalk Robotics, Inc.",INDUSTRY,2013-03,13.8,False,False,True
+NCT01726998,Effects of Locomotion Training With Assistance of a Robot-Driven Gait Orthosis in Hemiparetic Patients After Subacute Stroke,rehab_robotics,INTERVENTIONAL,Yonsei University,OTHER,2013-05,13.6,False,False,True
+NCT01865929,Minimally Invasive Benign Hysterectomy,surgical_robotics,INTERVENTIONAL,Region Skane,OTHER,2013-06,13.5,False,False,True
+NCT01811095,A Randomized Controlled Trial of a Robotic Simulation Curriculum to Teach Robotic Suturing,surgical_robotics,INTERVENTIONAL,McGill University,OTHER,2013-06,13.5,False,False,True
+NCT00878085,Functional Magnetic Resonance Imaging (fMRI) and Robot-Assisted Practice of Activities of Daily Living,rehab_robotics,INTERVENTIONAL,Medical College of Wisconsin,OTHER,2013-06,13.5,False,False,True
+NCT01435694,Robot-assisted Gait Training in Multiple Sclerosis Subjects,rehab_robotics,INTERVENTIONAL,University Hospital of Ferrara,OTHER,2013-06,13.5,False,False,True
+NCT01287975,Brain Computer Interface (BCI) Technology for Stroke Hand Rehabilitation,rehab_robotics,INTERVENTIONAL,Tan Tock Seng Hospital,OTHER,2013-06,13.5,False,False,True
+NCT01657994,Combined Functional Electrical Stimulation & Robotic Gait Training for Children With Cerebral Palsy,rehab_robotics,INTERVENTIONAL,"Children's Hospital Medical Center, Cincinnati",OTHER,2013-09,13.3,False,False,True
+NCT02108431,Prospective Randomized Trial Comparing Urinary Diversion After Robot-assisted Radical Prostatectomy,surgical_robotics,INTERVENTIONAL,St. Antonius Hospital Gronau,OTHER,2013-11,13.1,False,False,True
+NCT01828398,tDCS and Robotic Therapy in Stroke,rehab_robotics,INTERVENTIONAL,University Hospital of Ferrara,OTHER,2013-11,13.1,False,False,True
+NCT02053233,Robot-assisted Training for Stroke Recovery,rehab_robotics,INTERVENTIONAL,Pusan National University,OTHER,2013-12,13.0,False,False,True
+NCT01969487,Effect of Preoperative Simulator Warmup on Intraoperative Robotic Surgical Skills,surgical_robotics,INTERVENTIONAL,Johns Hopkins University,OTHER,2014-06,12.5,False,False,True
+NCT02066246,Lung Function After Robot-assisted Radical Prostate Ectomy,surgical_robotics,INTERVENTIONAL,Universitätsklinikum Hamburg-Eppendorf,OTHER,2014-09,12.3,False,False,True
+NCT01883843,Efficacy of TOCT and (tDCS) for Gait Improvement in Patients With Chronic Stroke,rehab_robotics,INTERVENTIONAL,University Hospital of Ferrara,OTHER,2014-09,12.3,False,False,True
+NCT01187160,Transoral Robotic Surgery (TORS) for Sleep Apnea,surgical_robotics,INTERVENTIONAL,University of Pennsylvania,OTHER,2014-11,12.1,False,False,True
+NCT02125929,"Comparative Study of Robotic, Laparoscopic and Open Surgery for Enucleation of Benign Pancreatic Neoplasms",surgical_robotics,INTERVENTIONAL,Peking Union Medical College Hospital,OTHER,2014-12,12.0,False,False,True
+NCT03093675,Robotic Assisted Surgery for Treatment of Gynecological Diseases: Pilot Study,surgical_robotics,INTERVENTIONAL,SOFAR S.p.A.,INDUSTRY,2014-12-09,12.0,False,False,True
+NCT03243123,Upper Limb Robotic Rehabilitation After Stroke,rehab_robotics,INTERVENTIONAL,Università degli Studi di Brescia,OTHER,2014-12-23,12.0,False,False,True
+NCT02834533,Role of Virtual Reality in MS Rehabilitation,rehab_robotics,INTERVENTIONAL,IRCCS Centro Neurolesi Bonino Pulejo,OTHER,2015-01,11.9,False,False,True
+NCT01550406,Use of Polyethylene Glycolic Acid or Tachocomb to Prevent Pancreatic Fistula Following Distal Pancreatectomy,surgical_robotics,INTERVENTIONAL,Seoul National University Hospital,OTHER,2015-04,11.7,False,False,True
+NCT02118974,Randomized Clinical Trial Comparing Conventional Laparoscopic and Robot-Assisted Laparoscopic Hysterectomy,surgical_robotics,INTERVENTIONAL,Milton S. Hershey Medical Center,OTHER,2015-04,11.7,False,False,True
+NCT01821209,A Study of Intra-operative Autologous Retropubic Urethral Sling on Urinary Control After Robot Assisted Radical Prostatectomy,surgical_robotics,INTERVENTIONAL,"University of California, San Francisco",OTHER,2015-05,11.6,False,False,True
+NCT02336321,Daily-life Brain Control Of A Hand Exoskeleton After Cervical Spinal Cord Injury,exoskeletons,INTERVENTIONAL,University Hospital Tuebingen,OTHER,2015-05,11.6,False,False,True
+NCT01767480,Effects of Intensive Robot-assisted Therapy in Patients With Subacute Stroke,rehab_robotics,INTERVENTIONAL,Chang Gung Memorial Hospital,OTHER,2015-05,11.6,False,False,True
+NCT01760512,Clinical and Health Economic Impact of Robot-assisted Surgery vs Conventional Laparoscopy : the Case of Gastric Bypass,surgical_robotics,INTERVENTIONAL,IHU Strasbourg,OTHER,2015-06,11.5,False,False,True
+NCT02357056,Randomized Controlled Evaluation of Robotic Cardiac Surgery Training Modalities,surgical_robotics,INTERVENTIONAL,London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's,OTHER,2015-07,11.4,False,False,True
+NCT02512289,"Impact of Non-invasive Brain Stimulation, Associated With Upper Limb Robot-assisted Therapy, on Motor Recuperation",rehab_robotics,INTERVENTIONAL,Cliniques universitaires Saint-Luc- Université Catholique de Louvain,OTHER,2015-07-30,11.4,False,False,True
+NCT02803255,AAN Robotic Therapy in SCI,exoskeletons,INTERVENTIONAL,William Marsh Rice University,OTHER,2015-09,11.3,False,False,True
+NCT02360241,Light Needle Positioning Robot Under MRI Guidance,surgical_robotics,INTERVENTIONAL,"University Hospital, Grenoble",OTHER,2015-10,11.2,False,False,True
+NCT03110718,Role of Armeo-Power and Muscle Vibration in Upper Limb Rehabilitation,rehab_robotics,INTERVENTIONAL,IRCCS Centro Neurolesi Bonino Pulejo,OTHER,2015-10-01,11.2,False,False,True
+NCT02347956,The Safety and Feasibility of Reduced Port Robotic Distal Gastrectomy Using Single-site for Surgical Treatment of Early Gastric Cancer,surgical_robotics,INTERVENTIONAL,Yonsei University,OTHER,2015-11,11.1,False,False,True
+NCT07033442,Effects Of Anaesthesia on Intraocular Pressure in Robotic Prostate Surgery,surgical_robotics,INTERVENTIONAL,Ataturk Training and Research Hospital,OTHER,2015-12-24,11.0,False,False,True
+NCT03335449,Effects on Respiratory Mechanics of Two Different Ventilation Strategies During Robotic-Gynecological Surgery,surgical_robotics,INTERVENTIONAL,SPINAZZOLA GIORGIA,OTHER,2015-12-30,11.0,False,False,True
+NCT02457390,The Value of CE-LUS During Robot-assisted Surgery for Primary Colorectal Cancer,surgical_robotics,INTERVENTIONAL,Odense University Hospital,OTHER,2016-01,10.9,False,False,True
+NCT02536014,Effect of Dexmedetomidine on Heart-rate Corrected QT(QTc) Interval Prolongation During Robotic-assisted Laparoscopic Radical Prostatectomy -Randomized Blind Clinical Trial-,surgical_robotics,INTERVENTIONAL,Yonsei University,OTHER,2016-01,10.9,False,False,True
+NCT01552733,Robotic Therapy Early After Stroke Events,rehab_robotics,INTERVENTIONAL,NHS Greater Glasgow and Clyde,OTHER,2016-03-16,10.8,False,False,True
+NCT02569190,Effect of Robot-assisted Gait Training on Brain Reorganization in Hemiplegic Patients,rehab_robotics,INTERVENTIONAL,"Veterans Health Service Medical Center, Seoul, Korea",OTHER,2016-03,10.8,False,False,True
+NCT02759627,"Does Isolated Robotic-Assisted Gait Training Improve Functional Status, Daily Living And Quality Of Life In Stroke?",rehab_robotics,INTERVENTIONAL,Istanbul University,OTHER,2016-03,10.8,False,False,True
+NCT01668407,Robot Walking Rehabilitation in Parkinson's Disease,rehab_robotics,INTERVENTIONAL,IRCCS San Raffaele Roma,OTHER,2016-03-31,10.7,False,False,True
+NCT02748044,Validation of the Utility of Rare Disease Intelligence Platform,ai_devices,INTERVENTIONAL,Sun Yat-sen University,OTHER,2016-04,10.7,False,False,True
+NCT02599259,Using Artificial Intelligence to Measure and Optimize Adherence in Patients on Anticoagulation Therapy.,ai_devices,INTERVENTIONAL,AiCure,INDUSTRY,2016-04,10.7,False,False,True
+NCT02726204,Evaluation of a Wearable Exoskeleton for Functional Arm Training,exoskeletons,INTERVENTIONAL,NYU Langone Health,OTHER,2016-05-05,10.6,False,False,True
+NCT01349478,The Effects of Passive Gait Training in Complete Motor Spinal Cord Injury (SCI),rehab_robotics,INTERVENTIONAL,Dr. Gabriel Zeilig,OTHER_GOV,2016-05,10.6,False,False,True
+NCT02139553,Effect of Rhythmic Upper-limb Training in Stroke Patients,rehab_robotics,INTERVENTIONAL,Cliniques universitaires Saint-Luc- Université Catholique de Louvain,OTHER,2016-06,10.5,False,False,True
+NCT02934646,Powered Exoskeleton for the Treatment of Elbow Spasticity,rehab_robotics,INTERVENTIONAL,Auxilium Vitae Volterra,OTHER,2016-07,10.4,False,False,True
+NCT01907139,Comparative Efficacy Research of Robot-Assisted Therapy With and Without Constraint-Induced Therapy in Stroke Rehabilitation,rehab_robotics,INTERVENTIONAL,"Taipei Tzu Chi Hospital, Buddhist Tzu Chi Medical Foundation",OTHER,2016-07-31,10.4,False,False,True
+NCT02694302,Clinical Trial of Robot-assisted-gait-training (RAGT) in Stroke Patients,rehab_robotics,INTERVENTIONAL,"P&S Mechanics Co., Ltd.",INDUSTRY,2016-07,10.4,False,False,True
+NCT02454504,Quality of Awakening and Impact on Cognitive Function After Administration of Sugammadex in Robotic Radical Cystectomy,surgical_robotics,INTERVENTIONAL,Regina Elena Cancer Institute,OTHER,2016-08,10.3,False,False,True
+NCT01817088,Sub-thalamic Nucleus Stimulation in Parkinson Disease,surgical_robotics,INTERVENTIONAL,"University Hospital, Bordeaux",OTHER,2016-09-09,10.3,False,False,True
+NCT01544790,Robot-assisted Thoraco-laparoscopic Esophagectomy Versus Open Transthoracic Esophagectomy,surgical_robotics,INTERVENTIONAL,UMC Utrecht,OTHER,2016-08,10.3,False,False,True
+NCT02883270,Effects of Robotic-assisted Gait Training In Non-Ambulatory Patients After Guillain-Barré Syndrome,rehab_robotics,INTERVENTIONAL,Junwei Hao,OTHER,2016-08,10.3,False,False,True
+NCT02254343,Effects of Proximal and Distal Robot-assisted Therapy Combined With Functional Training,rehab_robotics,INTERVENTIONAL,Chang Gung Memorial Hospital,OTHER,2016-09,10.3,False,False,True
+NCT02267798,Repetitive Arm Training + FES on Upper Extremity Motor Recovery in Sub-acute Stroke Survivors,rehab_robotics,INTERVENTIONAL,University Hospital of Ferrara,OTHER,2016-11,10.1,False,False,True
+NCT02497703,Interactive Exoskeleton Robot for Walking - Knee Joint,exoskeletons,INTERVENTIONAL,Chinese University of Hong Kong,OTHER,2016-12-31,10.0,False,False,True
+NCT02471248,Interactive Exoskeleton Robot for Walking - Ankle Joint,exoskeletons,INTERVENTIONAL,Chinese University of Hong Kong,OTHER,2016-12-31,10.0,False,False,True
+NCT05815823,Effect of Robotic Therapy on Upper Extremity With Stroke,rehab_robotics,INTERVENTIONAL,Istanbul Physical Medicine Rehabilitation Training and Research Hospital,OTHER_GOV,2017-01-01,10.0,False,False,True
+NCT02680691,Robot Assisted Gait Training in Patients With Infratentorial Stroke,rehab_robotics,INTERVENTIONAL,"National Rehabilitation Center, Seoul, Korea",OTHER_GOV,2016-12,10.0,False,False,True
+NCT01945515,Robotic-assisted Gait Training Combined With Transcranial Direct Current Stimulation to Maximize Gait Recovery After Stroke,rehab_robotics,INTERVENTIONAL,Seoul National University Hospital,OTHER,2016-12,10.0,False,False,True
+NCT03589131,Robotic-assisted Versus Conventional Laparoscopic Approach for Rectal Cancer Surgery,surgical_robotics,INTERVENTIONAL,"National Cancer Institute, Egypt",OTHER,2017-01-12,9.9,False,False,True
+NCT04328168,Comparision Of The Effectiveness Of Physiotherapy Methods,rehab_robotics,INTERVENTIONAL,Kayseri Education and Research Hospital,OTHER_GOV,2017-01-15,9.9,False,False,True
+NCT02977143,Positive End-expiratory Pressure-induced Increase in Central Venous Pressure as a Predictor of Fluid Responsiveness in Robot-assisted Laparoscopic Surgery,surgical_robotics,INTERVENTIONAL,Seoul National University Hospital,OTHER,2017-03,9.8,False,False,True
+NCT01932216,"Cosmesis, Patient Satisfaction and Quality of Life After da Vinci Single Site and Multiport Laparoscopic Cholecystectomy",surgical_robotics,INTERVENTIONAL,Intuitive Surgical,INDUSTRY,2017-03,9.8,False,False,True
+NCT03039946,Automated Closed-Loop Versus Restrictive Fluid Therapy in Abdominal Surgery,surgical_robotics,INTERVENTIONAL,Erasme University Hospital,OTHER,2017-03,9.8,False,False,True
+NCT03104881,Comparisons of Two Types of Rehabilitation Robot for Upper Extremities,rehab_robotics,INTERVENTIONAL,"National Rehabilitation Center, Seoul, Korea",OTHER_GOV,2017-03,9.8,False,False,True
+NCT02243670,Using Artificial Intelligence To Monitor Medication Adherence in Opioid Replacement Therapy,ai_devices,INTERVENTIONAL,AiCure,INDUSTRY,2017-03,9.8,False,False,True
+NCT02410915,A Comparison Between the Exoskeleton Hybrid Assistive Limb and Conventional Gait Training Early After Stroke,exoskeletons,INTERVENTIONAL,Danderyd Hospital,OTHER,2017-05,9.6,False,False,True
+NCT02962453,Evaluation of Gait Rehabilitation Robot of an End-Effector on Neuro-Muscular Pathway in Patients After Knee Arthroplasty,rehab_robotics,INTERVENTIONAL,Ulsan University Hospital,OTHER,2017-05-15,9.6,False,False,True
+NCT03110120,Interest of Serratus Plane Block in Postoperative Analgesia for Robot-assisted Surgery,surgical_robotics,INTERVENTIONAL,Cliniques universitaires Saint-Luc- Université Catholique de Louvain,OTHER,2017-06,9.5,False,False,True
+NCT03162263,Improving Functional Outcomes and Neuroplasticity by Using Ekso,exoskeletons,INTERVENTIONAL,IRCCS Centro Neurolesi Bonino Pulejo,OTHER,2017-07-01,9.5,False,False,True
+NCT03623971,Validation of a Universal Cataract Intelligence Platform,ai_devices,INTERVENTIONAL,Sun Yat-sen University,OTHER,2017-06-01,9.5,False,False,True
+NCT01847703,Robotic Versus Abdominal Surgery for Endometrial Cancer,surgical_robotics,INTERVENTIONAL,Karolinska Institutet,OTHER,2017-07,9.4,False,False,True
+NCT03239301,Robotic-assisted Upper Extremity Training in Spinal Cord Injury Patients,rehab_robotics,INTERVENTIONAL,Ankara Physical Medicine and Rehabilitation Education and Research Hospital,OTHER,2017-08-01,9.4,False,False,True
+NCT02269020,Neck Dissection Via a Robot-assisted Transaxillary Approach in Patients With Squamous Cell Carcinoma of the Epi-larynx,surgical_robotics,INTERVENTIONAL,Centre Hospitalier Universitaire de Nīmes,OTHER,2017-09-14,9.3,False,False,True
+NCT03096769,Ergonomics in Robotic Surgery,surgical_robotics,INTERVENTIONAL,Mayo Clinic,OTHER,2017-08-31,9.3,False,False,True
+NCT03067532,Assessment of Educational Effect of Home-made Robotic Surgery Simulator for Novice Robotic Surgeons,surgical_robotics,INTERVENTIONAL,Yonsei University,OTHER,2017-09-01,9.3,False,False,True
+NCT05102682,Robotics for Mobility Rehabilitation in MS,exoskeletons,INTERVENTIONAL,East Kent Hospitals University NHS Foundation Trust,OTHER_GOV,2017-09-12,9.3,False,False,True
+NCT02325947,Efficacy of Hand Exoskeleton Controlled by BCI in Post Stroke Patients,exoskeletons,INTERVENTIONAL,Russian Academy of Medical Sciences,OTHER,2017-09,9.3,False,False,True
+NCT05909774,Assessment of the Interest of the Atalante Device for Patients With Manual Wheelchairs,exoskeletons,INTERVENTIONAL,Wandercraft,INDUSTRY,2017-09-08,9.3,False,False,True
+NCT02843828,Gait Pattern Analysis and Feasibility of Gait Training With a Walking Assist Robot in Stroke Patients and Elderly Adults,exoskeletons,INTERVENTIONAL,Samsung Medical Center,OTHER,2017-09-01,9.3,False,False,True
+NCT03307954,Bone Mineral Density Ekso Therapy Study,exoskeletons,INTERVENTIONAL,Sheffield Teaching Hospitals NHS Foundation Trust,OTHER,2017-09-14,9.3,False,False,True
+NCT03010813,A Novel Robotic System for Single Port and Natural Orifice Transluminal Endoscopic Surgery,surgical_robotics,INTERVENTIONAL,Chinese University of Hong Kong,OTHER,2017-10,9.2,False,False,True
+NCT06622447,Beta-glucan-chitin-chitosan Polymer Supplement in Overweight/Obese Subjects: Cardiovascular Risk Biomarkers (QUITOVASC),exoskeletons,INTERVENTIONAL,Fundació Institut de Recerca de l'Hospital de la Santa Creu i Sant Pau,OTHER,2017-10-24,9.1,False,False,True
+NCT03048968,The Effect of a Walking Assist Robot on Gait Function and Brain Activity in Stroke Patients and Elderly Adults,exoskeletons,INTERVENTIONAL,Samsung Medical Center,OTHER,2017-10-23,9.1,False,False,True
+NCT03758586,Spatial Skill Training for Robot-assisted Surgery,surgical_robotics,INTERVENTIONAL,Rambam Health Care Campus,OTHER,2018-01-01,9.0,False,False,True
+NCT03954912,Comparative Outcomes Between Image-based Versus Imageless Robot-assisted Unicondylar Knee Arthroplasty,surgical_robotics,INTERVENTIONAL,Ramathibodi Hospital,OTHER,2018-01-01,9.0,False,False,True
+NCT03207490,Robotics for Rehabilitation of Hand and Fingers After Stroke,rehab_robotics,INTERVENTIONAL,"IRCCS San Camillo, Venezia, Italy",OTHER,2017-12,9.0,False,False,True
+NCT06352762,The Effects of Upper Extremity Robotic Rehabilitation in Children With Spastic Hemiparetic Cerebral Palsy,rehab_robotics,INTERVENTIONAL,Izmir Bakircay University,OTHER,2017-12-15,9.0,False,False,True
+NCT02496026,Transcranial Direct Current Stimulation and Robotic Therapy in Upper Limb Motor Recovery After Stroke,rehab_robotics,INTERVENTIONAL,Auxilium Vitae Volterra,OTHER,2017-12-22,9.0,False,False,True
+NCT03452059,Evaluation of the Effectiveness and Safety of AI-Robotics,exoskeletons,INTERVENTIONAL,"AI-Robotics Technology Co., Ltd",INDUSTRY,2018-01-13,8.9,False,False,True
+NCT02793635,Indego Exoskeleton After SCI,exoskeletons,INTERVENTIONAL,Parker Hannifin Corporation,INDUSTRY,2018-03,8.8,False,False,True
+NCT03326011,Effect of Gait Training With a Walking Assist Robot on Gait Function and Balance in Patients With Chronic Stroke,exoskeletons,INTERVENTIONAL,Samsung Medical Center,OTHER,2018-02-28,8.8,False,False,True
+NCT03144830,Exoskeleton Use in Acute Rehab Post Spinal Cord Injury; a Safety and Feasibility Study,exoskeletons,INTERVENTIONAL,University of Calgary,OTHER,2018-02,8.8,False,False,True
+NCT03325998,Effect of Gait Training With a Walking Assist Robot on Gait Function and Balance in Elderly Adults,exoskeletons,INTERVENTIONAL,Samsung Medical Center,OTHER,2018-02-28,8.8,False,False,True
+NCT02879279,Multi-segmental Robotic and Technological Upper Limb Rehabilitation in Stroke,rehab_robotics,INTERVENTIONAL,Fondazione Don Carlo Gnocchi ETS,OTHER,2018-03,8.8,False,False,True
+NCT02421731,Robot-assisted Gait Training on Mobility in Severely Disabled Multiple Sclerosis Patients,rehab_robotics,INTERVENTIONAL,University Hospital of Ferrara,OTHER,2018-02,8.8,False,False,True
+NCT02993042,Effect of Robot-assisted Gait Training on Gait Automaticity in Patients With Parkinson's Disease,rehab_robotics,INTERVENTIONAL,Seoul National University Hospital,OTHER,2018-02,8.8,False,False,True
+NCT01736072,RObotic Versus LAparoscopic Resection for Rectal Cancer,surgical_robotics,INTERVENTIONAL,"University of California, Irvine",OTHER,2018-04-30,8.6,False,False,True
+NCT03458169,LEAP a New Overground Body Weight Support Robot: Usability Trial,rehab_robotics,INTERVENTIONAL,Clinique Romande de Readaptation,NETWORK,2018-04-30,8.6,False,False,True
+NCT03183856,Comparison of Ambulatory and Functional Improvement by Morning Walk,rehab_robotics,INTERVENTIONAL,Ulsan University Hospital,OTHER,2018-05-25,8.6,False,False,True
+NCT02812173,Postoperative Patient Comfort and Quality of Micturition in Suprapubic Tube vs. Transurethral Catheterization After RARP,surgical_robotics,INTERVENTIONAL,St. Antonius Hospital Gronau,OTHER,2018-06,8.5,False,False,True
+NCT03175055,Phoenix Exoskeleton for SCI Users,exoskeletons,INTERVENTIONAL,US Bionics,INDUSTRY,2018-05-31,8.5,False,False,True
+NCT04013997,Exoskeleton-assisted Walking in SCI Inpatient Rehabilitation,exoskeletons,INTERVENTIONAL,Icahn School of Medicine at Mount Sinai,OTHER,2018-06-12,8.5,False,False,True
+NCT03186664,The Role of SAtivex® in Robotic-Rehabilitation,rehab_robotics,INTERVENTIONAL,IRCCS Centro Neurolesi Bonino Pulejo,OTHER,2018-06,8.5,False,False,True
+NCT03392493,Robot-assisted Hand Rehabilitation for Patients With Stroke,rehab_robotics,INTERVENTIONAL,Taipei Medical University Shuang Ho Hospital,OTHER,2018-06-30,8.5,False,False,True
+NCT03659318,Robotic-Assisted Versus Conventional Total Knee Arthroplasty(TKA),surgical_robotics,INTERVENTIONAL,Ewha Womans University,OTHER,2018-07,8.4,False,False,True
+NCT03766737,Validation of the Utility of an Intelligent Visual Acuity Diagnostic System for Children,ai_devices,INTERVENTIONAL,Sun Yat-sen University,OTHER,2018-07-20,8.4,False,False,True
+NCT03773458,Validation of the Utility of an Artificial System for the Large-scale Screening of Scoliosis,ai_devices,INTERVENTIONAL,Sun Yat-sen University,OTHER,2018-07-30,8.4,False,False,True
+NCT02665156,Time Efficiency of Intracorporeal Orthotopic Diversion With Robotic Staplers After Robot Assisted Radical Cystectomy,surgical_robotics,INTERVENTIONAL,Regina Elena Cancer Institute,OTHER,2018-09,8.3,False,False,True
+NCT05416034,Exoskeleton Impact on the Quality of Life on Patients With Spinal Muscular Atrophy,rehab_robotics,INTERVENTIONAL,MarsiBionics,INDUSTRY,2018-08-31,8.3,False,False,True
+NCT03611803,EFFECTS OF ROBOTIC TRAINING ON VASCULAR HEALTH OF INDIVIDUALS WITH SCI,exoskeletons,INTERVENTIONAL,University of Winchester,OTHER,2018-09-28,8.2,False,False,True
+NCT03805009,Efficacy of End-Effector Robot-Assisted Gait Training in Subacute Stroke Patients,rehab_robotics,INTERVENTIONAL,IRCCS San Raffaele Roma,OTHER,2018-09-30,8.2,False,False,True
+NCT01262040,Narrow Band Imaging (NBI): A Novel Imaging Modality in Minimally Invasive,surgical_robotics,INTERVENTIONAL,Memorial Sloan Kettering Cancer Center,OTHER,2018-10-29,8.1,False,False,True
+NCT04110561,Evaluation of Safety and Performance of the Atalante System With Patients With Lower Limb Paralysis,exoskeletons,INTERVENTIONAL,Wandercraft,INDUSTRY,2018-11-16,8.1,False,False,True
+NCT03100422,Strategies of Therapy With the Exoskeleton Robot ARMin,exoskeletons,INTERVENTIONAL,Swiss Federal Institute of Technology,OTHER,2018-10-31,8.1,False,False,True
+NCT03804762,A New Method: the Third Space Robotic and Endoscopic Cooperative Surgery (TS-RECS),surgical_robotics,INTERVENTIONAL,First Affiliated Hospital Xi'an Jiaotong University,OTHER,2018-12-20,8.0,False,False,True
+NCT04956588,Evaluation of the Safety and Efficacy of Smart Orthopedic Minimally Invasive Surgical Systems for Spinal Surgery,surgical_robotics,INTERVENTIONAL,Peking University Third Hospital,OTHER,2018-12-31,8.0,False,False,True
+NCT03928171,The Effect of Intra-abdominal Pressure on Peritoneal Perfusion During Laparoscopic Colorectal Surgery,surgical_robotics,INTERVENTIONAL,Radboud University Medical Center,OTHER,2018-12-24,8.0,False,False,True
+NCT03319992,Upper Limb Task-Oriented Rehabilitation With Robotic Exoskeleton for Hemiparetic Stroke Patients,exoskeletons,INTERVENTIONAL,Scuola Superiore di Studi Universitari e di Perfezionamento Sant'Anna,OTHER,2018-11-30,8.0,False,False,True
+NCT07980804,Robotic Rehabilitation Versus Conventional Physiotherapy in Children With Spastic Cerebral Palsy,rehab_robotics,INTERVENTIONAL,Serpil Çolak,OTHER,2018-12-20,8.0,False,False,True
+NCT03490591,Robot-assisted Hand Rehabilitation for Children With Cerebral Palsy: a Pilot Study,rehab_robotics,INTERVENTIONAL,Taipei Medical University Shuang Ho Hospital,OTHER,2018-12-31,8.0,False,False,True
+NCT03653780,Physiological Responses During Overground Gait Training With a Wearable Exoskeleton After Stroke,exoskeletons,INTERVENTIONAL,Vrije Universiteit Brussel,OTHER,2019-02-01,7.9,False,False,True
+NCT03700073,Correlation Physiological Cost Index,rehab_robotics,INTERVENTIONAL,Cardenal Herrera University,OTHER,2019-01-31,7.9,False,False,True
+NCT04252170,"Arm Motor Rehabilitation, Entertainment and Cognition System for the Elderly",ai_devices,INTERVENTIONAL,Bright Cloud International Corp,INDUSTRY,2019-01-31,7.9,False,False,True
+NCT02995616,Energy Consumption and Cardiorespiratory Load During Robot-Assisted Gait Training in Non-Ambulatory Stroke Patients,rehab_robotics,INTERVENTIONAL,Vrije Universiteit Brussel,OTHER,2019-01-08,7.9,False,False,True
+NCT02639481,Erigo®Pro Coma Outcome Study - Study on the Effectiveness of a Robotic Tilt Table Device for Recovery of Consciousness,rehab_robotics,INTERVENTIONAL,Ludwig-Maximilians - University of Munich,OTHER,2019-03,7.8,False,False,True
+NCT04414033,Bubble: A New VR-AI Way of Treatment for Hot Flashes in Women With Breast Cancer,ai_devices,INTERVENTIONAL,"Bar-Ilan University, Israel",OTHER,2019-02-28,7.8,False,False,True
+NCT03991637,Non-Invasive Blood Test Cross-Validation Study,ai_devices,INTERVENTIONAL,Joseph Allen Jr.,INDUSTRY,2019-03-01,7.8,False,False,True
+NCT03982654,Investigating the Physiology of Labour and Labour Onset Through Longitudinal Measurements Performed With a Wearable Sensor,ai_devices,INTERVENTIONAL,Bloom Technologies,INDUSTRY,2019-03-05,7.8,False,False,True
+NCT03951844,"Wearability, Saefty and Usability Assessment for the Upper Limb Exoskeleton BRIDGE/EMPATIA",exoskeletons,INTERVENTIONAL,Alessandra Pedrocchi,OTHER,2019-04-02,7.7,False,False,True
+NCT04393480,Upper Extremity Robotic Rehabilitation in Patients With Hemiplegia,rehab_robotics,INTERVENTIONAL,"Sahel Taravati, M.D.",OTHER,2019-04-14,7.7,False,False,True
+NCT03459014,Immersive Virtual Reality During Robot-assisted Walking.,rehab_robotics,INTERVENTIONAL,Vrije Universiteit Brussel,OTHER,2019-04-13,7.7,False,False,True
+NCT03153592,Effects of Mechanical Ventilation Guided by Transpulmonary Pressure on Gas Exchange During Robotic Surgery: a Pilot Study,surgical_robotics,INTERVENTIONAL,Azienda Ospedaliero Universitaria Maggiore della Carita,OTHER,2019-05-30,7.6,False,False,True
+NCT05197127,Efficacy of Samsung GEMS-H Device Training in Older Adults,exoskeletons,INTERVENTIONAL,Shirley Ryan AbilityLab,OTHER,2019-05-07,7.6,False,False,True
+NCT04353622,Exoskeleton-assisted Upper Limb Rehabilitation After Stroke,rehab_robotics,INTERVENTIONAL,Marmara University,OTHER,2019-05-15,7.6,False,False,True
+NCT03711656,Prediction and Prevention of Nocturnal Hypoglycemia in Persons With Type 1 Diabetes Using Machine Learning Techniques,ai_devices,INTERVENTIONAL,Hospital Clinic of Barcelona,OTHER,2019-04-30,7.6,False,False,True
+NCT03290833,Is the Rehabilitation Robotic a Safe and Effective Choice for Stroke Patients?,rehab_robotics,INTERVENTIONAL,Ten-Chen General Hospital,OTHER,2019-06-09,7.5,False,False,True
+NCT02570256,Deficit Fields for Stroke Recovery,rehab_robotics,INTERVENTIONAL,Shirley Ryan AbilityLab,OTHER,2019-06-30,7.5,False,False,True
+NCT03217383,Predictive Accuracy of MATRx Plus in Identifying Favorable Candidates for Oral Appliance Therapy,ai_devices,INTERVENTIONAL,Zephyr Sleep Technologies,INDUSTRY,2019-07-03,7.5,False,False,True
+NCT03637712,Deep-Learning for Automatic Polyp Detection During Colonoscopy,ai_devices,INTERVENTIONAL,NYU Langone Health,OTHER,2019-07-07,7.4,False,False,True
+NCT03052881,Robotic Retinal Dissection Device Trial,surgical_robotics,INTERVENTIONAL,University of Oxford,OTHER,2019-08-31,7.3,False,False,True
+NCT03701529,Effect of Anesthetic Agents on Optic Nerve Sheath Diameter,surgical_robotics,INTERVENTIONAL,Hallym University Kangnam Sacred Heart Hospital,OTHER,2019-09-16,7.3,False,False,True
+NCT06941896,Effect of the Atalante Exoskeleton on Standing and Walking in Individuals With Paraplegia: A Prospective Controlled-Environment Study in a Rehabilitation Context,exoskeletons,INTERVENTIONAL,Centre Hospitalier Universitaire de Nīmes,OTHER,2019-09,7.3,False,False,True
+NCT03011606,Robotic Surgery After Focal Ablation Therapy,surgical_robotics,INTERVENTIONAL,Queen Mary University of London,OTHER,2019-10-21,7.2,False,False,True
+NCT03263286,Home Therapy for Stroke Rehabilitation Using the HandSOME Exoskeleton,exoskeletons,INTERVENTIONAL,The Catholic University of America,OTHER,2019-10-07,7.2,False,False,True
+NCT03583879,Using Gait Robotics to Improve Symptoms of Parkinson's Disease,exoskeletons,INTERVENTIONAL,University of New Brunswick,OTHER,2019-10-04,7.2,False,False,True
+NCT02545088,"New Technology for Individualised, Intensive Training of Gait After Stroke- Study II",exoskeletons,INTERVENTIONAL,Danderyd Hospital,OTHER,2019-10,7.2,False,False,True
+NCT03717233,Assistive ExoSkeletons to Enable Wearable Rehabilitation Robotics,exoskeletons,INTERVENTIONAL,Results Group LLC,INDUSTRY,2019-10-17,7.2,False,False,True
+NCT04855448,Evaluation of the Learning Curve in Low Anterior Resection for Rectal Resection With the Two Surgical Robots,surgical_robotics,INTERVENTIONAL,The Third Xiangya Hospital of Central South University,OTHER,2019-10-31,7.1,False,False,True
+NCT03709329,Effects of End-effector Type Robot Assisted Gait Therapy on Gait Pattern and Energy Consumption in Chronic Post-stroke Hemiplegic Patients,rehab_robotics,INTERVENTIONAL,Yonsei University,OTHER,2019-11-04,7.1,False,False,True
+NCT03490578,Robot-assisted Gait Training in Patients With Parkinson's Disease,rehab_robotics,INTERVENTIONAL,Seoul National University Hospital,OTHER,2019-11-14,7.1,False,False,True
+NCT04249349,Preliminary Biomechanical and Usability Study of an Active Ankle-Foot Orthesis for Stroke Survivors,rehab_robotics,INTERVENTIONAL,Corporación de Rehabilitación Club de Leones Cruz del Sur,OTHER,2019-11-11,7.1,False,False,True
+NCT03707275,Personalized Voice Activated Wellness Assistants for Patients With Heart Failure,ai_devices,INTERVENTIONAL,Medstar Health Research Institute,OTHER,2019-10-31,7.1,False,False,True
+NCT03849755,Patient Empowerment Through Predictive Personalised Decision Support(PEPPER)-Validation Study.,ai_devices,INTERVENTIONAL,Institut d'Investigació Biomèdica de Girona Dr. Josep Trueta,OTHER,2019-11-09,7.1,False,False,True
+NCT03937440,The Effect of Deep Neuromuscular Block on the Perioperative Stress Response Reduction and Postoperative Recovery Enhancement in Robot-assisted Stomach Cancer Surgery,surgical_robotics,INTERVENTIONAL,Yonsei University,OTHER,2019-12-15,7.0,False,False,True
+NCT03302169,Trial to Compare Urinary Continence Recovery After Robotic Radical Prostatectomy With or Without Rhabdosphincter Reconstruction.,surgical_robotics,INTERVENTIONAL,Hospital Universitari Vall d'Hebron Research Institute,OTHER,2019-12-01,7.0,False,False,True
+NCT04836741,Chinese Surgical Robot Clinical Study on Rectectomy for Rectal Cancer,surgical_robotics,INTERVENTIONAL,The Third Xiangya Hospital of Central South University,OTHER,2019-12-31,7.0,False,False,True
+NCT04215081,ExoAtlet II For SCI Patients,exoskeletons,INTERVENTIONAL,"COSMO ROBOTICS CO., Ltd",INDUSTRY,2020-01-04,7.0,False,False,True
+NCT03624153,The Effects of Exoskeleton Robotic Training Device on Upper Extremity in Brain Injury Patients,exoskeletons,INTERVENTIONAL,Chang Gung Memorial Hospital,OTHER,2019-12-31,7.0,False,False,True
+NCT03127241,User-centred Assistive System for Arm Functions in Neuromuscular Subjects,exoskeletons,INTERVENTIONAL,Politecnico di Milano,OTHER,2019-11-30,7.0,False,False,True
+NCT03914313,Robotics Plus VR in Improving Cognition,rehab_robotics,INTERVENTIONAL,IRCCS Centro Neurolesi Bonino Pulejo,OTHER,2019-12-31,7.0,False,False,True
+NCT03807557,Robotic Modified Constraint -Induced Therapy in Patients With Spastic Hemiplegic Stroke Post Botulinum Toxin A Injection,rehab_robotics,INTERVENTIONAL,Chang Gung Memorial Hospital,OTHER,2019-12-30,7.0,False,False,True
+NCT04405609,"Usability Study of ""ArmAssist 2.0."" Robot: Homecare Arm Rehabilitation in Stroke Patients",rehab_robotics,INTERVENTIONAL,Maimónides Biomedical Research Institute of Córdoba,OTHER,2019-12-30,7.0,False,False,True
+NCT04054739,Cortical Activity and Gait Function for Robotic Gait Training in Hemiparetic Stroke,rehab_robotics,INTERVENTIONAL,"National Rehabilitation Center, Seoul, Korea",OTHER_GOV,2019-12-31,7.0,False,False,True
+NCT03554642,Walkbot Robotic Training for Improvement in Gait,rehab_robotics,INTERVENTIONAL,Burke Medical Research Institute,OTHER,2019-12,7.0,False,False,True
+NCT03840590,Adenoma Detection Rate Using AI System in China,ai_devices,INTERVENTIONAL,Changhai Hospital,OTHER,2019-12-05,7.0,False,False,True
+NCT02104622,Identify Training Strategies for Progressing Exoskeleton Users Towards Everyday Functional Ambulation,exoskeletons,INTERVENTIONAL,Shirley Ryan AbilityLab,OTHER,2020-01,6.9,False,False,True
+NCT04781101,Can Robot-Assisted Gait Training In Addition To Conventional Rehabilitation Provide Better Outcomes In Children With Cerebral Palsy?,rehab_robotics,INTERVENTIONAL,Okan University,OTHER,2020-01-15,6.9,False,False,True
+NCT04033185,To Investigate the Effects of Robotic-assisted Gait Training in Stroke Patients,rehab_robotics,INTERVENTIONAL,Gazi University,OTHER,2020-01-20,6.9,False,False,True
+NCT03524287,Robotic Total Gastrectomy for Locally Advanced Proximal Gastric Cancer,surgical_robotics,INTERVENTIONAL,Fujian Medical University,OTHER,2020-03-10,6.8,False,False,True
+NCT03871387,The Effects of Deep Neuromuscular Blockade During Robot-assisted Transaxillary Thyroidectomy on Postoperative Pain and Sensory Change,surgical_robotics,INTERVENTIONAL,Yonsei University,OTHER,2020-02-24,6.8,False,False,True
+NCT04624607,Transspinal-Transcortical Paired Stimulation for Neuroplasticity and Recovery After SCI,rehab_robotics,INTERVENTIONAL,"College of Staten Island, the City University of New York",OTHER,2020-03-03,6.8,False,False,True
+NCT04650802,Improving Propulsion of the Paretic Leg In Chronic Stroke,rehab_robotics,INTERVENTIONAL,Sint Maartenskliniek,OTHER,2020-03-11,6.8,False,False,True
+NCT04195646,Computer Aided Detection of Polyps During Colonoscopy Procedures,ai_devices,INTERVENTIONAL,EndoVigilant Inc,INDUSTRY,2020-02-28,6.8,False,False,True
+NCT04227795,AI-assisted Detection of Missed Colonic Polyps,ai_devices,INTERVENTIONAL,The University of Hong Kong,OTHER,2020-03-01,6.8,False,False,True
+NCT03565185,Comparison Of Two Different Type Robot Assisted Gait Training In Rehabilitation Of Stroke,rehab_robotics,INTERVENTIONAL,Erenköy Physical Therapy and Rehabilitation Hospital,OTHER,2020-04-01,6.7,False,False,True
+NCT04228224,Stroke Rehabilitation Program Based on a Powered Lower Extremity Exoskeleton in Chile,exoskeletons,INTERVENTIONAL,Corporación de Rehabilitación Club de Leones Cruz del Sur,OTHER,2020-03-31,6.7,False,False,True
+NCT04263220,Testing the Effectiveness and Safety of a New Prototype of a Passive Industrial Exoskeleton for Back Support,exoskeletons,INTERVENTIONAL,"Federal State Budgetary Scientific Institution ""Izmerov Research Institute of Occupational Health""",OTHER,2020-03-20,6.7,False,False,True
+NCT03395717,Stroke Rehabilitation With Exoskeleton-assisted Gait.,rehab_robotics,INTERVENTIONAL,IRCCS San Raffaele Roma,OTHER,2020-03-30,6.7,False,False,True
+NCT04164381,Robotic Rehabilitation and Cognitive Functions,rehab_robotics,INTERVENTIONAL,Fondazione Don Carlo Gnocchi ETS,OTHER,2020-03-30,6.7,False,False,True
+NCT04304976,Clinical Trial ROBERT® - Project Active Training,rehab_robotics,INTERVENTIONAL,Lifescience-Robotics,INDUSTRY,2020-04-21,6.7,False,False,True
+NCT05079555,Effect of a Robotic Platform for Hip Fracture Rehab,rehab_robotics,INTERVENTIONAL,Werium Assistive Solutions,INDUSTRY,2020-04-15,6.7,False,False,True
+NCT04153045,xrAI - Improving Quality and Efficiency in Chest Radiograph Interpretation,ai_devices,INTERVENTIONAL,1QB Information Technologies Inc.,INDUSTRY,2020-04-21,6.7,False,False,True
+NCT03571529,Robotic Rehabilitation in Patients With Acute Stroke,rehab_robotics,INTERVENTIONAL,Bahçeşehir University,OTHER,2020-05-31,6.5,False,False,True
+NCT02995265,Exoskeleton for Post-Stroke Recovery of Ambulation,exoskeletons,INTERVENTIONAL,University of British Columbia,OTHER,2020-06-30,6.5,False,False,True
+NCT03477123,Evaluation of Robotic Exoskeletons Therapy for Gait Rehabilitation in Patients With Incomplete Spinal Cord Injury.,exoskeletons,INTERVENTIONAL,Hospital Nacional de Parapléjicos de Toledo,OTHER,2020-07-03,6.5,False,False,True
+NCT03483766,Robotic Rehabilitation for Spinal Cord Injury,rehab_robotics,INTERVENTIONAL,The University of Hong Kong,OTHER,2020-05-31,6.5,False,False,True
+NCT04475575,Can the Electronic Nose Smell COVID-19 Antibodies?,ai_devices,INTERVENTIONAL,Maastricht University Medical Center,OTHER,2020-07-01,6.5,False,False,True
+NCT04390516,Respiratory Decompensation and Model for the Triage of COVID-19 Patients,ai_devices,INTERVENTIONAL,Dascena,INDUSTRY,2020-05-30,6.5,False,False,True
+NCT04475562,Can the Electronic Nose Smell COVID-19?,ai_devices,INTERVENTIONAL,Maastricht University Medical Center,OTHER,2020-07-01,6.5,False,False,True
+NCT04423991,Identification of a Responsive Subpopulation to Hydroxychloroquine in COVID-19 Patients Using Machine Learning,ai_devices,INTERVENTIONAL,Dascena,INDUSTRY,2020-06-04,6.5,False,False,True
+NCT04085146,Individual Optimal Positive End-expiratory Pressure During Robot-assisted Laparoscopic Radical Prostatectomy,surgical_robotics,INTERVENTIONAL,Seoul National University Hospital,OTHER,2020-08-07,6.4,False,False,True
+NCT04154098,Evaluation of a Textile Scapula Orthosis,exoskeletons,INTERVENTIONAL,Swiss Federal Institute of Technology,OTHER,2020-07-13,6.4,False,False,True
+NCT03972787,Effects of a Proactive Social Robot for Older Adults in Reducing Loneliness and Social Isolation,ai_devices,INTERVENTIONAL,Baycrest,OTHER,2020-07-31,6.4,False,False,True
+NCT03901209,First-In-Man Performance and Safety Evaluation of the CARLO® Device in Midface Osteotomies,surgical_robotics,INTERVENTIONAL,Advanced Osteotomy Tools (AOT) AG,INDUSTRY,2020-08-28,6.3,False,False,True
+NCT03986320,Evaluation of the Effectiveness and Safety of Keeogo™ Dermoskeleton in Subjects With Mobility Impairments Due to Stroke,exoskeletons,INTERVENTIONAL,"B-Temia, Inc.",INDUSTRY,2020-09-10,6.3,False,False,True
+NCT04514172,Testing the Effectiveness and Safety of a Passive Industrial Exoskeleton for Back Support,exoskeletons,INTERVENTIONAL,"Federal State Budgetary Scientific Institution ""Izmerov Research Institute of Occupational Health""",OTHER,2020-09-05,6.3,False,False,True
+NCT03973762,"A Blinded, Self-control Trial to Evaluate an Artificial Intelligence Based CAD System for Diabetic Retinography",ai_devices,INTERVENTIONAL,Peking Union Medical College Hospital,OTHER,2020-08-15,6.3,False,False,True
+NCT03715816,Work Breaks During Simulated Minimally Invasive Surgery,surgical_robotics,INTERVENTIONAL,University Hospital Tuebingen,OTHER,2020-10-14,6.2,False,False,True
+NCT04514185,Testing the Effectiveness and Safety of a Passive Industrial Exoskeleton for the Upper Limb,exoskeletons,INTERVENTIONAL,"Federal State Budgetary Scientific Institution ""Izmerov Research Institute of Occupational Health""",OTHER,2020-09-26,6.2,False,False,True
+NCT04335318,Real Life AI in Polyp Detection,ai_devices,INTERVENTIONAL,Wuerzburg University Hospital,OTHER,2020-10-01,6.2,False,False,True
+NCT05118321,Upper Limb Exosuit for Clinic Assistance,exoskeletons,INTERVENTIONAL,Tan Tock Seng Hospital,OTHER,2020-10-31,6.1,False,False,True
+NCT04803487,"Robotic Cholecystectomy Using the Chinese Micro Hand S Robot: A Controlled, Randomized, Prospective Clinical Study",surgical_robotics,INTERVENTIONAL,The Affiliated Hospital of Qingdao University,OTHER,2020-12-03,6.0,False,False,True
+NCT05177874,Traumacel FAM Trium in the Post-market Surveillance Phase,surgical_robotics,INTERVENTIONAL,"Bioster, a.s.",INDUSTRY,2021-01-02,6.0,False,False,True
+NCT04236089,Compare Effects of the Mirror Therapy and Robotic Mirror Therapy in Electroencephalography of Healthy Adults and Stroke Patients.,exoskeletons,INTERVENTIONAL,Chang Gung Memorial Hospital,OTHER,2020-12-31,6.0,False,False,True
+NCT03782948,"Effect of Robotised Gait Training on Dynamic Balance, Symmetry and Push-off in Persons After Stroke",rehab_robotics,INTERVENTIONAL,"University Rehabilitation Institute, Republic of Slovenia",OTHER,2020-12-31,6.0,False,False,True
+NCT04487626,Development and Validation of an Artificial Intelligence System for Bowel Preparation Quality Scoring,ai_devices,INTERVENTIONAL,"National Cancer Center, Korea",OTHER_GOV,2020-12-30,6.0,False,False,True
+NCT04061642,A Feasibility Study of an AI-Powered Clinical Decision Aid for Personalized Depression Treatment Selection,ai_devices,INTERVENTIONAL,Aifred Health Inc.,INDUSTRY,2020-12-31,6.0,False,False,True
+NCT04837157,Evaluation of the Exoskeleton ATLAS 2030 as Robot-assisted Physical Therapy to Children With Neuromuscular Diseases,rehab_robotics,INTERVENTIONAL,MarsiBionics,INDUSTRY,2021-01-31,5.9,False,False,True
+NCT05544409,"MAKv1 Exoskeleton for TKA Patients: a Safety, Usability and Clinical Effects Trial of an Early Intervention",exoskeletons,INTERVENTIONAL,MarsiBionics,INDUSTRY,2021-02-08,5.9,False,False,True
+NCT04187209,Evaluation of the Use of the Atalante System in Patients Presenting a Non-traumatic Hemiplegia in Acute-subacute Phase (15 Days to 6 Months).,exoskeletons,INTERVENTIONAL,Wandercraft,INDUSTRY,2021-01-13,5.9,False,False,True
+NCT03636633,"The Effect of Inspiratory Muscle Training and Respiratory Physiotherapy on Pulmonary Functions, Respiratory Muscle Strength and Functional Capacity in Patients With Robotic Heart Surgery",surgical_robotics,INTERVENTIONAL,Acibadem University,OTHER,2021-02-21,5.8,False,False,True
+NCT04329793,Effectiveness of a Treatment With the Robot - Assisted Gait Training System Walkbot in Patients With Cerebral Palsy,rehab_robotics,INTERVENTIONAL,Universidad de Murcia,OTHER,2021-03-14,5.8,False,False,True
+NCT05138185,Proof-of-concept of a Robotic Knee Exoskeleton in Healthy Subjects and Hemiparetic Patients During Gait.,exoskeletons,INTERVENTIONAL,Spanish National Research Council,OTHER_GOV,2021-04-20,5.7,False,False,True
+NCT04159623,Clinical Applicability of the Device Belk in the Rehabilitation Process,exoskeletons,INTERVENTIONAL,Basque Health Service,OTHER_GOV,2021-04-08,5.7,False,False,True
+NCT03917511,Effects of Combined Robot-assisted Therapy With Mirror Priming in Stroke Patients,rehab_robotics,INTERVENTIONAL,Chang Gung Memorial Hospital,OTHER,2021-04-20,5.7,False,False,True
+NCT05425342,iECG: Recording Chest Leads Using a Smartwatch With a Digital Image Processing Algorithm,ai_devices,INTERVENTIONAL,"University Hospital, Basel, Switzerland",OTHER,2021-03-23,5.7,False,False,True
+NCT04995367,BCI-Based Control for Ankle Exoskeleton T-FLEX: Comparison of Visual and Haptic Feedback With Stroke Survivors,exoskeletons,INTERVENTIONAL,Corporación de Rehabilitación Club de Leones Cruz del Sur,OTHER,2021-05-15,5.6,False,False,True
+NCT02790411,Adjustment Exploratory Protocols and Functional Evaluation of New Non Invasive Devices in Healthy Volunteers,exoskeletons,INTERVENTIONAL,"University Hospital, Grenoble",OTHER,2021-05-21,5.6,False,False,True
+NCT04392453,Upper Limb Robotic Rehabilitation During COVID-19 Outbreak,rehab_robotics,INTERVENTIONAL,Fondazione Don Carlo Gnocchi ETS,OTHER,2021-05-18,5.6,False,False,True
+NCT03925337,Computer Aided Detection of Polyps in the Colon,ai_devices,INTERVENTIONAL,Beth Israel Deaconess Medical Center,OTHER,2021-05-12,5.6,False,False,True
+NCT03954548,CB-17-08 Augmented Endoscopy System for Mucosal Lesion Detection During Colonoscopy for Colon Rectal Cancer.,ai_devices,INTERVENTIONAL,Cosmo Artificial Intelligence-AI Ltd,INDUSTRY,2021-05-07,5.6,False,False,True
+NCT03931980,Robotic Versus Laparoscopic Approach for Rectal Cancer Surgery,surgical_robotics,INTERVENTIONAL,Binh Dan Hospital,OTHER,2021-06-11,5.5,False,False,True
+NCT02816658,The Role of the Robotic Platform in Inguinal Hernia Repair Surgery,surgical_robotics,INTERVENTIONAL,The Cleveland Clinic,OTHER,2021-06,5.5,False,False,True
+NCT04837144,Evaluation of the Safety and Usability of the MAK Exoskeleton in Patients With Stroke,exoskeletons,INTERVENTIONAL,MarsiBionics,INDUSTRY,2021-06-23,5.5,False,False,True
+NCT03659266,Effects of Combined Treatment by Botulinum Toxin and Lokomat® on Walking Ability in Chronic Stroke,rehab_robotics,INTERVENTIONAL,Assistance Publique Hopitaux De Marseille,OTHER,2021-07-02,5.5,False,False,True
+NCT04040114,Improving Skin Cancer Management With Artificial Intelligence (04.17 SMARTI),ai_devices,INTERVENTIONAL,Melanoma and Skin Cancer Trials Limited,OTHER,2021-05-30,5.5,False,False,True
+NCT03937505,A Safety and Efficacy Study of IS-001 Injection in Patients Undergoing Robotic Hysterectomy,surgical_robotics,INTERVENTIONAL,Intuitive Surgical,INDUSTRY,2021-07-22,5.4,False,False,True
+NCT04034069,Effects of Priming Intermittent Theta Burst Stimulation on Upper Limb Motor Recovery After Stroke: A Randomized Controlled Trial,rehab_robotics,INTERVENTIONAL,The Hong Kong Polytechnic University,OTHER,2021-08-01,5.4,False,False,True
+NCT04839133,Robotic-assisted Exercise Training in Heart Failure,exoskeletons,INTERVENTIONAL,German Heart Institute,OTHER,2021-07-31,5.4,False,False,True
+NCT05250934,Robotic Telerehabilitation of the Upper Limb in Stroke,rehab_robotics,INTERVENTIONAL,Fondazione Don Carlo Gnocchi ETS,OTHER,2021-08-08,5.4,False,False,True
+NCT05632302,A Non-invasive Intracranial Pressure (nICP) Monitoring System,ai_devices,INTERVENTIONAL,Crainio Ltda,INDUSTRY,2021-07-20,5.4,False,False,True
+NCT04884581,Characterization of Colorectal Neoplasia,ai_devices,INTERVENTIONAL,Nuovo Regina Margherita Hospital,OTHER,2021-08-05,5.4,False,False,True
+NCT04782635,Effect of Artificial Intelligence on Nutritional Status of Children Post Cardiac Surgery,ai_devices,INTERVENTIONAL,Al-Shifa Trust Eye Hospital,OTHER,2021-08-03,5.4,False,False,True
+NCT04721392,Mental Fatigue and Industrial Work Performance,exoskeletons,INTERVENTIONAL,Vrije Universiteit Brussel,OTHER,2021-08-14,5.3,False,False,True
+NCT04122261,A Clinical Study of Chinese Domestic Surgical Robot,surgical_robotics,INTERVENTIONAL,The Third Xiangya Hospital of Central South University,OTHER,2021-10-01,5.2,False,False,True
+NCT02415881,Panitumumab IRDye800 Optical Imaging Study,surgical_robotics,INTERVENTIONAL,Eben Rosenthal,OTHER,2021-09-21,5.2,False,False,True
+NCT04107623,Quantitative Fluorescent Guided Robotic Surgery for Cancer of the Gastroesophageal Junction,surgical_robotics,INTERVENTIONAL,"Copenhagen University Hospital, Rigshospitalet",OTHER,2021-10-13,5.2,False,False,True
+NCT04573738,Safety and Feasibility Study of Robotic Assisted Transanal Total Mesorectal Excision for Rectal Cancer,surgical_robotics,INTERVENTIONAL,Third Military Medical University,OTHER,2021-09-30,5.2,False,False,True
+NCT04037800,An RCT to Compare Early Continence Recovery After RARP With or Without Sustainable Functional Urethral Reconstruction,surgical_robotics,INTERVENTIONAL,Changhai Hospital,OTHER,2021-09-28,5.2,False,False,True
+NCT05598892,Hand Rehabilitation Based on a RobHand Exoskeleton in Stroke Patients: a Case Series Study,exoskeletons,INTERVENTIONAL,Corporación de Rehabilitación Club de Leones Cruz del Sur,OTHER,2021-09-30,5.2,False,False,True
+NCT04855916,KAFO Orthoses Versus the ABLE Exoskeleton,exoskeletons,INTERVENTIONAL,ABLE Human Motion S.L.,INDUSTRY,2021-09-17,5.2,False,False,True
+NCT02790424,Adjustment Exploratory Protocols and Functional Evaluation of New Non Invasive Devices in Patient Volunteers,exoskeletons,INTERVENTIONAL,"University Hospital, Grenoble",OTHER,2021-10-22,5.2,False,False,True
+NCT04884386,Effects of WALKBOT-G Robot-assisted Gait Training on Anticipatory Posture Adjustment Function and Balance With Cerebral Palsy,rehab_robotics,INTERVENTIONAL,Sahmyook University,OTHER,2021-09-30,5.2,False,False,True
+NCT04787380,Lancashire Objective Volume Evaluation of Leg Oedema in Heart Failure,ai_devices,INTERVENTIONAL,Heartfelt Technologies,INDUSTRY,2021-09-30,5.2,False,False,True
+NCT04761211,Effect and Safety of Smart Bra (PUMCH),ai_devices,INTERVENTIONAL,Peking Union Medical College Hospital,OTHER,2021-10-01,5.2,False,False,True
+NCT03112928,"Phantom Motor Execution Via MPR, VR/AR, and SG, as a Treatment of PLP",ai_devices,INTERVENTIONAL,Integrum,INDUSTRY,2021-09-20,5.2,False,False,True
+NCT05870137,Assessing Mixed Reality for Emergency Medical Care Delivery in a Simulated Environment,surgical_robotics,INTERVENTIONAL,Imperial College London,OTHER,2021-11-26,5.1,False,False,True
+NCT04030585,Robot-assisted Exercise in Patients With Amputation Using Myoelectric Prosthesis,rehab_robotics,INTERVENTIONAL,Istanbul Physical Medicine Rehabilitation Training and Research Hospital,OTHER_GOV,2021-11-13,5.1,False,False,True
+NCT04876794,"Clinical Investigation on Safety, Feasibility and Usability of the ABLE Exoskeleton Device With Spinal Cord Injured Patients in a Hospital Setting",exoskeletons,INTERVENTIONAL,ABLE Human Motion S.L.,INDUSTRY,2021-11-19,5.1,False,False,True
+NCT04754347,Computer Aided Detection of Polyps in Colonoscopy,ai_devices,INTERVENTIONAL,"Iterative Scopes, Inc",INDUSTRY,2021-10-31,5.1,False,False,True
+NCT03800329,"Remote Monitoring to Improve Physician Monitoring, Patient Satisfaction, and Predict Readmissions Following Surgery",ai_devices,INTERVENTIONAL,Mayo Clinic,OTHER,2021-10-26,5.1,False,False,True
+NCT04570618,Early Prediction of Sepsis,ai_devices,INTERVENTIONAL,AlgoDx,INDUSTRY,2021-11-01,5.1,False,False,True
+NCT04804163,Research on the Effectiveness and Safety of Remote Control of Domestic Surgical Robot System for Urinary Surgery,surgical_robotics,INTERVENTIONAL,The Affiliated Hospital of Qingdao University,OTHER,2021-12-30,5.0,False,False,True
+NCT03026712,Hemiparetic Arm Robotic Mobilization With Non Invasive Electrical Stimulation,exoskeletons,INTERVENTIONAL,I.R.C.C.S. Fondazione Santa Lucia,OTHER,2021-12-01,5.0,False,False,True
+NCT03410550,Exoskeleton and Spinal Cord Injury,exoskeletons,INTERVENTIONAL,McGuire Research Institute,OTHER,2021-12-30,5.0,False,False,True
+NCT05937464,Effects of Robotic-Assisted Gait Training in Patients With Stroke (EoRAGTiPwS),rehab_robotics,INTERVENTIONAL,Antalya Bilim University,OTHER,2022-01-01,5.0,False,False,True
+NCT04691401,Impact of Artificial Intelligence (AI) on Adenoma Detection During Colonoscopy in FIT+ Patients.,ai_devices,INTERVENTIONAL,Valduce Hospital,OTHER,2021-12-31,5.0,False,False,True
+NCT05545696,Artificial Intelligence Supported Intraoral Scanning.,ai_devices,INTERVENTIONAL,Kıvanç Akça,OTHER,2021-12-05,5.0,False,False,True
+NCT04985331,Digital Therapeutic vs Psychoeducation for Management of Mild to Moderate Depression in Adolescents,ai_devices,INTERVENTIONAL,Woebot Health,INDUSTRY,2022-01-04,5.0,False,False,True
+NCT03727919,Exoskeleton-assisted Training to Accelerate Walking Recovery Early After Stroke: the TARGET Phase II Study,rehab_robotics,INTERVENTIONAL,Universiteit Antwerpen,OTHER,2022-02-07,4.9,False,False,True
+NCT05284708,Atalante USAbility,exoskeletons,INTERVENTIONAL,Wandercraft,INDUSTRY,2022-01-10,4.9,False,False,True
+NCT05097612,Evaluation of a Soft Exoskeleton to Support Forward Leaning and Lifting,exoskeletons,INTERVENTIONAL,Swiss Federal Institute of Technology,OTHER,2022-01-31,4.9,False,False,True
+NCT05850741,Prospective Cardiac Ultrasound Imaging Study With Demonstrator,ai_devices,INTERVENTIONAL,Fondazione IRCCS Policlinico San Matteo di Pavia,OTHER,2022-02-03,4.9,False,False,True
+NCT05116553,Motivational Evaluation and Intervention With Co-Adapt Application for Healthy Ageing,ai_devices,INTERVENTIONAL,Idego srl,INDUSTRY,2022-01-20,4.9,False,False,True
+NCT04809090,CO-ADAPT: Adaptive Environments and Conversational Agent Based Approaches for Healthy Ageing and Work Ability,ai_devices,INTERVENTIONAL,Tommaso Ciulli,INDUSTRY,2022-01-30,4.9,False,False,True
+NCT04758520,Usability and Acceptance of a New Robotic Exoskeleton for Shoulder Rehabilitation,exoskeletons,INTERVENTIONAL,Istituto Nazionale Assicurazione contro gli Infortuni sul Lavoro,OTHER,2022-02-21,4.8,False,False,True
+NCT05268263,"Feasibility of AI-based Classification of Normal, Wheeze and Crackle Sounds From Stethoscope in Clinical Settings",ai_devices,INTERVENTIONAL,Innova Smart Technologies (Pvt.) Ltd,OTHER,2022-02-22,4.8,False,False,True
+NCT03639389,"Postoperative Pain, Recovery and Discharge Following Robot-assisted Laparoscopic Prostatectomy",surgical_robotics,INTERVENTIONAL,Karolinska Institutet,OTHER,2022-03-29,4.7,False,False,True
+NCT04694001,Evaluation of the Use of the Atalante Exoskeleton in Patients Presenting an Hemiplegia Due to Cerebrovascular Accident,exoskeletons,INTERVENTIONAL,Wandercraft,INDUSTRY,2022-03-28,4.7,False,False,True
+NCT05298943,Exoskeleton and Brain Activity With fNIRS,exoskeletons,INTERVENTIONAL,Centre Hospitalier Régional d'Orléans,OTHER,2022-03-22,4.7,False,False,True
+NCT05074771,At Home REhabilitation and Monitoring of People in poST-covid Condition Through ARc-inTellicare Platform (RESTART/RICOMINCIARE),ai_devices,INTERVENTIONAL,Camlin Ltd,INDUSTRY,2022-03-30,4.7,False,False,True
+NCT04581031,COntinuous Signs Monitoring In Covid-19 Patients,ai_devices,INTERVENTIONAL,The Christie NHS Foundation Trust,OTHER,2022-04-22,4.7,False,False,True
+NCT04643626,The Impact of Artificial Intelligence Dietary Smartphone Application on Nutritional Status Among Cancer Patients,ai_devices,INTERVENTIONAL,Universiti Putra Malaysia,OTHER,2022-03-31,4.7,False,False,True
+NCT04294355,Artificial Intelligence-assisted Colonoscopy on Detection of Missed Proximal Lesions,ai_devices,INTERVENTIONAL,The University of Hong Kong,OTHER,2022-04-15,4.7,False,False,True
+NCT05607485,Laypersons Cannot Select Preferred Surgeon Based on Videos of Simulated Robot-assisted Radical Prostatectomies,surgical_robotics,INTERVENTIONAL,Copenhagen Academy for Medical Education and Simulation,OTHER,2022-05-01,4.6,False,False,True
+NCT05138211,Effects of Unilateral Robotic Assistance on Compensation Strategies and Muscular Activity During Hemiparetic Gait,exoskeletons,INTERVENTIONAL,Spanish National Research Council,OTHER_GOV,2022-04-30,4.6,False,False,True
+NCT04985864,Effect of Simultaneous Application of HD-tDCS and Robot-assisted Gait Training on Gait Function in Stroke Patients,rehab_robotics,INTERVENTIONAL,Yun-Hee Kim,OTHER,2022-05-16,4.6,False,False,True
+NCT04816981,AI-EBUS-Elastography for LN Staging,ai_devices,INTERVENTIONAL,St. Joseph's Healthcare Hamilton,OTHER,2022-05-01,4.6,False,False,True
+NCT04675840,Intrathecal Morphine for Robotic-assisted Laparoscopic Hysterectomy.,surgical_robotics,INTERVENTIONAL,Karlstad Central Hospital,OTHER,2022-06-30,4.5,False,False,True
+NCT04729634,Survey Of Mobilisation and Breathing Exercises After Thoracic and Abdominal Surgery,surgical_robotics,INTERVENTIONAL,Göteborg University,OTHER,2022-06-30,4.5,False,False,True
+NCT07135557,R-ONE® Robotically-Enhanced PCI Intervention Study,surgical_robotics,INTERVENTIONAL,"Cathbot (Shanghai) Robot Co., Ltd",INDUSTRY,2022-06-20,4.5,False,False,True
+NCT04537598,Erector Spinae Plane Block for Post-nephrectomy Pain,surgical_robotics,INTERVENTIONAL,"National Cancer Institute, Egypt",OTHER,2022-06-15,4.5,False,False,True
+NCT05347810,Comfort Thresholds for Repetitive Forces,exoskeletons,INTERVENTIONAL,Roessingh Research and Development,OTHER,2022-06-10,4.5,False,False,True
+NCT05007002,Robot-based Therapy for Upper Limb Sensorimotor Impairments After Stroke,exoskeletons,INTERVENTIONAL,KU Leuven,OTHER,2022-06-13,4.5,False,False,True
+NCT04301102,The Predict H Trial,ai_devices,INTERVENTIONAL,Juan Victor Lorente,OTHER,2022-06-01,4.5,False,False,True
+NCT05184725,CARINAE for Stress Relief in Perioperative Care,ai_devices,INTERVENTIONAL,"Adhera Health, Inc.",INDUSTRY,2022-05-31,4.5,False,False,True
+NCT04335422,Effects of Robot-Assisted Upper Extremity Training on Cognitive and Physical Functions After Stroke,rehab_robotics,INTERVENTIONAL,Ankara University,OTHER,2022-07-29,4.4,False,False,True
+NCT06513390,Development of an Exoskeleton for Patients' Mobility.,exoskeletons,INTERVENTIONAL,Vidyasirimedhi Institute of Science & Technology (VISTEC),OTHER,2022-07-12,4.4,False,False,True
+NCT05559385,Is Robot-Assisted Therapy Effective for the Upper Extremity Following a Stroke,rehab_robotics,INTERVENTIONAL,Emresenocak,OTHER,2022-08-05,4.4,False,False,True
+NCT07425158,Differences in Treatment Characteristics and Patient and Therapist Satisfaction Between Robot Assisted Therapy and Conventional Occupational Therapy Among Individuals Post Stroke,rehab_robotics,INTERVENTIONAL,linor kennet,OTHER,2022-08-01,4.4,False,False,True
+NCT03745118,"Development of a Practical, Minimally Invasive Seizure Gauge",ai_devices,INTERVENTIONAL,Mayo Clinic,OTHER,2022-08-05,4.4,False,False,True
+NCT05165589,Validation of Active-Insights Device to Measure Crying Time,ai_devices,INTERVENTIONAL,BioGaia AB,INDUSTRY,2022-07-21,4.4,False,False,True
+NCT05672745,How Phenotypical Characteristics of Woebot Users Are Related to Clinical Outcomes,ai_devices,INTERVENTIONAL,Woebot Health,INDUSTRY,2022-07-23,4.4,False,False,True
+NCT04964635,TETRAGRIP II - Usability Trial of an FES Orthosis for People With Tetraplegia.,exoskeletons,INTERVENTIONAL,Bournemouth University,OTHER,2022-08-31,4.3,False,False,True
+NCT07145476,Bilateral Robotic Rehabilitation in Chronic Stroke,rehab_robotics,INTERVENTIONAL,Carmelo Chisari,OTHER,2022-09-10,4.3,False,False,True
+NCT04873024,Prevention of Airway Obstruction Events,ai_devices,INTERVENTIONAL,NovaResp Technologies Inc,INDUSTRY,2022-08-12,4.3,False,False,True
+NCT03434132,Open Versus Robot Assisted Radical Cystectomy With Totally Intracorporeal Urinary Diversion.,surgical_robotics,INTERVENTIONAL,Regina Elena Cancer Institute,OTHER,2022-09-30,4.2,False,False,True
+NCT04854993,Recovery From dNMB Using Different Sugammadex Doses in Elderly Patients Undergoing Robot-assisted Prostatectomy,surgical_robotics,INTERVENTIONAL,Fondazione Policlinico Universitario Agostino Gemelli IRCCS,OTHER,2022-09-23,4.2,False,False,True
+NCT06719271,Study Aims to Compare the Effect of Robotic-assisted Gait Training and Conventional Treadmill Training on Postural Stability in Ambulatory Children With Cerebral Palsy.,rehab_robotics,INTERVENTIONAL,King Saud University,OTHER,2022-10-21,4.2,False,False,True
+NCT06847581,"JAME, a Wearable Device to Control Tremor",ai_devices,INTERVENTIONAL,"Fondazione IRCCS Ca' Granda, Ospedale Maggiore Policlinico",OTHER,2022-10-10,4.2,False,False,True
+NCT04821349,Role of AI in CE for the Identification of SB Lesions in Patients With Small Intestinal Bleeding.,ai_devices,INTERVENTIONAL,Fondazione Poliambulanza Istituto Ospedaliero,OTHER,2022-10-01,4.2,False,False,True
+NCT05339750,Allergy Skin Patch Artificial Intelligence (AI),ai_devices,INTERVENTIONAL,Mayo Clinic,OTHER,2022-09-23,4.2,False,False,True
+NCT05497258,IDEAS-AAP System Diagnoses Acute Abdominal Pain,ai_devices,INTERVENTIONAL,Renmin Hospital of Wuhan University,OTHER,2022-10-01,4.2,False,False,True
+NCT05409391,Insulin Titration System Based on Deep Learning,ai_devices,INTERVENTIONAL,Shanghai Zhongshan Hospital,OTHER,2022-10-06,4.2,False,False,True
+NCT05568992,"Prospective, Randomized Controlled Study to Evaluate the Effect of Artificial Intelligence Assisted Optical Diagnosis of Advanced Adenomas",ai_devices,INTERVENTIONAL,Shanghai Jiao Tong University School of Medicine,OTHER,2022-10-14,4.2,False,False,True
+NCT04189107,"Postoperative Pain, Why Still in Hospital and DAOH Following TORS for SCCUP & OSAS",surgical_robotics,INTERVENTIONAL,"Copenhagen University Hospital, Rigshospitalet",OTHER,2022-11-09,4.1,False,False,True
+NCT05229185,Error-enhancement for Arm Rehabilitation Post Stroke,exoskeletons,INTERVENTIONAL,Universitaire Ziekenhuizen KU Leuven,OTHER,2022-11-23,4.1,False,False,True
+NCT05300867,Robotic Rehabilitation Treatment of Stroke Patients,rehab_robotics,INTERVENTIONAL,Somogy Megyei Kaposi Mór Teaching Hospital,OTHER,2022-11-01,4.1,False,False,True
+NCT05096286,Simulation-Free Hippocampal-Avoidance Whole Brain Radiotherapy Using Diagnostic MRI-Based and Cone Beam Computed Tomography-Guided On-Table Adaptive Planning in a Novel Ring Gantry Radiotherapy Device,ai_devices,INTERVENTIONAL,Washington University School of Medicine,OTHER,2022-11-18,4.1,False,False,True
+NCT05323279,Evaluate the Effects of An AI System on Colonoscopy Quality of Novice Endoscopists,ai_devices,INTERVENTIONAL,Renmin Hospital of Wuhan University,OTHER,2022-11-24,4.1,False,False,True
+NCT05611164,Evaluation of SiD's System for Improving Assisted Reproduction Treatments,ai_devices,INTERVENTIONAL,IVF 2.0 Limited,OTHER,2022-10-31,4.1,False,False,True
+NCT04777565,Study of a Minimally Invasive Cochlear Access for Cochlear Implantation Via a Robotic Procedure,surgical_robotics,INTERVENTIONAL,MED-EL Elektromedizinische Geräte GmbH,INDUSTRY,2023-01-01,4.0,False,False,True
+NCT05051670,da Vinci SP Robotic Gastrectomy,surgical_robotics,INTERVENTIONAL,Yonsei University,OTHER,2022-12-11,4.0,False,False,True
+NCT05659121,Improving Mobility Via Robotic Exoskeletons in Local Rehabilitation Settings in Singapore,exoskeletons,INTERVENTIONAL,"National University Hospital, Singapore",OTHER,2022-12-31,4.0,False,False,True
+NCT04463888,A Smart Home-based Exoskeleton Robot System for Stroke Patients,exoskeletons,INTERVENTIONAL,National Cheng-Kung University Hospital,OTHER,2022-12-31,4.0,False,False,True
+NCT05492097,The Effect of Robot-assisted Walking Training on Hemiplegic Individuals,rehab_robotics,INTERVENTIONAL,Medipol University,OTHER,2022-12-21,4.0,False,False,True
+NCT05136612,The Effects Of Upper Extremity Robotic Rehabilitation On Upper Extremity Functions And Gait Parameters,rehab_robotics,INTERVENTIONAL,Gazi University,OTHER,2023-01-01,4.0,False,False,True
+NCT07280884,Effect of Luna EMG Robotic Therapy on Physiotherapy Outcomes in Post-Ischemic Stroke Patients,rehab_robotics,INTERVENTIONAL,"University School of Physical Education, Krakow, Poland",OTHER,2022-12-01,4.0,False,False,True
+NCT04756570,The Effect of Robot-Assisted Gait Training in Stroke Patients,rehab_robotics,INTERVENTIONAL,Abant Izzet Baysal University,OTHER,2023-01-01,4.0,False,False,True
+NCT05006092,Surveillance Modified by Artificial Intelligence in Endoscopy (SMARTIE),ai_devices,INTERVENTIONAL,Wuerzburg University Hospital,OTHER,2022-11-30,4.0,False,False,True
+NCT05820113,Deep Learning Super Resolution Reconstruction for Fast and Motion Robust T2-weighted Prostate MRI,ai_devices,INTERVENTIONAL,"University Hospital, Bonn",OTHER,2022-11-30,4.0,False,False,True
+NCT05089071,Effect of Two Colonoscopy AI Systems for Colon Polyp Detection,ai_devices,INTERVENTIONAL,Seoul National University Hospital,OTHER,2022-12-31,4.0,False,False,True
+NCT04903977,Detection of Obstetric Anal Sphincter Injuries With ONIRY Device,ai_devices,INTERVENTIONAL,OASIS Diagnostics S.A.,INDUSTRY,2022-12-08,4.0,False,False,True
+NCT04442607,Clinical vAliDation of ARTificial Intelligence in POlyp Detection,ai_devices,INTERVENTIONAL,Universitaire Ziekenhuizen KU Leuven,OTHER,2022-11-29,4.0,False,False,True
+NCT04572100,Pilot Study of Chemotherapy for HPV-Associated Oropharyngeal Cancer,surgical_robotics,INTERVENTIONAL,University of Chicago,OTHER,2023-01-09,3.9,False,False,True
+NCT03313700,Clinical Outcomes of Robotic Versus Laparoscopic Distal Gastrectomy for Gastric Cancer,surgical_robotics,INTERVENTIONAL,Fujian Medical University,OTHER,2023-01-13,3.9,False,False,True
+NCT05590065,"Clinical Investigation on the Impact on Safety, Feasibility and Usability of the Design Changes Performed on ABLE Exoskeleton Device With Spinal Cord Injured Patients in a Hospital Setting",exoskeletons,INTERVENTIONAL,ABLE Human Motion S.L.,INDUSTRY,2023-01-16,3.9,False,False,True
+NCT06137716,Robotic Assisted Hand Rehabilitation Outcomes in Adults After COVID-19,exoskeletons,INTERVENTIONAL,University of Valladolid,OTHER,2023-02-01,3.9,False,False,True
+NCT05734664,An Exploratory Clinical Study Non-invasive Monitoring of Cardiac Outputs,ai_devices,INTERVENTIONAL,Pulsify Medical,INDUSTRY,2023-01-23,3.9,False,False,True
+NCT06056401,Comparison of Volume-controlled and Pressure-controlled Ventilation in Clasp-knife Position,surgical_robotics,INTERVENTIONAL,Sun Yat-sen University,OTHER,2023-02-24,3.8,False,False,True
+NCT03216837,Stimulation for Perinatal Stroke Optimizing Recovery Trajectories,exoskeletons,INTERVENTIONAL,University of Calgary,OTHER,2023-03-18,3.8,False,False,True
+NCT02359799,Robotic Rehabilitation of Cerebral Palsy,rehab_robotics,INTERVENTIONAL,"University of Maryland, Baltimore",OTHER,2023-02-28,3.8,False,False,True
+NCT05740137,Adenoma Detection Rate in Artificial Intelligence-assisted Colonoscopy,ai_devices,INTERVENTIONAL,Ismail Gögenur,OTHER,2023-03-03,3.8,False,False,True
+NCT05504096,Calibration and Evaluation of Non-Invasive Wireless Blood Glucose Monitoring,ai_devices,INTERVENTIONAL,KK Women's and Children's Hospital,OTHER_GOV,2023-02-18,3.8,False,False,True
+NCT05204004,The Sunrise OSA Trial,ai_devices,INTERVENTIONAL,Royal Brompton & Harefield NHS Foundation Trust,OTHER,2023-03-01,3.8,False,False,True
+NCT03477201,Characterizing Stray Energy Injuries During Robotic Surgery,surgical_robotics,INTERVENTIONAL,"University of Colorado, Denver",OTHER,2023-04-01,3.7,False,False,True
+NCT04815733,Pressure Support Ventilation During Laparoscopic and Abdominal Robotic Surgery.,surgical_robotics,INTERVENTIONAL,Moscow Clinical Scientific Center,OTHER,2023-03-31,3.7,False,False,True
+NCT05155670,Hand Motor Rehabilitation Using a Wearable Robotic Device (WRL HX MCP),exoskeletons,INTERVENTIONAL,Istituto Nazionale Assicurazione contro gli Infortuni sul Lavoro,OTHER,2023-03-25,3.7,False,False,True
+NCT05757830,PURO - PUlmonary Rehabilitation With O-RAGT Platform,exoskeletons,INTERVENTIONAL,Fondazione Don Carlo Gnocchi ETS,OTHER,2023-03-31,3.7,False,False,True
+NCT05563402,"""Evaluation of Usability and Safety of the Self-balancing Walking System Atalante in Patients With Multiple Sclerosis""",rehab_robotics,INTERVENTIONAL,Multiple Sclerosis Center of Catalonia,OTHER,2023-03-30,3.7,False,False,True
+NCT05280431,Evaluation of Exoskeleton for Upper Limb Rehabilitation in Neurological Patients,exoskeletons,INTERVENTIONAL,Casa di Cura Privata del Policlinico SpA,OTHER,2023-03-31,3.7,False,False,True
+NCT05210166,Transcutaneous Spinal Cord Stimulation and Robotic Therapy,rehab_robotics,INTERVENTIONAL,University of Castilla-La Mancha,OTHER,2023-04-10,3.7,False,False,True
+NCT05238389,AI-based Upper Limb Rehabilitation Therapy With MOTORE,rehab_robotics,INTERVENTIONAL,Fondazione Don Carlo Gnocchi ETS,OTHER,2023-03-30,3.7,False,False,True
+NCT05813938,Assessment of Accuracy and Safety of LabTest Checker,ai_devices,INTERVENTIONAL,Labplus Sp. z o.o.,INDUSTRY,2023-03-31,3.7,False,False,True
+NCT04354675,Effectiveness of AI Genetic Counseling Program vs In-person Genetic Counseling in Breast Cancer,ai_devices,INTERVENTIONAL,Case Comprehensive Cancer Center,OTHER,2023-03-30,3.7,False,False,True
+NCT05872516,Atrial Fibrillation Detecting Software Gung Atrial Fibrillation Detecting Software,ai_devices,INTERVENTIONAL,Chang Gung Memorial Hospital,OTHER,2023-04-10,3.7,False,False,True
+NCT04723758,COLO-DETECT: Can an Artificial Intelligence Device Increase Detection of Polyps During Colonoscopy?,ai_devices,INTERVENTIONAL,South Tyneside and Sunderland NHS Foundation Trust,OTHER,2023-04-20,3.7,False,False,True
+NCT03659539,Quality of Recovery After Robotic Surgery,surgical_robotics,INTERVENTIONAL,"Nitin Sethi, DNB",OTHER,2023-05-06,3.6,False,False,True
+NCT01601678,Endoscopic Versus Laparoscopic Myotomy for Treatment of Idiopathic Achalasia,surgical_robotics,INTERVENTIONAL,Universitätsklinikum Hamburg-Eppendorf,OTHER,2023-05-30,3.6,False,False,True
+NCT05265377,Safety and Usability of the STELO Exoskeleton in People With Acquired Brain Injury and Spinal Cord Injury,exoskeletons,INTERVENTIONAL,MarsiBionics,INDUSTRY,2023-04-30,3.6,False,False,True
+NCT03773653,Synergistic Bilateral Upper-Limb Stroke Rehabilitation Based on Robotic Priming Technique,rehab_robotics,INTERVENTIONAL,National Taiwan University Hospital,OTHER,2023-04-25,3.6,False,False,True
+NCT05726773,The Effect of Robot Assisted Hand Therapy in Patients With Spinal Cord Injury,rehab_robotics,INTERVENTIONAL,Afyonkarahisar Health Sciences University,OTHER,2023-05-15,3.6,False,False,True
+NCT05141773,Artificial Intelligence Aid Systems and Endocuff in Colorectal Adenoma Detection,ai_devices,INTERVENTIONAL,Hospital Universitario de Canarias,OTHER,2023-04-30,3.6,False,False,True
+NCT05963724,Real-Time CAD for Colonic Neoplasia: A RCT,ai_devices,INTERVENTIONAL,Riverside University Health System Medical Center,OTHER,2023-05-27,3.6,False,False,True
+NCT03865979,AI ENRICH - AI Detection of ICH,ai_devices,INTERVENTIONAL,"Viz.ai, Inc.",INDUSTRY,2023-04-28,3.6,False,False,True
+NCT06146023,Performance of Robotic Microsurgery Systems,surgical_robotics,INTERVENTIONAL,University Hospital Muenster,OTHER,2023-07-01,3.5,False,False,True
+NCT06306352,Vibrotactile Feedback in Exoskeletons,exoskeletons,INTERVENTIONAL,Sint Maartenskliniek,OTHER,2023-06-21,3.5,False,False,True
+NCT05883488,Effectiveness of Robot-Assisted Upper Extremity Rehabilitation in Children With Cerebral Palsy,rehab_robotics,INTERVENTIONAL,Ankara City Hospital Bilkent,OTHER,2023-06-15,3.5,False,False,True
+NCT05601115,The Effect of Combined Robotic Hand Therapy and Conventional Therapy in Stroke Patients,rehab_robotics,INTERVENTIONAL,Afyonkarahisar Health Sciences University,OTHER,2023-06-01,3.5,False,False,True
+NCT06621225,Artificial Intelligence in Colonoscopy,ai_devices,INTERVENTIONAL,Pankaj Patel,OTHER,2023-06-30,3.5,False,False,True
+NCT05178095,Artificial Intelligence in Colonic Polyp Detection,ai_devices,INTERVENTIONAL,Sahlgrenska University Hospital,OTHER,2023-06-01,3.5,False,False,True
+NCT05315310,Robotic Exosuit Augmented Locomotion (REAL) in the Clinic and Community,exoskeletons,INTERVENTIONAL,Boston University Charles River Campus,OTHER,2023-07-19,3.4,False,False,True
+NCT05200702,Assessment of Safety and Acute Effects of a Knee-hip Powered Soft Exoskeleton in Patients With Neuromuscular Disorders,exoskeletons,INTERVENTIONAL,"Institut de Myologie, France",OTHER,2023-07-20,3.4,False,False,True
+NCT05711238,Robotic Hand Therapy for Children With Cerebral Palsy,rehab_robotics,INTERVENTIONAL,Afyonkarahisar Health Sciences University,OTHER,2023-07-15,3.4,False,False,True
+NCT03686280,Resume Walking by an Interactive Mobile Robot of Rehabilitation After Vascular Stroke (Cerebral Vascular Stroke) in Combination With Traditional Reeducation,rehab_robotics,INTERVENTIONAL,Rennes University Hospital,OTHER,2023-07-28,3.4,False,False,True
+NCT05540990,Robot Assisted Gait Training In Children With Cerebral Palsy,rehab_robotics,INTERVENTIONAL,Ankara University,OTHER,2023-07-26,3.4,False,False,True
+NCT06160336,Transcutaneous Electrical Stimulation in Lower Limb Amputees,rehab_robotics,INTERVENTIONAL,Fondazione Don Carlo Gnocchi ETS,OTHER,2023-08-04,3.4,False,False,True
+NCT05670366,The Integration of Physical Activity Into the Clinical Decision Process of People with Type 1 Diabetes,ai_devices,INTERVENTIONAL,prof dr Pieter Gillard,OTHER,2023-07-31,3.4,False,False,True
+NCT05687318,A Clinical Trial of the Effectiveness and Safety of Software Assisting Diagnose the Intestinal Polyp Digestive Endoscopy by Analysis of Colonoscopy Medical Images From Electronic Digestive Endoscopy Equipment,ai_devices,INTERVENTIONAL,Peking Union Medical College Hospital,OTHER,2023-08-02,3.4,False,False,True
+NCT05820347,Muscle Pressure Estimation With Artificial Intelligence During Mechanical Ventilation,ai_devices,INTERVENTIONAL,University of Sao Paulo General Hospital,OTHER,2023-07-18,3.4,False,False,True
+NCT06535152,Lifelight Non-Invasive Blood Pressure and Heart Rate Validation Study,ai_devices,INTERVENTIONAL,Xim Limited,INDUSTRY,2023-08-03,3.4,False,False,True
+NCT07698912,The Effects of an AIoT-Based Exercise System on Frail Older Adults,ai_devices,INTERVENTIONAL,National Cheng Kung University,OTHER,2023-07-31,3.4,False,False,True
+NCT05551364,Usability and Effectiveness of the ATLAS2030 Exoskeleton in Children With Cerebral Palsy,exoskeletons,INTERVENTIONAL,MarsiBionics,INDUSTRY,2023-08-30,3.3,False,False,True
+NCT03264235,The Effect of Powered-Knee Exoskeleton Assist on Stair Climbing in Acute CVA,exoskeletons,INTERVENTIONAL,Shirley Ryan AbilityLab,OTHER,2023-08-30,3.3,False,False,True
+NCT05643313,Clinical Investigation on Feasibility and Usability of the ABLE Exoskeleton Device for Individuals With Spinal Cord Injury to Perform Skills for Home and Community Environments,exoskeletons,INTERVENTIONAL,ABLE Human Motion S.L.,INDUSTRY,2023-08-28,3.3,False,False,True
+NCT05245955,Robotic Assessments of Hand Function in Patients With Parkinson's Disease,rehab_robotics,INTERVENTIONAL,Swiss Federal Institute of Technology,OTHER,2023-09-12,3.3,False,False,True
+NCT04388891,Clinical Feasibility of Minimally Supervised Therapy After Stroke With a Hand Rehabilitation Robot,rehab_robotics,INTERVENTIONAL,Swiss Federal Institute of Technology,OTHER,2023-09-14,3.3,False,False,True
+NCT04983186,"mBrain-21 : a Three-month Study on Context-awareness, Physiological Monitoring, and Machine Learning in Migraine and Cluster Headache",ai_devices,INTERVENTIONAL,"University Hospital, Ghent",OTHER,2023-09-07,3.3,False,False,True
+NCT06535464,Hypotension Prediction Index (HPI) in Patients Undergoing Robotic Assisted Radical Prostatectomy,ai_devices,INTERVENTIONAL,University of Foggia,OTHER,2023-09-01,3.3,False,False,True
+NCT05914818,Proof of Concept of Pediatric and Adolescent EXPLORER V2 Exoskeleton in Children With Neurological and Neuromuscular Disease,exoskeletons,INTERVENTIONAL,MarsiBionics,INDUSTRY,2023-09-29,3.2,False,False,True
+NCT04813601,Rehabilitative Effect of the Use of a Gait Exoskeleton in Patients With Neuromuscular Disease or Cerebral Palsy,exoskeletons,INTERVENTIONAL,MarsiBionics,INDUSTRY,2023-09-24,3.2,False,False,True
+NCT05579197,Myosuit Chronic Stroke Protocol,exoskeletons,INTERVENTIONAL,Fondazione Don Carlo Gnocchi ETS,OTHER,2023-10-10,3.2,False,False,True
+NCT05139186,The EYE Study Enhancing the Diagnostic Yield of Standard Colonoscopy by Artificial Intelligence Aided Endoscopy,ai_devices,INTERVENTIONAL,Istituto Clinico Humanitas,OTHER,2023-10-10,3.2,False,False,True
+NCT05941689,Efficacy of Artificial Intelligence-assisted Colonic Polyp Detection System,ai_devices,INTERVENTIONAL,Xiangya Hospital of Central South University,OTHER,2023-09-30,3.2,False,False,True
+NCT06137456,First Report of a New Exoskeleton in Incomplete Spinal Cord Injury,exoskeletons,INTERVENTIONAL,Ankara City Hospital Bilkent,OTHER,2023-11-01,3.1,False,False,True
+NCT05862077,Long-term Exercise Effect of EX1 Exercise Program,exoskeletons,INTERVENTIONAL,Samsung Medical Center,OTHER,2023-10-31,3.1,False,False,True
+NCT06034093,Real-time Artificial Intelligent (AI)-Assisted Muscle Ultrasound for Monitoring Muscle Mass Reduction in ICU Patients,ai_devices,INTERVENTIONAL,"Oxford University Clinical Research Unit, Vietnam",OTHER,2023-10-31,3.1,False,False,True
+NCT04956848,Comparing KIDScore™ D5 and iDAScore®. The KiDA Study,ai_devices,INTERVENTIONAL,Vitrolife,INDUSTRY,2023-11-14,3.1,False,False,True
+NCT05581290,A Study of a Multi-Modal Sensor Patch for Real-Time Physiological Monitoring and Inference,ai_devices,INTERVENTIONAL,Mayo Clinic,OTHER,2023-11-17,3.1,False,False,True
+NCT05311878,Non-invasive BCI for Cognitive Enhancement,ai_devices,INTERVENTIONAL,University of Texas at Austin,OTHER,2023-11-01,3.1,False,False,True
+NCT05172986,Enhanced Recovery Program After a Robotic-assisted Surgery (RAAC) of Radical Prostatectomy. PROSTA-RAAC,surgical_robotics,INTERVENTIONAL,Elsan,OTHER,2023-12-31,3.0,False,False,True
+NCT05514366,Influence of Inspiratory Pause on Ventilatory Efficiency in Robotic Surgery. A Prospective Paired Study.,surgical_robotics,INTERVENTIONAL,Fundación Pública Andaluza para la gestión de la Investigación en Sevilla,OTHER,2023-11-30,3.0,False,False,True
+NCT06132490,Intra-abdominal Pressure and Insufflator Effects in Robotic Surgery,surgical_robotics,INTERVENTIONAL,Koç University,OTHER,2023-12-30,3.0,False,False,True
+NCT03714984,The Efficacy of Pre-operative Educational Pelvic Floor Intervention on Urinary Continence,surgical_robotics,INTERVENTIONAL,European Institute of Oncology,OTHER,2023-12-04,3.0,False,False,True
+NCT05264103,Assessment of Robotic Assistance on Gait Parameters Among Healthy Subjects and Brain Damaged Patients,exoskeletons,INTERVENTIONAL,Cliniques universitaires Saint-Luc- Université Catholique de Louvain,OTHER,2023-12-21,3.0,False,False,True
+NCT05330052,The Effects of a Powered Knee Orthosis on Gait Kinematics of Children With Knee Extension Deficiency,exoskeletons,INTERVENTIONAL,University of British Columbia,OTHER,2023-12-23,3.0,False,False,True
+NCT06521606,Comparison of Temporary External Fixation and Open Reduction With Internal Fixation for the Management of Pilon Fracture: A Prospective Clinical Trial.,exoskeletons,INTERVENTIONAL,Kasr El Aini Hospital,OTHER,2024-01-01,3.0,False,False,True
+NCT05958628,The Efficiency of Robotic Hand Exoskeleton System in Stroke Patients,exoskeletons,INTERVENTIONAL,Marmara University,OTHER,2023-11-30,3.0,False,False,True
+NCT05590156,Effects of the Action Observation Therapy and Robotic Rehabilitation on the Upper-Limb Motor Function in Stroke,rehab_robotics,INTERVENTIONAL,Emre Şenocak,OTHER,2023-12-12,3.0,False,False,True
+NCT06597266,"Feasibility Study on Using Smart Templates, That Link Rectification Approaches to Particular Patient Characteristics, for Transtibial Prosthetic Socket Fitting",ai_devices,INTERVENTIONAL,University of Southampton,OTHER,2023-11-30,3.0,False,False,True
+NCT05077722,Monitoring of Sleep and Behavior of Children 3-7 Years Old Receiving Parent-Child Interaction Therapy With the Help of Artificial Intelligence,ai_devices,INTERVENTIONAL,Mayo Clinic,OTHER,2023-12-01,3.0,False,False,True
+NCT04720924,AQCS for Detection of Early Cancer and Precancerous Lesions on Upper Gastrointestinal Tract,ai_devices,INTERVENTIONAL,Shandong University,OTHER,2023-12-31,3.0,False,False,True
+NCT04441580,Assessing the Additional Neoplasia Yield of Computer-aided Colonoscopy in a Screening Setting,ai_devices,INTERVENTIONAL,Fondazione Poliambulanza Istituto Ospedaliero,OTHER,2023-12-31,3.0,False,False,True
+NCT06526754,Feasibility Analysis of LCD-SLA 3D Printing Technology for Overall Surgical Planning of Liver Malignant Tumors,ai_devices,INTERVENTIONAL,Yang Jihong,OTHER,2024-01-01,3.0,False,False,True
+NCT03882671,Development of a Minimally Invasive Seizure Gauge,ai_devices,INTERVENTIONAL,Seer Medical Pty Ltd,INDUSTRY,2023-12-31,3.0,False,False,True
+NCT05461677,Walking With the SAIRE Smart Walker,ai_devices,INTERVENTIONAL,Vrije Universiteit Brussel,OTHER,2023-12-31,3.0,False,False,True
+NCT07911774,Edge AI Neurostimulation Controllers Versus Continuous Therapy for Drug-Resistant Focal Epilepsy,ai_devices,INTERVENTIONAL,Lahore Medical and Dental College,OTHER,2024-01-01,3.0,False,False,True
+NCT05829447,Combining Artificial Intelligence With Balloon Mucosal Exposure Device for Polyp Detection in Screening Individuals,ai_devices,INTERVENTIONAL,Valduce Hospital,OTHER,2023-12-01,3.0,False,False,True
+NCT04655924,Artificial Intelligence in Depression - Medication Enhancement,ai_devices,INTERVENTIONAL,Aifred Health,INDUSTRY,2023-12-31,3.0,False,False,True
+NCT06521788,Artificial Intelligence Assisted Breast Ultrasound in Breast Cancer Screening,ai_devices,INTERVENTIONAL,Fudan University,OTHER,2023-12-31,3.0,False,False,True
+NCT06321952,Comparison of Accuracy and Functional Outcome Between Robotic and Gyroscopic Assisted Surgery in Primary TKA,surgical_robotics,INTERVENTIONAL,Mahidol University,OTHER,2024-02-01,2.9,False,False,True
+NCT04762381,Dexamethasone and Robotic-assisted Hysterectomy,surgical_robotics,INTERVENTIONAL,Herning Hospital,OTHER,2024-02-06,2.9,False,False,True
+NCT06314711,Ex Vivo 3D-ultrasound for Oropharyngeal Cancer,surgical_robotics,INTERVENTIONAL,"Copenhagen University Hospital, Rigshospitalet",OTHER,2024-02-01,2.9,False,False,True
+NCT06041100,What Are the Effects of a Bilateral Hip Exoskeleton During Daily Use by 65+ Adults?,exoskeletons,INTERVENTIONAL,Aalborg University,OTHER,2024-01-31,2.9,False,False,True
+NCT06116006,fNIRS Study of Effort-dependent Brain Activations During Pointing Movements of the Upper Limb in Post-stroke Patients and Healthy Subjects,exoskeletons,INTERVENTIONAL,Clinique Les Trois Soleils,OTHER,2024-02-02,2.9,False,False,True
+NCT04502264,Effects of EMG-driven Robot-assisted Therapy for the Distal Upper Limb Motor Function in the Chronic Stroke Patients With Botox Injections,rehab_robotics,INTERVENTIONAL,Cheng-Hsin General Hospital,OTHER,2024-02-09,2.9,False,False,True
+NCT05846776,Preact to Lower the Risk of Falling by Customized Rehabilitation Across Europe: the PRECISE Study In Italy,ai_devices,INTERVENTIONAL,Istituto Nazionale di Ricovero e Cura per Anziani,OTHER,2024-02-02,2.9,False,False,True
+NCT05949723,Development of Artificial Intelligence Golf Training Simulator,ai_devices,INTERVENTIONAL,National Taiwan University Hospital,OTHER,2024-01-31,2.9,False,False,True
+NCT05406778,The REMIND Study- SPARK Neuro Software Study,ai_devices,INTERVENTIONAL,Spark Neuro Inc.,INDUSTRY,2024-01-19,2.9,False,False,True
+NCT05436249,Use of Real-Time Functional Magnetic Resonance Imaging Neurofeedback to Improve Motor Function in Cerebellar Ataxia,ai_devices,INTERVENTIONAL,Johns Hopkins University,OTHER,2024-01-15,2.9,False,False,True
+NCT04781621,Foundational Ingredients of Robotic Gait Training for People With Spinal Cord Injury During Inpatient Therapy,rehab_robotics,INTERVENTIONAL,Baylor Research Institute,OTHER,2024-03-08,2.8,False,False,True
+NCT05837975,Effect of the Exoskeleton for Assisting Ambulatory Activities in People With Subacute Stroke,exoskeletons,INTERVENTIONAL,"Taipei Hospital, Ministry of Health and Welfare",OTHER,2024-03-15,2.8,False,False,True
+NCT07002463,"""Comparison of Therapist-Led and Robot-Assisted Arm Therapy in Subacute Stroke Rehabilitation""",rehab_robotics,INTERVENTIONAL,Wroclaw University of Health and Sport Sciences,OTHER,2024-03-04,2.8,False,False,True
+NCT04629417,Measuring Adherence to Home Shoulder Physiotherapy With Artificial Intelligence,ai_devices,INTERVENTIONAL,Sunnybrook Health Sciences Centre,OTHER,2024-02-16,2.8,False,False,True
+NCT06238206,What User-requirements Need to be Considered When Developing a Lower-limb Exoskeleton? A Qualitative Study.,exoskeletons,INTERVENTIONAL,Vrije Universiteit Brussel,OTHER,2024-04-05,2.7,False,False,True
+NCT05371444,Control of Degrees of Freedom Post-stroke for the Recovery of the Upper Limb,exoskeletons,INTERVENTIONAL,University of Chile,OTHER,2024-04-19,2.7,False,False,True
+NCT06417333,A Smart-wrist Band Connected Mobile Application for the Assessment and Management of Dementia Symptoms,ai_devices,INTERVENTIONAL,Muğla Sıtkı Koçman University,OTHER,2024-04-01,2.7,False,False,True
+NCT02792322,Robotic Surgery in the Seated Position for Benign and Malignant Lesions of the Head and Neck,surgical_robotics,INTERVENTIONAL,Mayo Clinic,OTHER,2024-05-07,2.6,False,False,True
+NCT06860048,Trial of Arm Sleeve and Forearm Fatigue During Robotic Surgery,surgical_robotics,INTERVENTIONAL,"Prince of Wales Hospital, Sydney",OTHER_GOV,2024-05-01,2.6,False,False,True
+NCT05404685,Partial Nephrectomy in Low Pressure,surgical_robotics,INTERVENTIONAL,"University Hospital, Bordeaux",OTHER,2024-04-29,2.6,False,False,True
+NCT06638047,Early Clinical and Radiological Outcomes of a Novel Robotic TKA System,surgical_robotics,INTERVENTIONAL,Peking University Third Hospital,OTHER,2024-05-13,2.6,False,False,True
+NCT07270484,Rehabilitation Based on Hybrid Neuroprosthesis,exoskeletons,INTERVENTIONAL,Villa Beretta Rehabilitation Center,OTHER,2024-05-24,2.6,False,False,True
+NCT06830707,Effect of Lower Limb Constraint Induced Movement Therapy Using a Torque-Assisted Exoskeletal Wearable Device,rehab_robotics,INTERVENTIONAL,Samsung Medical Center,OTHER,2024-05-23,2.6,False,False,True
+NCT05630170,The SMART-LV Pilot Study,ai_devices,INTERVENTIONAL,Yale University,OTHER,2024-05-22,2.6,False,False,True
+NCT03379532,BCI-controlled NMES in Subacute Stroke,ai_devices,INTERVENTIONAL,"University Hospital, Geneva",OTHER,2024-04-30,2.6,False,False,True
+NCT06160466,Assessing the Additional Neoplasia Yield of Computer-aided Colonoscopy in Follow-up Patients in a Screening Setting,ai_devices,INTERVENTIONAL,Fondazione Poliambulanza Istituto Ospedaliero,OTHER,2024-05-01,2.6,False,False,True
+NCT06161181,Enhancing Therapy Adherence Among Metastatic Breast Cancer Patients,ai_devices,INTERVENTIONAL,European Institute of Oncology,OTHER,2024-05-15,2.6,False,False,True
+NCT06398431,Validating Wireless Gait Sensor for Elderly Fall Risk Classification,ai_devices,INTERVENTIONAL,Pusan National University Yangsan Hospital,OTHER,2024-04-30,2.6,False,False,True
+NCT06516380,"Cyberdyne HAL, TecnoBody D-Wall, and Walker View 3.0 SCX Combined Treatment",exoskeletons,INTERVENTIONAL,Ankara Yildirim Beyazıt University,OTHER,2024-06-30,2.5,False,False,True
+NCT05473676,Robotic Walking for Children Who Cannot Walk,rehab_robotics,INTERVENTIONAL,University of Calgary,OTHER,2024-06-28,2.5,False,False,True
+NCT06276582,"Screening for Neonatal Jaundice With a Mobile Health Device: a Validation Study in Oaxaca, Mexico.",ai_devices,INTERVENTIONAL,Norwegian University of Science and Technology,OTHER,2024-06-08,2.5,False,False,True
+NCT06261541,Clinical Investigation to Validate the Safety and Performance of the ABLE Exoskeleton Device for Individuals With Multiple Sclerosis in a Clinical Setting,exoskeletons,INTERVENTIONAL,ABLE Human Motion S.L.,INDUSTRY,2024-07-30,2.4,False,False,True
+NCT06061601,ACTive Exoskeleton for Unilaterally-Assisted Locomotion (ACTUAL),exoskeletons,INTERVENTIONAL,Fondazione Don Carlo Gnocchi ETS,OTHER,2024-07-31,2.4,False,False,True
+NCT06459128,Delivery Format of Cognitive Behavioral Therapy Materials on Engagement and Outcomes: AI-Enabled App vs PDF Workbook,ai_devices,INTERVENTIONAL,Limbic Limited,INDUSTRY,2024-07-17,2.4,False,False,True
+NCT04724915,Evaluation of Robot-assisted Total Knee Arthroplasty with Automatic Balancing,surgical_robotics,INTERVENTIONAL,"University Hospital, Ghent",OTHER,2024-08-30,2.3,False,False,True
+NCT07140354,Regain of Arm and Hand Movements in Cervical Spinal Stimulation,exoskeletons,INTERVENTIONAL,Institut Guttmann,OTHER,2024-09-08,2.3,False,False,True
+NCT06708065,Effects of Armeo Power Robot Therapy on Upper Limb Recovery in Hemiplegic Stroke Patients,rehab_robotics,INTERVENTIONAL,Hanoi Medical University,OTHER,2024-08-30,2.3,False,False,True
+NCT06214546,Effect of Different Support Systems on Gait,exoskeletons,INTERVENTIONAL,Sint Maartenskliniek,OTHER,2024-08-28,2.3,False,False,True
+NCT05436366,Soleus Loading Response During Walking,exoskeletons,INTERVENTIONAL,Victor H. Duenas,OTHER,2024-08-31,2.3,False,False,True
+NCT06306313,Effects of Robot-Assisted Rehabilitation on Upper Extremity Functions in Chronic Stroke,rehab_robotics,INTERVENTIONAL,Pamukkale University,OTHER,2024-10-14,2.2,False,False,True
+NCT06571292,Effect of the Dose of Training in Upper Limb Motor Recovery After Stroke.,exoskeletons,INTERVENTIONAL,Universidad de Zaragoza,OTHER,2024-10-04,2.2,False,False,True
+NCT05890300,Effectiveness of an Occupational Passive Back-exoskeletons on the Biomechanical Load of Warehouse Workers.,exoskeletons,INTERVENTIONAL,Aalborg University,OTHER,2024-09-20,2.2,False,False,True
+NCT04759976,Optimize Motor Learning to Improve Neurorehabilitation,rehab_robotics,INTERVENTIONAL,University of Bern,OTHER,2024-10-16,2.2,False,False,True
+NCT06715098,Comparison of Robot Assisted Gait Training and Body Weight Supported Treadmill Training Using Gait Analysis and SEMG Measurements,rehab_robotics,INTERVENTIONAL,Pamukkale University,OTHER,2024-09-28,2.2,False,False,True
+NCT05139173,Novel Shoulder Rehabilitation Program (SPARS-REHAB),ai_devices,INTERVENTIONAL,Sunnybrook Health Sciences Centre,OTHER,2024-10-08,2.2,False,False,True
+NCT06735547,Effectiveness of a Mobile Telerehabilitation Tool Versus Conventional Treatment in Total Knee Arthroplasty,ai_devices,INTERVENTIONAL,Sanitas University,OTHER,2024-10-10,2.2,False,False,True
+NCT05220345,Synergistic Effect of G-Eye Balloon for Behind the Folds Visualization With CADe (Discovery System) on Adenoma Detection Rate.,ai_devices,INTERVENTIONAL,Radboud University Medical Center,OTHER,2024-09-26,2.2,False,False,True
+NCT06000046,"PROVIZ - a Machine Learning Software, to Support Targeting of Prostate Biopsies on MR Images in Biopsy-naive Patients",ai_devices,INTERVENTIONAL,Norwegian University of Science and Technology,OTHER,2024-10-13,2.2,False,False,True
+NCT07591935,AI and Mindfulness Meditation for Stress Reduction in Medical Students,ai_devices,INTERVENTIONAL,Saint James School of Medicine,OTHER,2024-10-06,2.2,False,False,True
+NCT05057975,Validation of an Integrated Digital Solution (SUNrise®) Versus Polysomnography for Obstructive Sleep Apnea Diagnosis,ai_devices,INTERVENTIONAL,Sunrise,INDUSTRY,2024-10-07,2.2,False,False,True
+NCT04095845,Conventional Total Hip Arthroplasty vs Mako Robotic-arm Assisted Total Hip Arthroplasty,surgical_robotics,INTERVENTIONAL,"University College, London",OTHER,2024-10-31,2.1,False,False,True
+NCT06715631,Human Factors Validation Testing of the Wandercraft Personal Exoskeleton,exoskeletons,INTERVENTIONAL,Wandercraft,INDUSTRY,2024-10-31,2.1,False,False,True
+NCT05759182,The Effects of Exoskeletal Robot-Assisted Gait Training on Children With Cerebral Palsy: A Pilot Study,rehab_robotics,INTERVENTIONAL,"COSMO ROBOTICS CO., Ltd",INDUSTRY,2024-11-28,2.1,False,False,True
+NCT06150430,An Active Pelvis Orthosis (APO) for Post-stroke Gait Rehabilitation: a Pilot Study,exoskeletons,INTERVENTIONAL,IUVO S.r.l.,INDUSTRY,2024-10-31,2.1,False,False,True
+NCT07218107,Neurostimulation Exosuit Augmented Training (NEAT) in the Clinic,exoskeletons,INTERVENTIONAL,Boston University Charles River Campus,OTHER,2024-10-23,2.1,False,False,True
+NCT04786821,Acceptability of Exoskeleton Assisted Walking for Persons With Mobility Issues Due to Multiple Sclerosis,exoskeletons,INTERVENTIONAL,Sheffield Teaching Hospitals NHS Foundation Trust,OTHER,2024-10-30,2.1,False,False,True
+NCT05983822,Robotic Hand Rehabilitation,rehab_robotics,INTERVENTIONAL,Fondazione Policlinico Universitario Agostino Gemelli IRCCS,OTHER,2024-10-28,2.1,False,False,True
+NCT06607822,Development and Validation of a Large Language Model-based Myopia Assistant System,ai_devices,INTERVENTIONAL,The Hong Kong Polytechnic University,OTHER,2024-10-26,2.1,False,False,True
+NCT06406075,Non-invasive Measurement of Glucose with Advanced Spectroscopy Techniques and Machine Learning Models,ai_devices,INTERVENTIONAL,Liom Health AG,INDUSTRY,2024-10-25,2.1,False,False,True
+NCT05113264,"'Penny', a SMS Text-based Chatbot Intervention for Medication Adherence and Side Effect Management Among Patients With GI Cancers",ai_devices,INTERVENTIONAL,Abramson Cancer Center at Penn Medicine,OTHER,2024-11-08,2.1,False,False,True
+NCT05689307,Validation Study With a Non-CE Marked Medical Device (MD),ai_devices,INTERVENTIONAL,Siva Health AG,INDUSTRY,2024-11-22,2.1,False,False,True
+NCT06598085,Clinical Trial Protocol to Evaluate the Efficacy and Safety of Laparoscopic Surgical Systems for Gynaecological Surgery,surgical_robotics,INTERVENTIONAL,Cornerstone Robotics,INDUSTRY,2024-11-30,2.0,False,False,True
+NCT07078149,Early Clinical Benefits of Robot-Assisted vs Manual Total Knee Arthroplasty (RATKA-EARLY),surgical_robotics,INTERVENTIONAL,Hospital Universitario Santa Cristina,OTHER,2024-12-16,2.0,False,False,True
+NCT04648878,"A Comparison of Conventional Physical Therapy, Powered Exoskeleton, and Hybrid Physical Therapy With Exoskeleton",exoskeletons,INTERVENTIONAL,Loma Linda University,OTHER,2024-12-18,2.0,False,False,True
+NCT05696925,Effects of Motor Imagery and Action Observation on Upper Limb Motor Chances and Cognitive Chances in Parkinson's Disease,exoskeletons,INTERVENTIONAL,Federal University of Health Science of Porto Alegre,OTHER,2024-11-30,2.0,False,False,True
+NCT06164197,Virtual Reality Based Robotic Gait and Balance Trainer,rehab_robotics,INTERVENTIONAL,Ankara Yildirim Beyazıt University,OTHER,2024-12-31,2.0,False,False,True
+NCT07435688,Comparison of the Effectiveness of Mirror Therapy and Mirror Mode of Hand Robot in Stroke,rehab_robotics,INTERVENTIONAL,Zeynep Lide Uz,OTHER,2024-12-10,2.0,False,False,True
+NCT05215756,The Accuracy and Efficacy of AI-driven tVNS Algorithm,ai_devices,INTERVENTIONAL,Queen Mary University of London,OTHER,2024-11-30,2.0,False,False,True
+NCT07682012,LungVision AI-Augmented Fluoroscopic Navigation for Intraoperative Pulmonary Nodule Localization,ai_devices,INTERVENTIONAL,Tri-Service General Hospital (TSGH),OTHER,2024-12-31,2.0,False,False,True
+NCT05452993,Screening for Diabetic Retinopathy in Pharmacies With Artificial Intelligence Enhanced Retinophotography,ai_devices,INTERVENTIONAL,"University Hospital, Caen",OTHER,2024-12-31,2.0,False,False,True
+NCT07138599,Virtual Reality Training for ECMO Circuit Checks,ai_devices,INTERVENTIONAL,Leiden University Medical Center,OTHER,2024-12-05,2.0,False,False,True
+NCT05462925,Prediction of Muscle Responsiveness to FES Therapy,ai_devices,INTERVENTIONAL,"University Health Network, Toronto",OTHER,2024-12-31,2.0,False,False,True
+NCT06806943,How Avatar Can Enhance Autobiographical Memory of Patients With Substance Use Disorder,ai_devices,INTERVENTIONAL,Le.L.A.T. Lega Lotta Aids E Tossicodipendenza,OTHER,2024-12-15,2.0,False,False,True
+NCT06855238,Clinical Validation of an Artificial Intelligence Tool to Predict Inversion Time,ai_devices,INTERVENTIONAL,Istituto Auxologico Italiano,OTHER,2024-12-20,2.0,False,False,True
+NCT06305364,Predicting Adenomatous Polyps in the Colon Using Images of a Human Tongue,ai_devices,INTERVENTIONAL,Jubaan Ltd.,INDUSTRY,2024-12-31,2.0,False,False,True

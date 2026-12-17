@@ -1,0 +1,147 @@
+{
+  "run_date": "2026-12-17",
+  "raw_api_totals": {
+    "surgical_robotics": 305,
+    "exoskeletons": 291,
+    "rehab_robotics": 219,
+    "ai_devices": 477
+  },
+  "overall_interventional_unique": {
+    "completed": 893,
+    "mature_2y": 677,
+    "posted_results_pct": 19.8,
+    "linked_pub_pct": 8.9,
+    "dark_pct": 73.9,
+    "dark_count": 500
+  },
+  "by_category": {
+    "surgical_robotics": {
+      "completed": 181,
+      "mature_2y": 151,
+      "posted_results_pct": 20.5,
+      "linked_pub_pct": 7.9,
+      "dark_pct": 72.2,
+      "dark_count": 109
+    },
+    "exoskeletons": {
+      "completed": 270,
+      "mature_2y": 208,
+      "posted_results_pct": 22.6,
+      "linked_pub_pct": 7.2,
+      "dark_pct": 73.6,
+      "dark_count": 153
+    },
+    "rehab_robotics": {
+      "completed": 202,
+      "mature_2y": 161,
+      "posted_results_pct": 9.9,
+      "linked_pub_pct": 10.6,
+      "dark_pct": 81.4,
+      "dark_count": 131
+    },
+    "ai_devices": {
+      "completed": 294,
+      "mature_2y": 197,
+      "posted_results_pct": 22.3,
+      "linked_pub_pct": 9.1,
+      "dark_pct": 71.6,
+      "dark_count": 141
+    }
+  },
+  "by_sponsor_class": {
+    "INDUSTRY": {
+      "completed": 137,
+      "mature_2y": 110,
+      "posted_results_pct": 23.6,
+      "linked_pub_pct": 3.6,
+      "dark_pct": 74.5,
+      "dark_count": 82
+    },
+    "OTHER": {
+      "completed": 714,
+      "mature_2y": 535,
+      "posted_results_pct": 18.5,
+      "linked_pub_pct": 8.4,
+      "dark_pct": 74.8,
+      "dark_count": 400
+    },
+    "OTHER_GOV": {
+      "completed": 24,
+      "mature_2y": 18,
+      "posted_results_pct": 0.0,
+      "linked_pub_pct": 22.2,
+      "dark_pct": 77.8,
+      "dark_count": 14
+    },
+    "FED": {
+      "completed": 14,
+      "mature_2y": 12,
+      "posted_results_pct": 75.0,
+      "linked_pub_pct": 58.3,
+      "dark_pct": 16.7,
+      "dark_count": 2
+    },
+    "NIH": {
+      "completed": 3,
+      "mature_2y": 1,
+      "posted_results_pct": 0.0,
+      "linked_pub_pct": 0.0,
+      "dark_pct": 100.0,
+      "dark_count": 1
+    },
+    "NETWORK": {
+      "completed": 1,
+      "mature_2y": 1,
+      "posted_results_pct": 0.0,
+      "linked_pub_pct": 0.0,
+      "dark_pct": 100.0,
+      "dark_count": 1
+    }
+  },
+  "by_completion_period": {
+    "2010-2014": {
+      "completed": 39,
+      "mature_2y": 39,
+      "posted_results_pct": 28.2,
+      "linked_pub_pct": 10.3,
+      "dark_pct": 64.1,
+      "dark_count": 25
+    },
+    "2015-2019": {
+      "completed": 194,
+      "mature_2y": 194,
+      "posted_results_pct": 19.6,
+      "linked_pub_pct": 6.7,
+      "dark_pct": 75.3,
+      "dark_count": 146
+    },
+    "2020+": {
+      "completed": 649,
+      "mature_2y": 433,
+      "posted_results_pct": 18.9,
+      "linked_pub_pct": 9.2,
+      "dark_pct": 74.1,
+      "dark_count": 321
+    },
+    "pre-2010": {
+      "completed": 11,
+      "mature_2y": 11,
+      "posted_results_pct": 27.3,
+      "linked_pub_pct": 27.3,
+      "dark_pct": 72.7,
+      "dark_count": 8
+    }
+  },
+  "baseline_all_device_trials_any_age": {
+    "completed_device_trials": 33805,
+    "with_posted_results": 9825,
+    "posted_results_pct": 29.1
+  },
+  "notes": [
+    "'Dark' = no results posted on ClinicalTrials.gov AND no RESULT-type publication linked in the registry.",
+    "Linked publications undercount real publications; dark is an upper bound until PubMed cross-check.",
+    "Many device trials are not legally required to post results (non-US, non-applicable, pre-2017 rules).",
+    "Percentages use trials completed at least 2 years before run date.",
+    "Keyword search; some false positives expected (e.g., trials that only mention AI in passing)."
+  ]
+}
