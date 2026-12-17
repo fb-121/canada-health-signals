@@ -1,4 +1,4 @@
-# HealthSignal, December 16, 2026
+# HealthSignal, December 17, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,42 +28,26 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-16T20:17Z; live request unproven 0 filings read, 0 unreadable; no new index to read this run, so no filing was retrieved
-- openFDA 510(k) clearances: newest source record 2026-12-04; pipeline last ran 2026-12-16T20:17Z; live request ok 29 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-16T20:17Z; live request ok 1709 rows read from the FDA list
+- SEC Form D daily index: newest source record 2026-12-16; pipeline last ran 2026-12-17T17:15Z; live request ok 351 filings read, 0 unreadable
+- openFDA 510(k) clearances: newest source record 2026-12-04; pipeline last ran 2026-12-17T17:14Z; live request ok 27 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-17T17:13Z; live request ok 1709 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-04T06:06Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-16T20:17Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-17T17:13Z. This does not show any source is reachable.
 
-## Today (7 records in 7 stories)
+## Today (3 records in 3 stories)
 
-1. **Federated Biologics Inc. reports $26.8M sold in a equity round** (money)
-   - Federated Biologics Inc. reports $26.8M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private)]
-     First sale 2026-11-30, filed 2026-12-15. Sold $26.8M of $26.8M offering to 18 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-11-30, filed 2026-12-15, detected 2026-12-16. Record Form D 0002130284-26-000003: https://www.sec.gov/Archives/edgar/data/2130284/000213028426000003/0002130284-26-000003-index.htm
-2. **Soar Health Inc. reports $5.0M sold in a equity round** (money)
-   - Soar Health Inc. reports $5.0M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private)]
-     First sale 2026-12-01, filed 2026-12-15. Sold $5.0M of $5.0M offering to 23 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-12-01, filed 2026-12-15, detected 2026-12-16. Record Form D 0001839365-26-000001: https://www.sec.gov/Archives/edgar/data/1839365/000183936526000001/0001839365-26-000001-index.htm
-3. **Dosentrx Ltd. reports $3.2M sold in a other securities** (money)
-   - Dosentrx Ltd. reports $3.2M sold in a other securities [recent | official filing | other securities | no listing or SEC reporting found (not verified private)]
-     First sale 2026-11-30, filed 2026-12-15. Sold $3.2M of $5.0M offering to 21 investors. Securities: option to acquire, other (Simple Agreement for Future Equity (SAFE)). Sales commissions $149,500 to Cedar Point Capital LLC. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-11-30, filed 2026-12-15, detected 2026-12-16. Record Form D 0002121365-26-000002: https://www.sec.gov/Archives/edgar/data/2121365/000212136526000002/0002121365-26-000002-index.htm
-4. **Better Life Health, Inc. reports $50.0M sold in a other securities** (money)
-   - Better Life Health, Inc. reports $50.0M sold in a other securities [historical | official filing | other securities | no listing or SEC reporting found (not verified private) | filed 398 days late]
-     First sale 2025-10-28, filed 2026-12-15, 398 days after the 2025-11-12 deadline. Sold $50.0M of $125.0M offering to 1 investors. Securities: equity, other (Series B Preferred Stock). Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2025-10-28, filed 2026-12-15, detected 2026-12-16. Record Form D 0002060240-26-000003: https://www.sec.gov/Archives/edgar/data/2060240/000206024026000003/0002060240-26-000003-index.htm
-5. **Circadian Health, Inc. amended its offering: $10.9M sold (equity round)** (money)
-   - Circadian Health, Inc. amended its offering: $10.9M sold (equity round) [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 258 days late]
-     First sale 2026-03-17, filed 2026-12-15, 258 days after the 2026-04-01 deadline. Sold $10.9M of $12.0M offering to 16 investors. Securities: equity. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-03-17, filed 2026-12-15, detected 2026-12-16. Record Form D 0002123603-26-000004: https://www.sec.gov/Archives/edgar/data/2123603/000212360326000004/0002123603-26-000004-index.htm
-6. **Mountain View Hospital, LLC amended its offering: $7.3M sold (equity round)** (money)
-   - Mountain View Hospital, LLC amended its offering: $7.3M sold (equity round) [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 608 days late]
-     First sale 2025-04-01, filed 2026-12-15, 608 days after the 2025-04-16 deadline. Sold $7.3M of an open-ended offering to 43 investors. Securities: equity. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2025-04-01, filed 2026-12-15, detected 2026-12-16. Record Form D 0000912282-26-001662: https://www.sec.gov/Archives/edgar/data/2099108/000091228226001662/0000912282-26-001662-index.htm
-7. **Pantera, Inc. amended its offering: $4.5M sold (option-based (SAFE or warrant, not stated))** (money)
-   - Pantera, Inc. amended its offering: $4.5M sold (option-based (SAFE or warrant, not stated)) [historical | official filing | option-based (SAFE or warrant, not stated) | no listing or SEC reporting found (not verified private) | filed 244 days late]
-     First sale 2026-03-31, filed 2026-12-15, 244 days after the 2026-04-15 deadline. Sold $4.5M of $5.5M offering to 27 investors. Securities: option to acquire. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-03-31, filed 2026-12-15, detected 2026-12-16. Record Form D 0002126768-26-000003: https://www.sec.gov/Archives/edgar/data/2126768/000212676826000003/0002126768-26-000003-index.htm
+1. **Klothea Bio, Inc. reports $9.9M sold in a other securities** (money)
+   - Klothea Bio, Inc. reports $9.9M sold in a other securities [recent | official filing | other securities | no listing or SEC reporting found (not verified private)]
+     First sale 2026-12-01, filed 2026-12-16. Sold $9.9M of $58.9M offering to 27 investors. Securities: equity, option to acquire. Sales commissions $5.0M to Finalis Securities, LLC. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-12-01, filed 2026-12-16, detected 2026-12-17. Record Form D 0002042705-26-000008: https://www.sec.gov/Archives/edgar/data/2042705/000204270526000008/0002042705-26-000008-index.htm
+2. **Beckley Clinical, P.B.C. reports $8.6M sold in a other securities** (money)
+   - Beckley Clinical, P.B.C. reports $8.6M sold in a other securities [recent | official filing | other securities | no listing or SEC reporting found (not verified private) | filed 15 days late]
+     First sale 2026-11-16, filed 2026-12-16, 15 days after the 2026-12-01 deadline. Sold $8.6M of $20.0M offering to 6 investors. Securities: equity, option to acquire. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-16, filed 2026-12-16, detected 2026-12-17. Record Form D 0002134887-26-000002: https://www.sec.gov/Archives/edgar/data/2134887/000213488726000002/0002134887-26-000002-index.htm
+3. **Medley Therapeutics, Inc amended its offering: $33.2M sold (other securities)** (money)
+   - Medley Therapeutics, Inc amended its offering: $33.2M sold (other securities) [historical | official filing | other securities | no listing or SEC reporting found (not verified private) | filed 1784 days late]
+     First sale 2022-01-12, filed 2026-12-16, 1784 days after the 2022-01-27 deadline. Sold $33.2M of $33.2M offering to 22 investors. Securities: equity, other (Series B Preferred Stock and the Common Stock issuable upon conversion thereof.). Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2022-01-12, filed 2026-12-16, detected 2026-12-17. Record Form D 0001907867-26-000002: https://www.sec.gov/Archives/edgar/data/1907867/000190786726000002/0001907867-26-000002-index.htm
 
 ## Open data-quality issues
 
@@ -80,6 +64,15 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 - [low] Public positioning (deferred to after the pilot (decision 2026-11-16)): The site root (index.html) is the earlier Canadian wastewater page, rebuilt daily by build_site.py, and does not link to HealthSignal, which lives at /briefing.html. Left unchanged for the pilot. After 2026-11-23 the direction is HealthSignal as the main offering, with the wastewater project kept as a separate archive. The GitHub repository description was set to the HealthSignal wording on 2026-11-16.
 
 ## Past week
+
+### 2026-12-16
+- Federated Biologics Inc. reports $26.8M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2130284/000213028426000003/0002130284-26-000003-index.htm
+- Soar Health Inc. reports $5.0M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1839365/000183936526000001/0001839365-26-000001-index.htm
+- Dosentrx Ltd. reports $3.2M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/2121365/000212136526000002/0002121365-26-000002-index.htm
+- Better Life Health, Inc. reports $50.0M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/2060240/000206024026000003/0002060240-26-000003-index.htm
+- Circadian Health, Inc. amended its offering: $10.9M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/2123603/000212360326000004/0002123603-26-000004-index.htm
+- Mountain View Hospital, LLC amended its offering: $7.3M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/2099108/000091228226001662/0000912282-26-001662-index.htm
+- Pantera, Inc. amended its offering: $4.5M sold (option-based (SAFE or warrant, not stated)) (money): https://www.sec.gov/Archives/edgar/data/2126768/000212676826000003/0002126768-26-000003-index.htm
 
 ### 2026-12-15
 - Vivace Therapeutics, Inc. reports $151.2M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1630575/000163057526000005/0001630575-26-000005-index.htm
@@ -203,6 +196,6 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 
 ## Data quality
 
-43 of 43 checks passed.
+19 of 19 checks passed.
 
-Build: content id 037a78b819, schema 2, generated 2026-12-16T20:17Z, workflow commit 05e68b5. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id dca6f2dc5c, schema 2, generated 2026-12-17T17:15Z, workflow commit 77b9a7e. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
