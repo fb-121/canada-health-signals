@@ -1,21 +1,28 @@
-# Trial Graveyard spike (2026-12-17)
+# Trial Graveyard spike v2 (2026-12-17)
 
-| Group | Completed | Mature (2y+) | Posted results % | Linked pub % | Dark % |
-|---|---|---|---|---|---|
-| **All (unique, interventional)** | 893 | 677 | 19.8 | 8.9 | 73.9 |
-| surgical_robotics | 181 | 151 | 20.5 | 7.9 | 72.2 |
-| exoskeletons | 270 | 208 | 22.6 | 7.2 | 73.6 |
-| rehab_robotics | 202 | 161 | 9.9 | 10.6 | 81.4 |
-| ai_devices | 294 | 197 | 22.3 | 9.1 | 71.6 |
-| sponsor: INDUSTRY | 137 | 110 | 23.6 | 3.6 | 74.5 |
-| sponsor: OTHER | 714 | 535 | 18.5 | 8.4 | 74.8 |
-| sponsor: OTHER_GOV | 24 | 18 | 0.0 | 22.2 | 77.8 |
-| sponsor: FED | 14 | 12 | 75.0 | 58.3 | 16.7 |
-| sponsor: NIH | 3 | 1 | 0.0 | 0.0 | 100.0 |
-| sponsor: NETWORK | 1 | 1 | 0.0 | 0.0 | 100.0 |
-| completed 2010-2014 | 39 | 39 | 28.2 | 10.3 | 64.1 |
-| completed 2015-2019 | 194 | 194 | 19.6 | 6.7 | 75.3 |
-| completed 2020+ | 649 | 433 | 18.9 | 9.2 | 74.1 |
-| completed pre-2010 | 11 | 11 | 27.3 | 27.3 | 72.7 |
+## Funnel
 
-Baseline, all completed device trials: 29.1% posted results (9825 of 33805).
+- completed interventional matches: 894
+- excluded as not relevant: 275
+- relevant: 619
+- relevant and mature 2y: 462
+- dark on registry checked: 343
+
+## Final status (% of mature trials)
+
+| Group | Mature | Posted | Linked paper | Found PubMed | Found full text | Preprint only | No trace |
+|---|---|---|---|---|---|---|---|
+| **All** | 462 | 19.3 | 6.5 | 23.8 | 18.6 | 0.2 | 31.6 |
+| surgical_robotics | 84 | 20.2 | 6.0 | 32.1 | 10.7 | 0.0 | 31.0 |
+| exoskeletons | 158 | 25.9 | 5.1 | 17.1 | 19.0 | 0.0 | 32.9 |
+| rehab_robotics | 149 | 9.4 | 9.4 | 24.2 | 18.8 | 0.7 | 37.6 |
+| ai_devices | 100 | 20.0 | 5.0 | 27.0 | 24.0 | 0.0 | 24.0 |
+| sponsor: OTHER | 368 | 17.7 | 7.1 | 25.8 | 16.6 | 0.3 | 32.6 |
+| sponsor: INDUSTRY | 68 | 23.5 | 0.0 | 17.6 | 30.9 | 0.0 | 27.9 |
+| sponsor: OTHER_GOV | 14 | 0.0 | 21.4 | 21.4 | 21.4 | 0.0 | 35.7 |
+| sponsor: FED | 11 | 72.7 | 9.1 | 0.0 | 0.0 | 0.0 | 18.2 |
+| sponsor: NETWORK | 1 | 0.0 | 0.0 | 0.0 | 100.0 | 0.0 | 0.0 |
+| sites: other countries | 315 | 6.7 | 8.3 | 27.6 | 19.4 | 0.3 | 37.8 |
+| sites: United States | 121 | 52.9 | 1.7 | 12.4 | 16.5 | 0.0 | 16.5 |
+| sites: none listed | 13 | 7.7 | 0.0 | 30.8 | 15.4 | 0.0 | 46.2 |
+| sites: Canada | 13 | 23.1 | 15.4 | 30.8 | 23.1 | 0.0 | 7.7 |

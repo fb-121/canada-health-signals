@@ -1,147 +1,401 @@
 {
   "run_date": "2026-12-17",
-  "raw_api_totals": {
-    "surgical_robotics": 305,
-    "exoskeletons": 291,
-    "rehab_robotics": 219,
-    "ai_devices": 477
+  "funnel": {
+    "completed_interventional_matches": 894,
+    "excluded_as_not_relevant": 275,
+    "relevant": 619,
+    "relevant_and_mature_2y": 462,
+    "dark_on_registry_checked": 343
   },
-  "overall_interventional_unique": {
-    "completed": 893,
-    "mature_2y": 677,
-    "posted_results_pct": 19.8,
-    "linked_pub_pct": 8.9,
-    "dark_pct": 73.9,
-    "dark_count": 500
+  "overall": {
+    "mature_trials": 462,
+    "posted_results": {
+      "count": 89,
+      "pct": 19.3
+    },
+    "linked_paper": {
+      "count": 30,
+      "pct": 6.5
+    },
+    "paper_found_pubmed": {
+      "count": 110,
+      "pct": 23.8
+    },
+    "paper_found_fulltext": {
+      "count": 86,
+      "pct": 18.6
+    },
+    "preprint_only": {
+      "count": 1,
+      "pct": 0.2
+    },
+    "no_trace": {
+      "count": 146,
+      "pct": 31.6
+    }
   },
   "by_category": {
     "surgical_robotics": {
-      "completed": 181,
-      "mature_2y": 151,
-      "posted_results_pct": 20.5,
-      "linked_pub_pct": 7.9,
-      "dark_pct": 72.2,
-      "dark_count": 109
+      "mature_trials": 84,
+      "posted_results": {
+        "count": 17,
+        "pct": 20.2
+      },
+      "linked_paper": {
+        "count": 5,
+        "pct": 6.0
+      },
+      "paper_found_pubmed": {
+        "count": 27,
+        "pct": 32.1
+      },
+      "paper_found_fulltext": {
+        "count": 9,
+        "pct": 10.7
+      },
+      "preprint_only": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "no_trace": {
+        "count": 26,
+        "pct": 31.0
+      }
     },
     "exoskeletons": {
-      "completed": 270,
-      "mature_2y": 208,
-      "posted_results_pct": 22.6,
-      "linked_pub_pct": 7.2,
-      "dark_pct": 73.6,
-      "dark_count": 153
+      "mature_trials": 158,
+      "posted_results": {
+        "count": 41,
+        "pct": 25.9
+      },
+      "linked_paper": {
+        "count": 8,
+        "pct": 5.1
+      },
+      "paper_found_pubmed": {
+        "count": 27,
+        "pct": 17.1
+      },
+      "paper_found_fulltext": {
+        "count": 30,
+        "pct": 19.0
+      },
+      "preprint_only": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "no_trace": {
+        "count": 52,
+        "pct": 32.9
+      }
     },
     "rehab_robotics": {
-      "completed": 202,
-      "mature_2y": 161,
-      "posted_results_pct": 9.9,
-      "linked_pub_pct": 10.6,
-      "dark_pct": 81.4,
-      "dark_count": 131
+      "mature_trials": 149,
+      "posted_results": {
+        "count": 14,
+        "pct": 9.4
+      },
+      "linked_paper": {
+        "count": 14,
+        "pct": 9.4
+      },
+      "paper_found_pubmed": {
+        "count": 36,
+        "pct": 24.2
+      },
+      "paper_found_fulltext": {
+        "count": 28,
+        "pct": 18.8
+      },
+      "preprint_only": {
+        "count": 1,
+        "pct": 0.7
+      },
+      "no_trace": {
+        "count": 56,
+        "pct": 37.6
+      }
     },
     "ai_devices": {
-      "completed": 294,
-      "mature_2y": 197,
-      "posted_results_pct": 22.3,
-      "linked_pub_pct": 9.1,
-      "dark_pct": 71.6,
-      "dark_count": 141
+      "mature_trials": 100,
+      "posted_results": {
+        "count": 20,
+        "pct": 20.0
+      },
+      "linked_paper": {
+        "count": 5,
+        "pct": 5.0
+      },
+      "paper_found_pubmed": {
+        "count": 27,
+        "pct": 27.0
+      },
+      "paper_found_fulltext": {
+        "count": 24,
+        "pct": 24.0
+      },
+      "preprint_only": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "no_trace": {
+        "count": 24,
+        "pct": 24.0
+      }
     }
   },
   "by_sponsor_class": {
-    "INDUSTRY": {
-      "completed": 137,
-      "mature_2y": 110,
-      "posted_results_pct": 23.6,
-      "linked_pub_pct": 3.6,
-      "dark_pct": 74.5,
-      "dark_count": 82
-    },
     "OTHER": {
-      "completed": 714,
-      "mature_2y": 535,
-      "posted_results_pct": 18.5,
-      "linked_pub_pct": 8.4,
-      "dark_pct": 74.8,
-      "dark_count": 400
+      "mature_trials": 368,
+      "posted_results": {
+        "count": 65,
+        "pct": 17.7
+      },
+      "linked_paper": {
+        "count": 26,
+        "pct": 7.1
+      },
+      "paper_found_pubmed": {
+        "count": 95,
+        "pct": 25.8
+      },
+      "paper_found_fulltext": {
+        "count": 61,
+        "pct": 16.6
+      },
+      "preprint_only": {
+        "count": 1,
+        "pct": 0.3
+      },
+      "no_trace": {
+        "count": 120,
+        "pct": 32.6
+      }
+    },
+    "INDUSTRY": {
+      "mature_trials": 68,
+      "posted_results": {
+        "count": 16,
+        "pct": 23.5
+      },
+      "linked_paper": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "paper_found_pubmed": {
+        "count": 12,
+        "pct": 17.6
+      },
+      "paper_found_fulltext": {
+        "count": 21,
+        "pct": 30.9
+      },
+      "preprint_only": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "no_trace": {
+        "count": 19,
+        "pct": 27.9
+      }
     },
     "OTHER_GOV": {
-      "completed": 24,
-      "mature_2y": 18,
-      "posted_results_pct": 0.0,
-      "linked_pub_pct": 22.2,
-      "dark_pct": 77.8,
-      "dark_count": 14
+      "mature_trials": 14,
+      "posted_results": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "linked_paper": {
+        "count": 3,
+        "pct": 21.4
+      },
+      "paper_found_pubmed": {
+        "count": 3,
+        "pct": 21.4
+      },
+      "paper_found_fulltext": {
+        "count": 3,
+        "pct": 21.4
+      },
+      "preprint_only": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "no_trace": {
+        "count": 5,
+        "pct": 35.7
+      }
     },
     "FED": {
-      "completed": 14,
-      "mature_2y": 12,
-      "posted_results_pct": 75.0,
-      "linked_pub_pct": 58.3,
-      "dark_pct": 16.7,
-      "dark_count": 2
-    },
-    "NIH": {
-      "completed": 3,
-      "mature_2y": 1,
-      "posted_results_pct": 0.0,
-      "linked_pub_pct": 0.0,
-      "dark_pct": 100.0,
-      "dark_count": 1
+      "mature_trials": 11,
+      "posted_results": {
+        "count": 8,
+        "pct": 72.7
+      },
+      "linked_paper": {
+        "count": 1,
+        "pct": 9.1
+      },
+      "paper_found_pubmed": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "paper_found_fulltext": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "preprint_only": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "no_trace": {
+        "count": 2,
+        "pct": 18.2
+      }
     },
     "NETWORK": {
-      "completed": 1,
-      "mature_2y": 1,
-      "posted_results_pct": 0.0,
-      "linked_pub_pct": 0.0,
-      "dark_pct": 100.0,
-      "dark_count": 1
+      "mature_trials": 1,
+      "posted_results": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "linked_paper": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "paper_found_pubmed": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "paper_found_fulltext": {
+        "count": 1,
+        "pct": 100.0
+      },
+      "preprint_only": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "no_trace": {
+        "count": 0,
+        "pct": 0.0
+      }
     }
   },
-  "by_completion_period": {
-    "2010-2014": {
-      "completed": 39,
-      "mature_2y": 39,
-      "posted_results_pct": 28.2,
-      "linked_pub_pct": 10.3,
-      "dark_pct": 64.1,
-      "dark_count": 25
+  "by_site_country": {
+    "other countries": {
+      "mature_trials": 315,
+      "posted_results": {
+        "count": 21,
+        "pct": 6.7
+      },
+      "linked_paper": {
+        "count": 26,
+        "pct": 8.3
+      },
+      "paper_found_pubmed": {
+        "count": 87,
+        "pct": 27.6
+      },
+      "paper_found_fulltext": {
+        "count": 61,
+        "pct": 19.4
+      },
+      "preprint_only": {
+        "count": 1,
+        "pct": 0.3
+      },
+      "no_trace": {
+        "count": 119,
+        "pct": 37.8
+      }
     },
-    "2015-2019": {
-      "completed": 194,
-      "mature_2y": 194,
-      "posted_results_pct": 19.6,
-      "linked_pub_pct": 6.7,
-      "dark_pct": 75.3,
-      "dark_count": 146
+    "United States": {
+      "mature_trials": 121,
+      "posted_results": {
+        "count": 64,
+        "pct": 52.9
+      },
+      "linked_paper": {
+        "count": 2,
+        "pct": 1.7
+      },
+      "paper_found_pubmed": {
+        "count": 15,
+        "pct": 12.4
+      },
+      "paper_found_fulltext": {
+        "count": 20,
+        "pct": 16.5
+      },
+      "preprint_only": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "no_trace": {
+        "count": 20,
+        "pct": 16.5
+      }
     },
-    "2020+": {
-      "completed": 649,
-      "mature_2y": 433,
-      "posted_results_pct": 18.9,
-      "linked_pub_pct": 9.2,
-      "dark_pct": 74.1,
-      "dark_count": 321
+    "none listed": {
+      "mature_trials": 13,
+      "posted_results": {
+        "count": 1,
+        "pct": 7.7
+      },
+      "linked_paper": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "paper_found_pubmed": {
+        "count": 4,
+        "pct": 30.8
+      },
+      "paper_found_fulltext": {
+        "count": 2,
+        "pct": 15.4
+      },
+      "preprint_only": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "no_trace": {
+        "count": 6,
+        "pct": 46.2
+      }
     },
-    "pre-2010": {
-      "completed": 11,
-      "mature_2y": 11,
-      "posted_results_pct": 27.3,
-      "linked_pub_pct": 27.3,
-      "dark_pct": 72.7,
-      "dark_count": 8
+    "Canada": {
+      "mature_trials": 13,
+      "posted_results": {
+        "count": 3,
+        "pct": 23.1
+      },
+      "linked_paper": {
+        "count": 2,
+        "pct": 15.4
+      },
+      "paper_found_pubmed": {
+        "count": 4,
+        "pct": 30.8
+      },
+      "paper_found_fulltext": {
+        "count": 3,
+        "pct": 23.1
+      },
+      "preprint_only": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "no_trace": {
+        "count": 1,
+        "pct": 7.7
+      }
     }
-  },
-  "baseline_all_device_trials_any_age": {
-    "completed_device_trials": 33805,
-    "with_posted_results": 9825,
-    "posted_results_pct": 29.1
   },
   "notes": [
-    "'Dark' = no results posted on ClinicalTrials.gov AND no RESULT-type publication linked in the registry.",
-    "Linked publications undercount real publications; dark is an upper bound until PubMed cross-check.",
-    "Many device trials are not legally required to post results (non-US, non-applicable, pre-2017 rules).",
-    "Percentages use trials completed at least 2 years before run date.",
-    "Keyword search; some false positives expected (e.g., trials that only mention AI in passing)."
+    "Mature = completion date at least 2 years before run date.",
+    "Relevance = the intervention text (or title if none listed) mentions the technology.",
+    "Paper searches match the NCT number only; papers that never cite it are missed, so no_trace is still an upper bound.",
+    "Protocol and design papers are excluded from evidence.",
+    "Many device trials are not legally required to post results on ClinicalTrials.gov."
   ]
 }
