@@ -1,0 +1,30 @@
+name: trial-graveyard-spike
+
+on:
+  push:
+    branches: [trial-graveyard-spike]
+    paths: ["spike/spike.py", ".github/workflows/trial-graveyard-spike.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run spike
+        working-directory: spike
+        run: python spike.py
+      - name: Commit results
+        run: |
+          git config user.name "fb-121"
+          git config user.email "202370637+fb-121@users.noreply.github.com"
+          git add spike/output
+          git commit -m "Spike results" || echo "nothing to commit"
+          git push
