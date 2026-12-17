@@ -1,21 +1,34 @@
-"""Trial Graveyard spike.
+"""Trial Graveyard spike, v2.
 
 Question: of completed physical-AI trials on ClinicalTrials.gov, how many
-never posted results there AND have no linked results publication?
+leave no findable trace of their results?
 
-Uses the official ClinicalTrials.gov API v2. Standard library only.
-Writes output/results.json, output/summary.md, output/dark_trials.csv.
+Pipeline:
+1. Pull completed trials per category from the ClinicalTrials.gov API v2.
+2. Relevance filter: keep a trial only if its *interventions* (not just its
+   title or description) mention the robot / AI technology. Drops trials that
+   merely happen to take place during robotic surgery, etc.
+3. For trials finished 2+ years ago with no posted results and no linked
+   paper, search PubMed (E-utilities) and Europe PMC (incl. full text and
+   preprints) for the NCT number. Protocol papers are not counted as results.
+4. Assign each trial one final status.
+
+Standard library only. Outputs in output/.
 """
 import csv
 import json
 import os
+import re
 import time
 import urllib.parse
 import urllib.request
-from collections import Counter, defaultdict
+from collections import defaultdict
 from datetime import date
 
-API = "https://clinicaltrials.gov/api/v2/studies"
+CTGOV = "https://clinicaltrials.gov/api/v2/studies"
+EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
+EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
+CONTACT = "202370637+fb-121@users.noreply.github.com"
 TODAY = date.today()
 
 CATEGORIES = {
@@ -24,76 +37,67 @@ CATEGORIES = {
     "rehab_robotics": '"rehabilitation robot" OR "robotic rehabilitation" OR "robot-assisted gait" OR "robot-assisted therapy" OR "robotic gait training"',
     "ai_devices": '"artificial intelligence" OR "machine learning" OR "deep learning"',
 }
-# AI category is restricted to device interventions so drug/behavioural studies don't swamp it.
 EXTRA = {"ai_devices": "AREA[InterventionType]DEVICE"}
+
+# What the intervention itself must mention to count as this technology.
+RELEVANCE = {
+    "surgical_robotics": r"robot|da ?vinci|\bmako\b|\brosa\b|\bhugo\b|versius|senhance|\btors\b",
+    "exoskeletons": r"exoskeleton|exosuit|\bekso|rewalk|indego|\bhal\b|lokomat|armeo|myopro",
+    "rehab_robotics": r"robot|lokomat|armeo|inmotion|end[- ]effector|exoskeleton|g-?eo|amadeo",
+    "ai_devices": r"artificial intelligence|\bai\b|machine learning|deep learning|neural network|computer[- ]aided|\bcade\b|\bcadx\b|algorithm",
+}
+PROTOCOL_RE = re.compile(r"protocol|study design|rationale and design|design and rationale", re.I)
 
 FIELDS = ",".join([
     "protocolSection.identificationModule.nctId",
     "protocolSection.identificationModule.briefTitle",
-    "protocolSection.statusModule.overallStatus",
     "protocolSection.statusModule.completionDateStruct",
     "protocolSection.statusModule.primaryCompletionDateStruct",
     "protocolSection.sponsorCollaboratorsModule.leadSponsor",
     "protocolSection.designModule.studyType",
     "protocolSection.referencesModule.references",
+    "protocolSection.armsInterventionsModule.interventions",
+    "protocolSection.contactsLocationsModule.locations",
     "hasResults",
 ])
 
 
-def get(params):
-    url = API + "?" + urllib.parse.urlencode(params)
-    for attempt in range(5):
+def get_json(url, params):
+    full = url + "?" + urllib.parse.urlencode(params)
+    for attempt in range(6):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "trial-graveyard-spike/0.1"})
+            req = urllib.request.Request(full, headers={"User-Agent": f"trial-graveyard-spike/0.2 ({CONTACT})"})
             with urllib.request.urlopen(req, timeout=60) as r:
                 return json.load(r)
-        except Exception as e:  # noqa: BLE001
-            if attempt == 4:
+        except Exception:  # noqa: BLE001
+            if attempt == 5:
                 raise
             time.sleep(2 ** attempt)
 
 
 def fetch_all(term, advanced=None):
-    params = {
-        "query.term": term,
-        "filter.overallStatus": "COMPLETED",
-        "pageSize": 1000,
-        "fields": FIELDS,
-        "countTotal": "true",
-    }
+    params = {"query.term": term, "filter.overallStatus": "COMPLETED", "pageSize": 1000,
+              "fields": FIELDS, "countTotal": "true"}
     if advanced:
         params["filter.advanced"] = advanced
-    studies, token, total = [], None, None
+    studies, token = [], None
     while True:
         if token:
             params["pageToken"] = token
-        data = get(params)
-        if total is None:
-            total = data.get("totalCount")
+        data = get_json(CTGOV, params)
         studies.extend(data.get("studies", []))
         token = data.get("nextPageToken")
         if not token:
-            break
+            return studies
         time.sleep(0.3)
-    return studies, total
-
-
-def count(advanced, results=None):
-    params = {"filter.overallStatus": "COMPLETED", "filter.advanced": advanced,
-              "countTotal": "true", "pageSize": 1, "fields": "protocolSection.identificationModule.nctId"}
-    if results:
-        params["aggFilters"] = f"results:{results}"
-    return get(params).get("totalCount")
 
 
 def parse_date(s):
     if not s:
         return None
-    parts = s.split("-")
+    p = s.split("-")
     try:
-        y, m = int(parts[0]), int(parts[1]) if len(parts) > 1 else 6
-        d = int(parts[2]) if len(parts) > 2 else 15
-        return date(y, m, d)
+        return date(int(p[0]), int(p[1]) if len(p) > 1 else 6, int(p[2]) if len(p) > 2 else 15)
     except ValueError:
         return None
 
@@ -104,118 +108,191 @@ def flatten(s, category):
     status = p.get("statusModule", {})
     sponsor = p.get("sponsorCollaboratorsModule", {}).get("leadSponsor", {})
     refs = p.get("referencesModule", {}).get("references", []) or []
+    ivs = p.get("armsInterventionsModule", {}).get("interventions", []) or []
+    locs = p.get("contactsLocationsModule", {}).get("locations", []) or []
+    iv_text = " ".join(" ".join([i.get("name", ""), i.get("description", ""), " ".join(i.get("otherNames", []) or [])]) for i in ivs)
+    match_text = iv_text if iv_text.strip() else ident.get("briefTitle", "")
     comp = (status.get("completionDateStruct") or status.get("primaryCompletionDateStruct") or {}).get("date")
     cdate = parse_date(comp)
-    has_results = bool(s.get("hasResults"))
-    has_result_pub = any(r.get("type") == "RESULT" for r in refs)
+    countries = sorted({l.get("country") for l in locs if l.get("country")})
     return {
         "nct_id": ident.get("nctId"),
         "title": ident.get("briefTitle"),
         "category": category,
+        "relevant": bool(re.search(RELEVANCE[category], match_text, re.I)),
         "study_type": p.get("designModule", {}).get("studyType"),
         "sponsor": sponsor.get("name"),
         "sponsor_class": sponsor.get("class"),
+        "countries": "; ".join(countries),
         "completion_date": comp,
         "years_since_completion": round((TODAY - cdate).days / 365.25, 1) if cdate else None,
-        "posted_results": has_results,
-        "linked_result_publication": has_result_pub,
-        "dark": not has_results and not has_result_pub,
+        "posted_results": bool(s.get("hasResults")),
+        "linked_result_publication": any(r.get("type") == "RESULT" for r in refs),
+        "pubmed_hits": "",
+        "epmc_peer_hits": "",
+        "epmc_preprint_hits": "",
+        "evidence_ids": "",
+        "status": "",
     }
+
+
+def pubmed_results(nct):
+    """PMIDs whose record mentions the NCT number, excluding protocol papers."""
+    s = get_json(f"{EUTILS}/esearch.fcgi", {"db": "pubmed", "term": nct, "retmode": "json", "retmax": 20,
+                                           "tool": "trial-graveyard-spike", "email": CONTACT})
+    ids = s.get("esearchresult", {}).get("idlist", [])
+    # PubMed silently falls back to fuzzy matching when the exact term is absent.
+    translation = s.get("esearchresult", {}).get("querytranslation", "")
+    if nct.lower() not in translation.lower():
+        return []
+    if not ids:
+        return []
+    time.sleep(0.35)
+    summ = get_json(f"{EUTILS}/esummary.fcgi", {"db": "pubmed", "id": ",".join(ids), "retmode": "json",
+                                               "tool": "trial-graveyard-spike", "email": CONTACT})
+    res = summ.get("result", {})
+    return [i for i in ids if not PROTOCOL_RE.search(res.get(i, {}).get("title", ""))]
+
+
+def epmc_results(nct):
+    """(peer-reviewed ids, preprint ids) in Europe PMC mentioning the NCT number, incl. full text."""
+    d = get_json(EPMC, {"query": f'"{nct}"', "format": "json", "pageSize": 25, "resultType": "lite"})
+    peer, pre = [], []
+    for r in d.get("resultList", {}).get("result", []):
+        if PROTOCOL_RE.search(r.get("title", "")):
+            continue
+        rid = r.get("pmid") or r.get("id")
+        (pre if r.get("source") == "PPR" else peer).append(f"{r.get('source')}:{rid}")
+    return peer, pre
 
 
 def pct(a, b):
     return round(100 * a / b, 1) if b else None
 
 
+STATUSES = ["posted_results", "linked_paper", "paper_found_pubmed", "paper_found_fulltext",
+            "preprint_only", "no_trace"]
+
+
 def main():
     os.makedirs("output", exist_ok=True)
-    rows, raw_totals = [], {}
+    rows = []
     for cat, term in CATEGORIES.items():
-        studies, total = fetch_all(term, EXTRA.get(cat))
-        raw_totals[cat] = total
+        studies = fetch_all(term, EXTRA.get(cat))
         rows.extend(flatten(s, cat) for s in studies)
-        print(f"{cat}: {len(studies)} completed studies fetched (API total {total})")
-
-    # Mature = finished at least 2 years ago, so a reasonable window to report has passed.
-    def stats(sub):
-        mature = [r for r in sub if r["years_since_completion"] is not None and r["years_since_completion"] >= 2]
-        return {
-            "completed": len(sub),
-            "mature_2y": len(mature),
-            "posted_results_pct": pct(sum(r["posted_results"] for r in mature), len(mature)),
-            "linked_pub_pct": pct(sum(r["linked_result_publication"] for r in mature), len(mature)),
-            "dark_pct": pct(sum(r["dark"] for r in mature), len(mature)),
-            "dark_count": sum(r["dark"] for r in mature),
-        }
+        print(f"{cat}: {len(studies)} completed studies fetched")
 
     interventional = [r for r in rows if r["study_type"] == "INTERVENTIONAL"]
-    # De-duplicate across categories for the overall figure.
-    unique = {r["nct_id"]: r for r in interventional}.values()
+    excluded = [r for r in interventional if not r["relevant"]]
+    kept = [r for r in interventional if r["relevant"]]
+    mature = [r for r in kept if (r["years_since_completion"] or 0) >= 2]
 
-    by_cat = {c: stats([r for r in interventional if r["category"] == c]) for c in CATEGORIES}
-    by_sponsor = defaultdict(list)
+    # Cross-check each unique dark trial once.
+    cache = {}
+    to_check = sorted({r["nct_id"] for r in mature if not r["posted_results"] and not r["linked_result_publication"]})
+    print(f"Cross-checking {len(to_check)} dark trials against PubMed and Europe PMC...")
+    for n, nct in enumerate(to_check, 1):
+        pm = pubmed_results(nct)
+        time.sleep(0.35)
+        peer, pre = epmc_results(nct)
+        time.sleep(0.2)
+        cache[nct] = (pm, peer, pre)
+        if n % 50 == 0:
+            print(f"  {n}/{len(to_check)}")
+
+    for r in mature:
+        if r["posted_results"]:
+            r["status"] = "posted_results"
+        elif r["linked_result_publication"]:
+            r["status"] = "linked_paper"
+        else:
+            pm, peer, pre = cache[r["nct_id"]]
+            r["pubmed_hits"], r["epmc_peer_hits"], r["epmc_preprint_hits"] = len(pm), len(peer), len(pre)
+            r["evidence_ids"] = " ".join([f"PMID:{i}" for i in pm] + peer + pre)
+            if pm:
+                r["status"] = "paper_found_pubmed"
+            elif peer:
+                r["status"] = "paper_found_fulltext"
+            elif pre:
+                r["status"] = "preprint_only"
+            else:
+                r["status"] = "no_trace"
+
+    def breakdown(sub):
+        n = len(sub)
+        out = {"mature_trials": n}
+        for s in STATUSES:
+            c = sum(r["status"] == s for r in sub)
+            out[s] = {"count": c, "pct": pct(c, n)}
+        return out
+
+    unique = list({r["nct_id"]: r for r in mature}.values())
+    by_cat = {c: breakdown([r for r in mature if r["category"] == c]) for c in CATEGORIES}
+    groups = defaultdict(list)
     for r in unique:
-        by_sponsor[r["sponsor_class"] or "UNKNOWN"].append(r)
-    by_sponsor = {k: stats(v) for k, v in by_sponsor.items()}
-    by_decade = defaultdict(list)
+        groups[r["sponsor_class"] or "UNKNOWN"].append(r)
+    by_sponsor = {k: breakdown(v) for k, v in sorted(groups.items(), key=lambda kv: -len(kv[1]))}
+    geo = defaultdict(list)
     for r in unique:
-        y = (r["completion_date"] or "")[:4]
-        if y.isdigit():
-            bucket = "2020+" if int(y) >= 2020 else ("2015-2019" if int(y) >= 2015 else ("2010-2014" if int(y) >= 2010 else "pre-2010"))
-            by_decade[bucket].append(r)
-    by_period = {k: stats(v) for k, v in sorted(by_decade.items())}
+        c = r["countries"]
+        key = "United States" if "United States" in c else ("Canada" if "Canada" in c else ("none listed" if not c else "other countries"))
+        geo[key].append(r)
+    by_geo = {k: breakdown(v) for k, v in geo.items()}
 
-    # Baseline: every completed interventional device trial on the registry.
-    base_adv = "AREA[StudyType]INTERVENTIONAL AND AREA[InterventionType]DEVICE"
-    baseline = {
-        "completed_device_trials": count(base_adv),
-        "with_posted_results": count(base_adv, "with"),
-    }
-    baseline["posted_results_pct"] = pct(baseline["with_posted_results"], baseline["completed_device_trials"])
-
-    overall = stats(list(unique))
     out = {
         "run_date": TODAY.isoformat(),
-        "raw_api_totals": raw_totals,
-        "overall_interventional_unique": overall,
+        "funnel": {
+            "completed_interventional_matches": len({r["nct_id"] for r in interventional}),
+            "excluded_as_not_relevant": len({r["nct_id"] for r in excluded} - {r["nct_id"] for r in kept}),
+            "relevant": len({r["nct_id"] for r in kept}),
+            "relevant_and_mature_2y": len(unique),
+            "dark_on_registry_checked": len(to_check),
+        },
+        "overall": breakdown(unique),
         "by_category": by_cat,
         "by_sponsor_class": by_sponsor,
-        "by_completion_period": by_period,
-        "baseline_all_device_trials_any_age": baseline,
+        "by_site_country": by_geo,
         "notes": [
-            "'Dark' = no results posted on ClinicalTrials.gov AND no RESULT-type publication linked in the registry.",
-            "Linked publications undercount real publications; dark is an upper bound until PubMed cross-check.",
-            "Many device trials are not legally required to post results (non-US, non-applicable, pre-2017 rules).",
-            "Percentages use trials completed at least 2 years before run date.",
-            "Keyword search; some false positives expected (e.g., trials that only mention AI in passing).",
+            "Mature = completion date at least 2 years before run date.",
+            "Relevance = the intervention text (or title if none listed) mentions the technology.",
+            "Paper searches match the NCT number only; papers that never cite it are missed, so no_trace is still an upper bound.",
+            "Protocol and design papers are excluded from evidence.",
+            "Many device trials are not legally required to post results on ClinicalTrials.gov.",
         ],
     }
     with open("output/results.json", "w") as f:
         json.dump(out, f, indent=2)
 
-    dark = sorted((r for r in unique if r["dark"] and (r["years_since_completion"] or 0) >= 2),
-                  key=lambda r: -(r["years_since_completion"] or 0))
-    with open("output/dark_trials.csv", "w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(rows[0].keys()) if rows else ["nct_id"])
+    cols = list(rows[0].keys())
+    with open("output/trials_mature.csv", "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=cols)
         w.writeheader()
-        w.writerows(dark)
+        w.writerows(sorted(unique, key=lambda r: (r["status"], -(r["years_since_completion"] or 0))))
+    with open("output/excluded_not_relevant.csv", "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=cols)
+        w.writeheader()
+        w.writerows({r["nct_id"]: r for r in excluded}.values())
 
-    lines = [f"# Trial Graveyard spike ({TODAY})", "",
-             "| Group | Completed | Mature (2y+) | Posted results % | Linked pub % | Dark % |",
-             "|---|---|---|---|---|---|"]
-    def row(name, s):
-        lines.append(f"| {name} | {s['completed']} | {s['mature_2y']} | {s['posted_results_pct']} | {s['linked_pub_pct']} | {s['dark_pct']} |")
-    row("**All (unique, interventional)**", overall)
+    head = "| Group | Mature | Posted | Linked paper | Found PubMed | Found full text | Preprint only | No trace |"
+    lines = [f"# Trial Graveyard spike v2 ({TODAY})", "", "## Funnel", ""]
+    lines += [f"- {k.replace('_', ' ')}: {v}" for k, v in out["funnel"].items()]
+    lines += ["", "## Final status (% of mature trials)", "", head, "|" + "---|" * 8]
+
+    def row(name, b):
+        cells = " | ".join(f"{b[s]['pct']}" for s in STATUSES)
+        lines.append(f"| {name} | {b['mature_trials']} | {cells} |")
+    row("**All**", out["overall"])
     for k, v in by_cat.items():
         row(k, v)
     for k, v in by_sponsor.items():
         row(f"sponsor: {k}", v)
-    for k, v in by_period.items():
-        row(f"completed {k}", v)
-    lines += ["", f"Baseline, all completed device trials: {baseline['posted_results_pct']}% posted results "
-              f"({baseline['with_posted_results']} of {baseline['completed_device_trials']})."]
+    for k, v in by_geo.items():
+        row(f"sites: {k}", v)
     with open("output/summary.md", "w") as f:
         f.write("\n".join(lines) + "\n")
+    # v1 artefact no longer produced
+    if os.path.exists("output/dark_trials.csv"):
+        os.remove("output/dark_trials.csv")
     print("\n".join(lines))
 
 
