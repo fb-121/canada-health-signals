@@ -1,4 +1,4 @@
-# HealthSignal, December 17, 2026
+# HealthSignal, December 18, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,26 +28,30 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record 2026-12-16; pipeline last ran 2026-12-17T17:15Z; live request ok 351 filings read, 0 unreadable
-- openFDA 510(k) clearances: newest source record 2026-12-04; pipeline last ran 2026-12-17T17:14Z; live request ok 27 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-17T17:13Z; live request ok 1709 rows read from the FDA list
+- SEC Form D daily index: newest source record 2026-12-17; pipeline last ran 2026-12-18T16:48Z; live request ok 364 filings read, 0 unreadable
+- openFDA 510(k) clearances: newest source record 2026-12-04; pipeline last ran 2026-12-18T16:47Z; live request ok 25 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-18T16:47Z; live request ok 1709 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-04T06:06Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-17T17:13Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-18T16:47Z. This does not show any source is reachable.
 
-## Today (3 records in 3 stories)
+## Today (4 records in 4 stories)
 
-1. **Klothea Bio, Inc. reports $9.9M sold in a other securities** (money)
-   - Klothea Bio, Inc. reports $9.9M sold in a other securities [recent | official filing | other securities | no listing or SEC reporting found (not verified private)]
-     First sale 2026-12-01, filed 2026-12-16. Sold $9.9M of $58.9M offering to 27 investors. Securities: equity, option to acquire. Sales commissions $5.0M to Finalis Securities, LLC. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-12-01, filed 2026-12-16, detected 2026-12-17. Record Form D 0002042705-26-000008: https://www.sec.gov/Archives/edgar/data/2042705/000204270526000008/0002042705-26-000008-index.htm
-2. **Beckley Clinical, P.B.C. reports $8.6M sold in a other securities** (money)
-   - Beckley Clinical, P.B.C. reports $8.6M sold in a other securities [recent | official filing | other securities | no listing or SEC reporting found (not verified private) | filed 15 days late]
-     First sale 2026-11-16, filed 2026-12-16, 15 days after the 2026-12-01 deadline. Sold $8.6M of $20.0M offering to 6 investors. Securities: equity, option to acquire. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-11-16, filed 2026-12-16, detected 2026-12-17. Record Form D 0002134887-26-000002: https://www.sec.gov/Archives/edgar/data/2134887/000213488726000002/0002134887-26-000002-index.htm
-3. **Medley Therapeutics, Inc amended its offering: $33.2M sold (other securities)** (money)
-   - Medley Therapeutics, Inc amended its offering: $33.2M sold (other securities) [historical | official filing | other securities | no listing or SEC reporting found (not verified private) | filed 1784 days late]
-     First sale 2022-01-12, filed 2026-12-16, 1784 days after the 2022-01-27 deadline. Sold $33.2M of $33.2M offering to 22 investors. Securities: equity, other (Series B Preferred Stock and the Common Stock issuable upon conversion thereof.). Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2022-01-12, filed 2026-12-16, detected 2026-12-17. Record Form D 0001907867-26-000002: https://www.sec.gov/Archives/edgar/data/1907867/000190786726000002/0001907867-26-000002-index.htm
+1. **VDYNE, INC. reports $105.1M sold in a equity round** (money)
+   - VDYNE, INC. reports $105.1M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 2 days late]
+     First sale 2026-11-30, filed 2026-12-17, 2 days after the 2026-12-15 deadline. Sold $105.1M of $176.9M offering to 22 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-30, filed 2026-12-17, detected 2026-12-18. Record Form D 0001758658-26-000003: https://www.sec.gov/Archives/edgar/data/1758658/000175865826000003/0001758658-26-000003-index.htm
+2. **SPECIFIC BIOLOGICS INC reports $3.7M sold in a equity round** (money)
+   - SPECIFIC BIOLOGICS INC reports $3.7M sold in a equity round [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 36 days late]
+     First sale 2026-10-27, filed 2026-12-17, 36 days after the 2026-11-11 deadline. Sold $3.7M of $7.5M offering to 3 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-10-27, filed 2026-12-17, detected 2026-12-18. Record Form D 0001539497-26-003354: https://www.sec.gov/Archives/edgar/data/2168693/000153949726003354/0001539497-26-003354-index.htm
+3. **Avvio Medical, Inc. amended its offering: $28.0M sold (other securities)** (money)
+   - Avvio Medical, Inc. amended its offering: $28.0M sold (other securities) [historical | official filing | other securities | no listing or SEC reporting found (not verified private) | filed 778 days late]
+     First sale 2024-10-15, filed 2026-12-17, 778 days after the 2024-10-30 deadline. Sold $28.0M of $55.2M offering to 66 investors. Securities: debt, option to acquire, other (Simple Agreements for Future Equity, Convertible Promissory Notes, and Preferred Stock Warrants and the underlying capital stock issuable upon conversion and exercise thereof.). Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2024-10-15, filed 2026-12-17, detected 2026-12-18. Record Form D 0001672651-26-000001: https://www.sec.gov/Archives/edgar/data/1672651/000167265126000001/0001672651-26-000001-index.htm
+4. **SYNDEVRX INC amended its offering: $13.0M sold (debt financing)** (money)
+   - SYNDEVRX INC amended its offering: $13.0M sold (debt financing) [historical | official filing | debt financing | no listing or SEC reporting found (not verified private) | filed 758 days late]
+     First sale 2024-11-04, filed 2026-12-17, 758 days after the 2024-11-19 deadline. Sold $13.0M of $20.0M offering to 7 investors. Securities: debt. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2024-11-04, filed 2026-12-17, detected 2026-12-18. Record Form D 0001455364-26-000001: https://www.sec.gov/Archives/edgar/data/1455364/000145536426000001/0001455364-26-000001-index.htm
 
 ## Open data-quality issues
 
@@ -64,6 +68,11 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 - [low] Public positioning (deferred to after the pilot (decision 2026-11-16)): The site root (index.html) is the earlier Canadian wastewater page, rebuilt daily by build_site.py, and does not link to HealthSignal, which lives at /briefing.html. Left unchanged for the pilot. After 2026-11-23 the direction is HealthSignal as the main offering, with the wastewater project kept as a separate archive. The GitHub repository description was set to the HealthSignal wording on 2026-11-16.
 
 ## Past week
+
+### 2026-12-17
+- Klothea Bio, Inc. reports $9.9M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/2042705/000204270526000008/0002042705-26-000008-index.htm
+- Beckley Clinical, P.B.C. reports $8.6M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/2134887/000213488726000002/0002134887-26-000002-index.htm
+- Medley Therapeutics, Inc amended its offering: $33.2M sold (other securities) (money): https://www.sec.gov/Archives/edgar/data/1907867/000190786726000002/0001907867-26-000002-index.htm
 
 ### 2026-12-16
 - Federated Biologics Inc. reports $26.8M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2130284/000213028426000003/0002130284-26-000003-index.htm
@@ -96,106 +105,9 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 - FDA clears Neurophet AQUA AD Plus (Neurophet., Inc.) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262831
 - FDA clears NeuroBell Luna (NeuroBell, Ltd.) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262480
 
-### 2026-12-10
-- FDA lists ECG Analysis Software (AiTiALVSD) (Medical AI Co., Ltd.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254302
-- FDA lists Spine Planning (3.0) (Brainlab SE) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262257
-- FDA lists Elucid FFR-IQ (B.1) (Elucid Bioimaging, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262015
-- FDA lists CAS-One IR (Cascination AG) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261225
-- FDA lists Invisalign System (Align Technology, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262196
-- FDA lists Aevice Wheeze Detection Module (Aevice Health Pte. , Ltd.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260140
-- FDA lists Tempus ECG-MR (Tempus AI, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254297
-- FDA lists S-Patch CardioAI (Wellysis Corp.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254255
-- FDA lists CapsoView (CVV) (CapsoVision, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254230
-- FDA lists TumorSight Risk (SimBioSys, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260023
-- FDA lists syngo.CT Brain Quantification (Siemens Medical Solutions USA, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260055
-- FDA lists EPIQ Inspira Series Diagnostic Ultrasound System (Philips Ultrasound, LLC) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262548
-- FDA lists VIRTUE QA (ProNova Solutions) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260597
-- FDA lists BoneXpert (Visiana) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262390
-- FDA lists OtoCompanion (Version 1.0) (Ironsides Medical, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261725
-- FDA lists Rapid Platform (R6.7) (Ischemaview, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261368
-- FDA lists Deterioration Index Version 2 (Epic Systems Corporation) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260008
-- FDA lists SCENARIA View Phase 6.0 (Fujifilm Corporation) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261229
-- FDA lists EnSite X EP System (Abbott Medical) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261729
-- FDA lists a2z-Abdo-Triage (A2z Radiology Ai, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260906
-- FDA lists EchoPAC Software Only / EchoPAC Plug-in (v211) (GE Medical Systems Ultrasound and Primary Care Diagnostics) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261623
-- FDA lists APERTO Lucent MRI System (Fujifilm Corporation) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261283
-- FDA lists Artificial Intelligence Renal Assessment (AIRA) Version 1 (Aramis Global AI Consultancies, LLC) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261677
-- FDA lists SPINEsim v1.0 (Mdsim S.A.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261861
-- FDA lists qCT Lung (v1.0) (Qure.Ai Technologies Pvt. , Ltd.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261517
-- FDA lists CADDIE (Odin Medical Limited) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260133
-- FDA lists 4DM (INVIA, LLC) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260879
-- FDA lists Quicktome Software Suite (Omniscient Neurotechnology Pty, Ltd.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261795
-- FDA lists ChestView US (1.1) (Gleamer) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252486
-- FDA lists ReVISION 2 (Argus Cognitive, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251417
-- FDA lists FCT iStream Phase 2 (Fujifilm Corporation) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253836
-- FDA lists NextMR Spine (MRI2CT, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260525
-- FDA lists Vivid Explorer/Vivid Advanced/Vivid Focus (GE Medical Systems Ultrasound and Primary Care Diagnostics) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261313
-- FDA lists MAGNETOM Free.Max (Siemens Shenzhen Magnetic Resonance , Ltd.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260758
-- FDA lists MULTIX Impact (Siemens Medical Solutions USA, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260488
-- FDA lists Rayvolve AZchest (AZmed) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261378
-- FDA lists Heartvue.Proton (Heartvue.ai, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260811
-- FDA lists Ceevra Reveal 4 (Ceevra, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261595
-- FDA lists Tempus ECG-PH (Tempus AI, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253699
-- FDA lists uAngio AVIVA CX (Shanghai United Imaging Healthcare Co., Ltd.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253726
-- FDA lists DS Core CBCT Anatomy (Dentsply Sirona) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262127
-- FDA lists BoneMRI (Mriguidance B.V.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260584
-- FDA lists Swoop® Portable MR Imaging® System (Hyperfine, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262622
-- FDA lists Lower Limb AI (LLAI) (AI Planning Logic, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261641
-- FDA lists CN-Suite (FIND Surgical Sciences Inc. D/B/A FIND Neuro) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260563
-- FDA lists Transpara (2.1.0) (Screenpoint Medical B.V.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260898
-- FDA lists AutoContour (RADAC V6) (Radformation, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262452
-- FDA lists AIR Recon DL (GE Medical Systems) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253808
-- FDA lists CadAI-B Dx (BeamWorks, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260086
-- FDA lists Prostate Core (Lucida Medical, Ltd.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253794
-- FDA lists EW10-EC02 Endoscopy Support Program (Fujifilm Corporation) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260567
-- FDA lists Aperio iQC DX Software (Leica Biosystems Imaging, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253561
-- FDA lists Venue Go (GE Medical Systems Ultrasound and Primary care Diagnostics, LLC) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261668
-- FDA lists mdprostate (Mediaire GmbH) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252571
-- FDA lists Overjet Multi-Image Caries and Charting Assist (Overjet, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261059
-- FDA lists CAD - Lower GI (EC07-01) (Xiamen Inno Medical Technology Co., Ltd.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252853
-- FDA lists RealGUIDE (3DIEMME SRL) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253902
-- FDA lists Alturion Series Diagnostic Ultrasound System (Philips Ultrasound, LLC) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262311
-- FDA lists WatchPAT SW (Itamar Medical , Ltd.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254042
-- FDA lists Affinity (Hermes Medical Solutions AB) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253835
-- FDA lists MAGNETOM Flow.Elite (Siemens Healthineers AG) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260852
-- FDA lists cmAngio® V2.0 (Curemetrix, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260980
-- FDA lists LOGIQ Focus (GE Medical Systems Ultrasound and Primary Care Diagnostics) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261835
-- FDA lists Cleerly Plaque (Cleerly, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261210
-- FDA lists See-Mode Augmented Reporting Tool, Breast (SMART-B) (See-Mode Technologies Pty, Ltd.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260303
-- FDA lists V8/XV8/XH8/H8/cV8/V8 ONE/XV8 ONE/XH8 ONE/H8 ONE/cV8 ONE Diagnostic Ultrasound System (Samsung Medison Co., Ltd.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261412
-- FDA lists uMI Panvivo (uMI Panvivo M) (Shanghai United Imaging Healthcare Co., Ltd.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261427
-- FDA lists Philips EPIQ Series Diagnostic Ultrasound System (Philips Ultrasound, LLC) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261211
-- FDA lists CorVista System® with PCWP Add-On (Analytics For Life, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253576
-- FDA lists MONARCH Platform (MON-000008) (Auris Health, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260382
-- FDA lists SimpleScreen CRC (Freenome, LLC) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=P250029
-- FDA lists DIANA (ROPCA ApS) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260192
-- FDA lists Accuro 3S (Rivanna Medical, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253452
-- FDA lists SwiftMR (Airs Medical, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261349
-- FDA lists VELMENI for DENTISTS (V4D) 3D (Velmeni, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254096
-- FDA lists CardIQ Suite (GE Medical Systems SCS) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253770
-- FDA lists Sleep Apnea Feature (v2.0) (Samsung Electronics Co., Ltd.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261011
-- FDA lists Hi-D Imaging 4TAVR (Hi-D Imaging AG) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261535
-- FDA lists Natural Cycles (Natural Cycles Nordic AB) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253694
-- FDA lists WRAP System (Huneo, LLC) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260050
-- FDA lists Better Diagnostics Dental Assist (BDDA) Version 1.0 (Better Diagnostics AI Corp.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260851
-- FDA lists SkeletonPlanner (UPlanner B.V. - Presurgeo) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260206
-- FDA lists ThinkSono Guidance (ThinkSono GmbH) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260338
-- FDA lists Rapid Vessel Occlusion (Rapid VO) (iSchemaview) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261085
-- FDA lists AI Contouring (VA10A) (Varian Medical Systems) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261306
-- FDA lists ScioCardio ECG Analysis Platform (Synergen Technology Labs, LLC) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252978
-- FDA lists HYDROS Robotic System (HY1000) (Procept Biorobotics) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260723
-- FDA lists 3D-Anywhere (Provect.AI) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253899
-- FDA lists CXRDetectAI (Neurocareai, Inc. (Dba Savelife.Ai)) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253751
-- FDA lists InferOperate Suite (Beijing Infervision Healthcare Medical Technology Co., Ltd.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260973
-- FDA lists iPredict-DR (iHealthscreen, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253704
-- FDA lists ILR ECG Analyzer (IM007) (Implicity, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253463
-- FDA lists Koios DS (3.8) (Koios Medical, Inc.) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253884
-- FDA lists OncoStudio (Oncosoft. Inc.,) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260528
-- FDA lists OTS Hip (Ortoma AB) as AI-enabled (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261852
-
 
 ## Data quality
 
-19 of 19 checks passed.
+25 of 25 checks passed.
 
-Build: content id dca6f2dc5c, schema 2, generated 2026-12-17T17:15Z, workflow commit 77b9a7e. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id d0fbdb16f3, schema 2, generated 2026-12-18T16:48Z, workflow commit d66352c. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
