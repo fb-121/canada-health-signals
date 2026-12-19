@@ -1,0 +1,15 @@
+{
+ "cik": "0001638287",
+ "exchanges": [
+  "Nasdaq"
+ ],
+ "fetched": "2026-12-19",
+ "files_periodic_reports": true,
+ "name": "MetaVia Inc.",
+ "sic": "2834",
+ "sic_description": "Pharmaceutical Preparations",
+ "state_of_incorporation": "DE",
+ "tickers": [
+  "MTVA"
+ ]
+}

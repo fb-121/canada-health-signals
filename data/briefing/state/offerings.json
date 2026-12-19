@@ -191,6 +191,14 @@
   "offering": 41349977.0,
   "sold": 41289892.0
  },
+ "0000905729-26-000181": {
+  "cik": "1573708",
+  "filed": "2026-12-18",
+  "first_sale": "2022-12-09",
+  "name": "Craft3",
+  "offering": 100000000.0,
+  "sold": 45306839.0
+ },
  "0000908834-26-000556": {
   "cik": "2099149",
   "filed": "2026-11-16",
@@ -447,6 +455,14 @@
   "offering": 686910.0,
   "sold": 305293.0
  },
+ "0000912282-26-001707": {
+  "cik": "1304409",
+  "filed": "2026-12-18",
+  "first_sale": null,
+  "name": "ATHENA GOLD CORP",
+  "offering": 326905.0,
+  "sold": 0.0
+ },
  "0000914062-26-000058": {
   "cik": "2163132",
   "filed": "2026-11-18",
@@ -494,6 +510,14 @@
   "name": "Green Shield Holdings LLC",
   "offering": 18200000.0,
   "sold": 18200000.0
+ },
+ "0000929638-26-004746": {
+  "cik": "1811817",
+  "filed": "2026-12-18",
+  "first_sale": "2026-11-06",
+  "name": "QurAlis Corp",
+  "offering": 86770560.0,
+  "sold": 41014940.0
  },
  "0000932440-26-000040": {
   "cik": "1277998",
@@ -727,6 +751,62 @@
   "offering": 2000000000.0,
   "sold": 1659549908.0
  },
+ "0001012975-26-001198": {
+  "cik": "2166212",
+  "filed": "2026-12-18",
+  "first_sale": null,
+  "name": "Adams Street 2027 Global Fund LP",
+  "offering": null,
+  "sold": 0.0
+ },
+ "0001012975-26-001199": {
+  "cik": "2166178",
+  "filed": "2026-12-18",
+  "first_sale": null,
+  "name": "Adams Street 2027 US Fund LP",
+  "offering": null,
+  "sold": 0.0
+ },
+ "0001012975-26-001200": {
+  "cik": "2166236",
+  "filed": "2026-12-18",
+  "first_sale": null,
+  "name": "Adams Street 2027 Non-US Fund LP",
+  "offering": null,
+  "sold": 0.0
+ },
+ "0001012975-26-001201": {
+  "cik": "2166238",
+  "filed": "2026-12-18",
+  "first_sale": null,
+  "name": "Adams Street 2027 Direct Growth Equity Fund LP",
+  "offering": null,
+  "sold": 0.0
+ },
+ "0001012975-26-001205": {
+  "cik": "2166220",
+  "filed": "2026-12-18",
+  "first_sale": null,
+  "name": "ASP (Feeder) 2027 US Fund LP",
+  "offering": null,
+  "sold": 0.0
+ },
+ "0001012975-26-001207": {
+  "cik": "2166117",
+  "filed": "2026-12-18",
+  "first_sale": null,
+  "name": "ASP (Feeder) 2027 Non-US Fund LP",
+  "offering": null,
+  "sold": 0.0
+ },
+ "0001012975-26-001208": {
+  "cik": "2166333",
+  "filed": "2026-12-18",
+  "first_sale": null,
+  "name": "ASP (Feeder) 2027 Direct Growth Equity Fund LP",
+  "offering": null,
+  "sold": 0.0
+ },
  "0001013594-26-001206": {
   "cik": "1708120",
   "filed": "2026-11-16",
@@ -750,6 +830,14 @@
   "name": "Blitzoo, Inc.",
   "offering": 5000000.0,
   "sold": 2590000.0
+ },
+ "0001014108-26-000073": {
+  "cik": "1850309",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-08",
+  "name": "Creative Planning Employee Investment, LLC",
+  "offering": 5000000.0,
+  "sold": 5000000.0
  },
  "0001019742-26-000003": {
   "cik": "1019742",
@@ -1143,6 +1231,14 @@
   "offering": 4000000.0,
   "sold": 500000.0
  },
+ "0001104659-26-139181": {
+  "cik": "1813783",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-14",
+  "name": "Vision Marine Technologies Inc.",
+  "offering": 620787.0,
+  "sold": 620787.0
+ },
  "0001113260-26-000003": {
   "cik": "1113260",
   "filed": "2026-12-10",
@@ -1174,6 +1270,14 @@
   "name": "IISF (A) SCSp",
   "offering": null,
   "sold": 36993694.0
+ },
+ "0001123292-26-001703": {
+  "cik": "2069950",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-04",
+  "name": "Rythm Health, Inc.",
+  "offering": 61612372.0,
+  "sold": 61612372.0
  },
  "0001128189-26-000002": {
   "cik": "1128189",
@@ -1214,6 +1318,14 @@
   "name": "Headsafe Holdings, Inc.",
   "offering": 3000000.0,
   "sold": 950000.0
+ },
+ "0001140361-26-048874": {
+  "cik": "2166969",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-08",
+  "name": "Elkay Interior Systems International, Inc.",
+  "offering": 2500000.0,
+  "sold": 2500000.0
  },
  "0001143598-26-000007": {
   "cik": "2061670",
@@ -2047,6 +2159,14 @@
   "offering": 2000000.0,
   "sold": 1025000.0
  },
+ "0001437749-26-040264": {
+  "cik": "2151388",
+  "filed": "2026-12-18",
+  "first_sale": "2026-08-11",
+  "name": "Reliever, Inc.",
+  "offering": 3000000.0,
+  "sold": 3000000.0
+ },
  "0001441046-26-000003": {
   "cik": "1441046",
   "filed": "2026-11-24",
@@ -2142,6 +2262,14 @@
   "name": "HIG Holdings, LLC",
   "offering": 2500000.0,
   "sold": 2500000.0
+ },
+ "0001483408-26-000003": {
+  "cik": "1483408",
+  "filed": "2026-12-18",
+  "first_sale": "2026-11-05",
+  "name": "AmideBio, LLC",
+  "offering": 750000.0,
+  "sold": 265000.0
  },
  "0001487021-26-000003": {
   "cik": "1487021",
@@ -2311,6 +2439,22 @@
   "offering": 400000.0,
   "sold": 240000.0
  },
+ "0001493152-26-057356": {
+  "cik": "1961751",
+  "filed": "2026-12-18",
+  "first_sale": "2026-08-24",
+  "name": "Bauplan, Inc.",
+  "offering": null,
+  "sold": 21874979.0
+ },
+ "0001493152-26-057372": {
+  "cik": "1951717",
+  "filed": "2026-12-18",
+  "first_sale": "2026-10-15",
+  "name": "Brave Health, Inc.",
+  "offering": 9092142.0,
+  "sold": 6149219.0
+ },
  "0001502736-26-000003": {
   "cik": "1502736",
   "filed": "2026-11-16",
@@ -2390,6 +2534,14 @@
   "name": "SPECIFIC BIOLOGICS INC",
   "offering": 7499999.0,
   "sold": 3749999.0
+ },
+ "0001566114-26-000113": {
+  "cik": "1959660",
+  "filed": "2026-12-18",
+  "first_sale": "2022-12-07",
+  "name": "BIP Aligned Equity Investors LLC",
+  "offering": null,
+  "sold": 874350.0
  },
  "0001579495-26-000003": {
   "cik": "1579495",
@@ -2798,6 +2950,22 @@
   "name": "Valid8 Financial, Inc.",
   "offering": 2500000.0,
   "sold": 875000.0
+ },
+ "0001685567-26-000002": {
+  "cik": "1685567",
+  "filed": "2026-12-18",
+  "first_sale": "2024-11-07",
+  "name": "EdenRoc Sciences LLC",
+  "offering": 20393167.0,
+  "sold": 20393167.0
+ },
+ "0001685567-26-000003": {
+  "cik": "1685567",
+  "filed": "2026-12-18",
+  "first_sale": "2026-06-05",
+  "name": "EdenRoc Sciences LLC",
+  "offering": 40000000.0,
+  "sold": 8999987.0
  },
  "0001690616-26-000003": {
   "cik": "1690616",
@@ -3359,6 +3527,14 @@
   "offering": 1974210.0,
   "sold": 1974210.0
  },
+ "0001777997-26-000001": {
+  "cik": "1777997",
+  "filed": "2026-12-18",
+  "first_sale": "2019-05-06",
+  "name": "PDS Parent, Inc.",
+  "offering": null,
+  "sold": 138349263.0
+ },
  "0001778010-26-000003": {
   "cik": "1778010",
   "filed": "2026-12-01",
@@ -3542,6 +3718,14 @@
   "name": "encoord Inc.",
   "offering": 1000000.0,
   "sold": 887000.0
+ },
+ "0001812560-26-000001": {
+  "cik": "1812560",
+  "filed": "2026-12-18",
+  "first_sale": "2020-04-22",
+  "name": "1st Cast Opportunity Fund LLC",
+  "offering": 100000000.0,
+  "sold": 47694676.0
  },
  "0001812797-26-000003": {
   "cik": "1812797",
@@ -3879,6 +4063,14 @@
   "offering": 100000000.0,
   "sold": 22185500.0
  },
+ "0001862208-26-000003": {
+  "cik": "1862208",
+  "filed": "2026-12-18",
+  "first_sale": null,
+  "name": "White Sands JV, LP",
+  "offering": null,
+  "sold": 0.0
+ },
  "0001864504-26-000002": {
   "cik": "1864504",
   "filed": "2026-11-17",
@@ -4110,6 +4302,14 @@
   "name": "Nationwide PPVUL Separate Account - AC1",
   "offering": null,
   "sold": 183164581.0
+ },
+ "0001896409-26-000012": {
+  "cik": "1896409",
+  "filed": "2026-12-18",
+  "first_sale": "2021-11-15",
+  "name": "Nationwide PPVUL Separate Account - AC1",
+  "offering": null,
+  "sold": 184277170.0
  },
  "0001898129-26-000003": {
   "cik": "1898129",
@@ -4535,6 +4735,14 @@
   "offering": null,
   "sold": 280750000.0
  },
+ "0001944046-26-000001": {
+  "cik": "1944046",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-10",
+  "name": "Ace Cam, Inc.",
+  "offering": 5555000.0,
+  "sold": 5555000.0
+ },
  "0001944267-26-000001": {
   "cik": "1944267",
   "filed": "2026-12-01",
@@ -4639,6 +4847,14 @@
   "offering": null,
   "sold": 80840825.0
  },
+ "0001952526-26-000012": {
+  "cik": "1952526",
+  "filed": "2026-12-18",
+  "first_sale": "2022-10-05",
+  "name": "Nationwide PPVUL Separate Account 7",
+  "offering": null,
+  "sold": 80840825.0
+ },
  "0001952927-26-000001": {
   "cik": "1952927",
   "filed": "2026-11-12",
@@ -4694,6 +4910,14 @@
   "name": "Riskalyze Aggregator LP",
   "offering": null,
   "sold": 1369098.0
+ },
+ "0001957957-26-000003": {
+  "cik": "1957957",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-14",
+  "name": "MasteryPrep Holdings, Inc.",
+  "offering": 25000000.0,
+  "sold": 25000000.0
  },
  "0001958146-26-000005": {
   "cik": "1958146",
@@ -4814,6 +5038,14 @@
   "name": "RMX INDUSTRIES, INC.",
   "offering": 180000.0,
   "sold": 180000.0
+ },
+ "0001972695-26-000001": {
+  "cik": "1972695",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-03",
+  "name": "Virt Inc.",
+  "offering": 6394996.0,
+  "sold": 6254995.0
  },
  "0001973111-26-000004": {
   "cik": "1973111",
@@ -4958,6 +5190,14 @@
   "name": "Site Technologies, Inc.",
   "offering": 2000000.0,
   "sold": 1904054.0
+ },
+ "0001987157-26-000002": {
+  "cik": "1987157",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-07",
+  "name": "Pace Surgical, Inc.",
+  "offering": 1500000.0,
+  "sold": 500000.0
  },
  "0001987368-26-000004": {
   "cik": "1987368",
@@ -5110,6 +5350,14 @@
   "name": "Talamore Mining Corp.",
   "offering": 1750000.0,
   "sold": 1750000.0
+ },
+ "0002001769-26-000001": {
+  "cik": "2001769",
+  "filed": "2026-12-18",
+  "first_sale": "2023-07-01",
+  "name": "Two Daughters Entertainment Ltd",
+  "offering": 12164147.0,
+  "sold": 6313973.0
  },
  "0002001954-26-000005": {
   "cik": "2001954",
@@ -5351,6 +5599,14 @@
   "offering": null,
   "sold": 3150000.0
  },
+ "0002021228-26-000012": {
+  "cik": "2021228",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-07",
+  "name": "High Street Holdco, LLC",
+  "offering": 553378.0,
+  "sold": 553378.0
+ },
  "0002021306-26-000003": {
   "cik": "2021306",
   "filed": "2026-11-23",
@@ -5487,6 +5743,14 @@
   "offering": 495462.0,
   "sold": 269473.0
  },
+ "0002030368-26-000002": {
+  "cik": "2030368",
+  "filed": "2026-12-18",
+  "first_sale": null,
+  "name": "LIGHT TOPCO, LLC",
+  "offering": null,
+  "sold": 0.0
+ },
  "0002030402-26-000005": {
   "cik": "2030402",
   "filed": "2026-12-04",
@@ -5518,6 +5782,22 @@
   "name": "CPNONE, LLC",
   "offering": 5500000.0,
   "sold": 3600000.0
+ },
+ "0002030976-26-000001": {
+  "cik": "2030976",
+  "filed": "2026-12-18",
+  "first_sale": "2026-01-06",
+  "name": "Active Membranes, Inc.",
+  "offering": 2660000.0,
+  "sold": 1160000.0
+ },
+ "0002030976-26-000002": {
+  "cik": "2030976",
+  "filed": "2026-12-18",
+  "first_sale": "2026-01-06",
+  "name": "Active Membranes, Inc.",
+  "offering": 2660000.0,
+  "sold": 1160000.0
  },
  "0002031706-26-000001": {
   "cik": "2031706",
@@ -5870,6 +6150,14 @@
   "name": "NATIONWIDE PPVUL SEPARATE ACCOUNT 6",
   "offering": null,
   "sold": 4364186838.0
+ },
+ "0002047332-26-000012": {
+  "cik": "2047332",
+  "filed": "2026-12-18",
+  "first_sale": null,
+  "name": "NATIONWIDE PPVUL SEPARATE ACCOUNT 6",
+  "offering": null,
+  "sold": 5600855831.0
  },
  "0002048050-26-000001": {
   "cik": "2048050",
@@ -6263,6 +6551,14 @@
   "offering": 47000000.0,
   "sold": 20200000.0
  },
+ "0002060824-26-000012": {
+  "cik": "2060824",
+  "filed": "2026-12-18",
+  "first_sale": "2026-02-02",
+  "name": "PG EB5 Bradenton Lender, LLC",
+  "offering": 47000000.0,
+  "sold": 22013700.0
+ },
  "0002061065-26-000006": {
   "cik": "2061065",
   "filed": "2026-11-13",
@@ -6270,6 +6566,14 @@
   "name": "Palomar Labs Holdings LLC",
   "offering": 4400000.0,
   "sold": 4400000.0
+ },
+ "0002061174-26-000001": {
+  "cik": "2061174",
+  "filed": "2026-12-18",
+  "first_sale": "2025-12-15",
+  "name": "Sound Point Direct Lending BDC",
+  "offering": null,
+  "sold": 662792806.0
  },
  "0002062357-26-000626": {
   "cik": "2100112",
@@ -6486,6 +6790,22 @@
   "name": "Alcar Inc.",
   "offering": 6500000.0,
   "sold": 6500000.0
+ },
+ "0002072397-26-000002": {
+  "cik": "2072397",
+  "filed": "2026-12-18",
+  "first_sale": "2025-05-28",
+  "name": "DAIKY INC",
+  "offering": 75000.0,
+  "sold": 75000.0
+ },
+ "0002072397-26-000003": {
+  "cik": "2072397",
+  "filed": "2026-12-18",
+  "first_sale": "2025-10-02",
+  "name": "DAIKY INC",
+  "offering": 120000.0,
+  "sold": 91455.0
  },
  "0002074193-26-000002": {
   "cik": "2074193",
@@ -6710,6 +7030,14 @@
   "name": "Balosmark, Inc.",
   "offering": 2855000.0,
   "sold": 2855000.0
+ },
+ "0002080612-26-000078": {
+  "cik": "1638287",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-11",
+  "name": "MetaVia Inc.",
+  "offering": 14999997.0,
+  "sold": 4999999.0
  },
  "0002080802-26-000001": {
   "cik": "2080802",
@@ -6991,6 +7319,14 @@
   "offering": null,
   "sold": 8453655.0
  },
+ "0002088806-26-000001": {
+  "cik": "2088806",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-07",
+  "name": "Electroflow Technologies, Inc.",
+  "offering": 34499980.0,
+  "sold": 34499980.0
+ },
  "0002089152-26-000004": {
   "cik": "2089152",
   "filed": "2026-12-03",
@@ -6998,6 +7334,14 @@
   "name": "Impact Housing Group, LLC",
   "offering": 12500000.0,
   "sold": 150000.0
+ },
+ "0002089601-26-000003": {
+  "cik": "2089601",
+  "filed": "2026-12-18",
+  "first_sale": null,
+  "name": "AI Auto Glass Experts, Inc.",
+  "offering": 1000.0,
+  "sold": 0.0
  },
  "0002089945-26-000001": {
   "cik": "2089945",
@@ -7151,6 +7495,30 @@
   "offering": 2000000.0,
   "sold": 1450000.0
  },
+ "0002093854-26-000001": {
+  "cik": "2093854",
+  "filed": "2026-12-18",
+  "first_sale": "2021-10-29",
+  "name": "Imperium Technologies, Inc.",
+  "offering": 2400000.0,
+  "sold": 1800000.0
+ },
+ "0002094243-26-000001": {
+  "cik": "2094243",
+  "filed": "2026-12-18",
+  "first_sale": "2026-01-05",
+  "name": "Housr Holdings 1 LLC",
+  "offering": 15000000.0,
+  "sold": 3200000.0
+ },
+ "0002094266-26-000001": {
+  "cik": "2094266",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-11",
+  "name": "Immortal Inc.",
+  "offering": 50000000.0,
+  "sold": 21693141.0
+ },
  "0002094628-26-000005": {
   "cik": "2094628",
   "filed": "2026-12-02",
@@ -7174,6 +7542,14 @@
   "name": "PooPoof, Inc.",
   "offering": 1000000.0,
   "sold": 505000.0
+ },
+ "0002094942-26-000003": {
+  "cik": "2094942",
+  "filed": "2026-12-18",
+  "first_sale": "2025-09-11",
+  "name": "Already Perfect Development Ltd Liability Co",
+  "offering": 600000.0,
+  "sold": 500000.0
  },
  "0002095109-26-000004": {
   "cik": "2095109",
@@ -7455,6 +7831,14 @@
   "offering": 830000.0,
   "sold": 830000.0
  },
+ "0002100966-26-000013": {
+  "cik": "2100966",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-04",
+  "name": "Aslan Housing Foundation",
+  "offering": 275000.0,
+  "sold": 275000.0
+ },
  "0002101130-26-000002": {
   "cik": "2101130",
   "filed": "2026-12-15",
@@ -7590,6 +7974,14 @@
   "name": "PG EB5 Sugar Lender, LLC",
   "offering": 30400000.0,
   "sold": 30188930.0
+ },
+ "0002106399-26-000004": {
+  "cik": "2106399",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-18",
+  "name": "Forsyth Asset Management Ltd",
+  "offering": 500000.0,
+  "sold": 500000.0
  },
  "0002106726-26-000002": {
   "cik": "2106726",
@@ -8015,6 +8407,14 @@
   "offering": 4257647.0,
   "sold": 4257647.0
  },
+ "0002120725-26-000002": {
+  "cik": "2120725",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-11",
+  "name": "Cana Wedding Group Inc",
+  "offering": 1.0,
+  "sold": 1.0
+ },
  "0002121365-26-000002": {
   "cik": "2121365",
   "filed": "2026-12-15",
@@ -8150,6 +8550,14 @@
   "name": "RICH RISING GROUP, INC",
   "offering": 7500000.0,
   "sold": 7500000.0
+ },
+ "0002128858-26-000001": {
+  "cik": "2128858",
+  "filed": "2026-12-18",
+  "first_sale": "2026-06-05",
+  "name": "Axius Group, LLC",
+  "offering": 50000.0,
+  "sold": 50000.0
  },
  "0002130106-26-000003": {
   "cik": "2130106",
@@ -8414,6 +8822,30 @@
   "name": "HotStart Holding LLC",
   "offering": 2000000.0,
   "sold": 100000.0
+ },
+ "0002134718-26-000132": {
+  "cik": "2042487",
+  "filed": "2026-12-18",
+  "first_sale": "2024-11-22",
+  "name": "Blue222, Inc.",
+  "offering": 5000000.0,
+  "sold": 800655.0
+ },
+ "0002134718-26-000133": {
+  "cik": "2154718",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-15",
+  "name": "YQL90, Inc.",
+  "offering": 600000.0,
+  "sold": 25000.0
+ },
+ "0002134718-26-000134": {
+  "cik": "2138028",
+  "filed": "2026-12-18",
+  "first_sale": "2026-04-09",
+  "name": "WeBuild Ventures O&G, LP",
+  "offering": 480000.0,
+  "sold": 480000.0
  },
  "0002134739-26-000006": {
   "cik": "2134739",
@@ -8983,6 +9415,14 @@
   "offering": 150000000.0,
   "sold": 28811029.0
  },
+ "0002150472-26-000002": {
+  "cik": "2150472",
+  "filed": "2026-12-18",
+  "first_sale": "2026-08-12",
+  "name": "Opgate Inc.",
+  "offering": 750000.0,
+  "sold": 405000.0
+ },
  "0002150777-26-000003": {
   "cik": "2150777",
   "filed": "2026-11-13",
@@ -9223,6 +9663,14 @@
   "offering": 1327230.0,
   "sold": 1327230.0
  },
+ "0002154730-26-000001": {
+  "cik": "2154730",
+  "filed": "2026-12-18",
+  "first_sale": "2026-08-10",
+  "name": "BSM Management Group, Inc",
+  "offering": 150000.0,
+  "sold": 63000.0
+ },
  "0002155101-26-000001": {
   "cik": "2155101",
   "filed": "2026-12-04",
@@ -9375,6 +9823,14 @@
   "offering": 5000000.0,
   "sold": 3000000.0
  },
+ "0002156788-26-000001": {
+  "cik": "2156788",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-10",
+  "name": "Acretrader 300 LLC",
+  "offering": 2248000.0,
+  "sold": 2248000.0
+ },
  "0002156849-26-000003": {
   "cik": "2156849",
   "filed": "2026-12-03",
@@ -9486,6 +9942,14 @@
   "name": "Blue Owl Real Estate Exchange VII DST",
   "offering": 310296508.0,
   "sold": 80667590.0
+ },
+ "0002157974-26-000005": {
+  "cik": "2157974",
+  "filed": "2026-12-18",
+  "first_sale": "2026-10-08",
+  "name": "Blue Owl Real Estate Exchange VII DST",
+  "offering": 310296508.0,
+  "sold": 120859783.0
  },
  "0002157976-26-000001": {
   "cik": "2157976",
@@ -9774,6 +10238,14 @@
   "name": "HPT HoldCo LLC",
   "offering": 8375000.0,
   "sold": 8375000.0
+ },
+ "0002159523-26-000001": {
+  "cik": "2159523",
+  "filed": "2026-12-18",
+  "first_sale": null,
+  "name": "Cameron Hinsdale LLC",
+  "offering": 9300000.0,
+  "sold": 0.0
  },
  "0002159540-26-000002": {
   "cik": "2159540",
@@ -10470,6 +10942,14 @@
   "name": "Hom3 Technologies LLC",
   "offering": null,
   "sold": 10000.0
+ },
+ "0002162114-26-000002": {
+  "cik": "2162114",
+  "filed": "2026-12-18",
+  "first_sale": "2026-11-04",
+  "name": "Hom3 Technologies LLC",
+  "offering": null,
+  "sold": 30000.0
  },
  "0002162164-26-000001": {
   "cik": "2162164",
@@ -11414,6 +11894,14 @@
   "name": "IREX VI Retail DST",
   "offering": 90860215.0,
   "sold": 14755469.0
+ },
+ "0002163630-26-000005": {
+  "cik": "2163630",
+  "filed": "2026-12-18",
+  "first_sale": "2026-10-20",
+  "name": "IREX VI Retail DST",
+  "offering": 90860215.0,
+  "sold": 20850343.0
  },
  "0002163631-26-000001": {
   "cik": "2163631",
@@ -13399,6 +13887,14 @@
   "offering": 13000000.0,
   "sold": 1000000.0
  },
+ "0002165570-26-000003": {
+  "cik": "2165570",
+  "filed": "2026-12-18",
+  "first_sale": "2026-11-17",
+  "name": "SPI Briarcrest Equity, LLC",
+  "offering": 13000000.0,
+  "sold": 1000000.0
+ },
  "0002165582-26-000001": {
   "cik": "2165582",
   "filed": "2026-11-25",
@@ -13767,6 +14263,22 @@
   "offering": null,
   "sold": 1100000.0
  },
+ "0002165914-26-000001": {
+  "cik": "2165914",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-03",
+  "name": "Revampd Inc.",
+  "offering": 750000.0,
+  "sold": 35000.0
+ },
+ "0002165928-26-000001": {
+  "cik": "2165928",
+  "filed": "2026-12-18",
+  "first_sale": null,
+  "name": "Keyes Wealth Builder Fund LLC",
+  "offering": 11000000.0,
+  "sold": 0.0
+ },
  "0002165934-26-000001": {
   "cik": "2165934",
   "filed": "2026-11-24",
@@ -13999,6 +14511,14 @@
   "offering": 2859880.0,
   "sold": 2859880.0
  },
+ "0002166089-26-000001": {
+  "cik": "2166089",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-04",
+  "name": "Wheelhouse Associates, Inc.",
+  "offering": 3750000.0,
+  "sold": 2550000.0
+ },
  "0002166108-26-000001": {
   "cik": "2166108",
   "filed": "2026-12-03",
@@ -14078,6 +14598,14 @@
   "name": "GOC Sunset Investors LLC",
   "offering": 800000.0,
   "sold": 800000.0
+ },
+ "0002166213-26-000001": {
+  "cik": "2166213",
+  "filed": "2026-12-18",
+  "first_sale": null,
+  "name": "ASP (Feeder) 2027 Global Fund LP",
+  "offering": null,
+  "sold": 0.0
  },
  "0002166217-26-000001": {
   "cik": "2166217",
@@ -14167,6 +14695,14 @@
   "offering": 10267000.0,
   "sold": 1950000.0
  },
+ "0002166323-26-000001": {
+  "cik": "2166323",
+  "filed": "2026-12-18",
+  "first_sale": null,
+  "name": "Adams Street (PWS Onshore) 2027 Global Fund LP",
+  "offering": null,
+  "sold": 0.0
+ },
  "0002166325-26-000001": {
   "cik": "2166325",
   "filed": "2026-11-20",
@@ -14198,6 +14734,14 @@
   "name": "LumaStryke, Inc.",
   "offering": 100000.0,
   "sold": 100000.0
+ },
+ "0002166327-26-000003": {
+  "cik": "2166327",
+  "filed": "2026-12-18",
+  "first_sale": null,
+  "name": "LumaStryke, Inc.",
+  "offering": 1000000.0,
+  "sold": 0.0
  },
  "0002166331-26-000001": {
   "cik": "2166331",
@@ -14446,6 +14990,14 @@
   "name": "PCM GL Holdings, LP",
   "offering": 3665000.0,
   "sold": 3665000.0
+ },
+ "0002166538-26-000001": {
+  "cik": "2166538",
+  "filed": "2026-12-18",
+  "first_sale": "2023-03-14",
+  "name": "Mainstay Healthcare SunState Central, LLC",
+  "offering": 10000000.0,
+  "sold": 8055000.0
  },
  "0002166572-26-000001": {
   "cik": "2166572",
@@ -15983,6 +16535,14 @@
   "offering": null,
   "sold": 300000.0
  },
+ "0002167890-26-000001": {
+  "cik": "2167890",
+  "filed": "2026-12-18",
+  "first_sale": "2026-10-14",
+  "name": "Pr1me Healx Institute, LLC",
+  "offering": 750000.0,
+  "sold": 375000.0
+ },
  "0002167894-26-000001": {
   "cik": "2167894",
   "filed": "2026-12-02",
@@ -16406,6 +16966,14 @@
   "name": "UG Exchange West Houston II LLC",
   "offering": null,
   "sold": 12000000.0
+ },
+ "0002168337-26-000001": {
+  "cik": "2168337",
+  "filed": "2026-12-18",
+  "first_sale": "2026-10-08",
+  "name": "Hermes Vision, Inc.",
+  "offering": 1800000.0,
+  "sold": 1425000.0
  },
  "0002168359-26-000001": {
   "cik": "2168359",
@@ -16911,6 +17479,14 @@
   "offering": 1150000.0,
   "sold": 252000.0
  },
+ "0002168826-26-000001": {
+  "cik": "2168826",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-13",
+  "name": "CUgentic Corp",
+  "offering": 250000.0,
+  "sold": 25000.0
+ },
  "0002168836-26-000002": {
   "cik": "2168836",
   "filed": "2026-12-17",
@@ -17063,6 +17639,14 @@
   "offering": 5000.0,
   "sold": 5000.0
  },
+ "0002168982-26-000001": {
+  "cik": "2168982",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-11",
+  "name": "TwinStar Entertainment, LLC",
+  "offering": 500000.0,
+  "sold": 250000.0
+ },
  "0002168998-26-000001": {
   "cik": "2168998",
   "filed": "2026-12-08",
@@ -17191,6 +17775,14 @@
   "offering": 2500000.0,
   "sold": 0.0
  },
+ "0002169068-26-000001": {
+  "cik": "2169068",
+  "filed": "2026-12-18",
+  "first_sale": "2020-03-12",
+  "name": "5300 State Rd 7 Holdings LLLP",
+  "offering": 20700000.0,
+  "sold": 14157122.0
+ },
  "0002169071-26-000001": {
   "cik": "2169071",
   "filed": "2026-12-16",
@@ -17214,6 +17806,14 @@
   "name": "MPLD SM BTS REIT, LLC",
   "offering": 125000.0,
   "sold": 117000.0
+ },
+ "0002169078-26-000001": {
+  "cik": "2169078",
+  "filed": "2026-12-18",
+  "first_sale": "2020-01-10",
+  "name": "KOSHER HOUSE LLLP",
+  "offering": 4000000.0,
+  "sold": 4000000.0
  },
  "0002169083-26-000001": {
   "cik": "2169083",
@@ -17527,6 +18127,14 @@
   "offering": 6000000.0,
   "sold": 0.0
  },
+ "0002169419-26-000001": {
+  "cik": "2169419",
+  "filed": "2026-12-18",
+  "first_sale": null,
+  "name": "Pax Swan Preferred Equity, LLC",
+  "offering": 4730000.0,
+  "sold": 0.0
+ },
  "0002169427-26-000001": {
   "cik": "2169427",
   "filed": "2026-12-17",
@@ -17719,6 +18327,14 @@
   "offering": 3000000.0,
   "sold": 3000000.0
  },
+ "0002169658-26-000001": {
+  "cik": "2169658",
+  "filed": "2026-12-18",
+  "first_sale": null,
+  "name": "Capital Business Endeavors, LLC",
+  "offering": null,
+  "sold": 0.0
+ },
  "0002169661-26-000001": {
   "cik": "2169661",
   "filed": "2026-12-11",
@@ -17863,6 +18479,14 @@
   "offering": 625000.0,
   "sold": 0.0
  },
+ "0002169798-26-000001": {
+  "cik": "2169798",
+  "filed": "2026-12-18",
+  "first_sale": null,
+  "name": "EB Griffin Landing LLC",
+  "offering": 11000000.0,
+  "sold": 0.0
+ },
  "0002169814-26-000001": {
   "cik": "2169814",
   "filed": "2026-12-11",
@@ -17975,6 +18599,14 @@
   "offering": 325000.0,
   "sold": 325000.0
  },
+ "0002169893-26-000001": {
+  "cik": "2169893",
+  "filed": "2026-12-18",
+  "first_sale": "2026-11-30",
+  "name": "Talus Teller Street Partners LLC",
+  "offering": 1363209.0,
+  "sold": 200000.0
+ },
  "0002169895-26-000001": {
   "cik": "2169895",
   "filed": "2026-12-14",
@@ -18022,6 +18654,14 @@
   "name": "Talos Dataworks, Inc.",
   "offering": 500000.0,
   "sold": 101000.0
+ },
+ "0002169939-26-000001": {
+  "cik": "2169939",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-03",
+  "name": "MHC One Charter Investors LLC",
+  "offering": 10685000.0,
+  "sold": 10685000.0
  },
  "0002169941-26-000001": {
   "cik": "2169941",
@@ -18126,6 +18766,14 @@
   "name": "Cypressbrook CAC Partners 2 LP",
   "offering": 8977500.0,
   "sold": 8977500.0
+ },
+ "0002170002-26-000001": {
+  "cik": "2170002",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-09",
+  "name": "York TAW Port Charlotte FL I Owner LLC",
+  "offering": 2470000.0,
+  "sold": 2470000.0
  },
  "0002170027-26-000001": {
   "cik": "2170027",
@@ -18247,6 +18895,14 @@
   "offering": null,
   "sold": 4150000.0
  },
+ "0002170238-26-000001": {
+  "cik": "2170238",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-03",
+  "name": "Dash 2 Dynamics, Inc.",
+  "offering": 3704600.0,
+  "sold": 1476666.0
+ },
  "0002170242-26-000001": {
   "cik": "2170242",
   "filed": "2026-12-14",
@@ -18302,6 +18958,22 @@
   "name": "Brisas Brands LLC",
   "offering": 100000.0,
   "sold": 100000.0
+ },
+ "0002170260-26-000001": {
+  "cik": "2170260",
+  "filed": "2026-12-18",
+  "first_sale": "2026-11-23",
+  "name": "Two Oaks Drive LLC",
+  "offering": 1300000.0,
+  "sold": 1300000.0
+ },
+ "0002170266-26-000001": {
+  "cik": "2170266",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-10",
+  "name": "One Science LLC",
+  "offering": 3000000.0,
+  "sold": 210000.0
  },
  "0002170278-26-000001": {
   "cik": "2170278",
@@ -18407,6 +19079,22 @@
   "offering": 250000.0,
   "sold": 130000.0
  },
+ "0002170414-26-000001": {
+  "cik": "2170414",
+  "filed": "2026-12-18",
+  "first_sale": "2026-06-08",
+  "name": "Sir Inkwell's, Inc.",
+  "offering": 800000.0,
+  "sold": 425000.0
+ },
+ "0002170416-26-000001": {
+  "cik": "2170416",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-07",
+  "name": "Pageport Inc.",
+  "offering": 26692500.0,
+  "sold": 24067500.0
+ },
  "0002170440-26-000001": {
   "cik": "2170440",
   "filed": "2026-12-17",
@@ -18495,6 +19183,14 @@
   "offering": 250000000.0,
   "sold": 0.0
  },
+ "0002170712-26-000002": {
+  "cik": "2170712",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-07",
+  "name": "CW Provo, LLC",
+  "offering": 3000000.0,
+  "sold": 1500000.0
+ },
  "0002170725-26-000001": {
   "cik": "2170725",
   "filed": "2026-12-17",
@@ -18559,6 +19255,22 @@
   "offering": 25000000.0,
   "sold": 0.0
  },
+ "0002170828-26-000001": {
+  "cik": "2170828",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-15",
+  "name": "Mondio Robotics, Inc.",
+  "offering": 200000.0,
+  "sold": 50000.0
+ },
+ "0002170868-26-000001": {
+  "cik": "2170868",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-15",
+  "name": "Pod Connect Inc",
+  "offering": 155000.0,
+  "sold": 155000.0
+ },
  "0002170887-26-000001": {
   "cik": "2170887",
   "filed": "2026-12-17",
@@ -18575,6 +19287,38 @@
   "offering": 1025000.0,
   "sold": 0.0
  },
+ "0002170935-26-000001": {
+  "cik": "2170935",
+  "filed": "2026-12-18",
+  "first_sale": "2026-11-13",
+  "name": "NAVA HEALTH HOLDINGS, INC",
+  "offering": 1709715.0,
+  "sold": 209715.0
+ },
+ "0002170938-26-000001": {
+  "cik": "2170938",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-07",
+  "name": "Hera Fine Jewelry, Inc.",
+  "offering": 350000.0,
+  "sold": 100000.0
+ },
+ "0002171043-26-000001": {
+  "cik": "2171043",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-04",
+  "name": "Mundane Systems, Inc.",
+  "offering": 11129995.0,
+  "sold": 11044996.0
+ },
+ "0002171065-26-000001": {
+  "cik": "2171065",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-02",
+  "name": "Uploading Lab, Inc.",
+  "offering": 800000.0,
+  "sold": 100000.0
+ },
  "0002171080-26-000001": {
   "cik": "2171080",
   "filed": "2026-12-17",
@@ -18582,5 +19326,85 @@
   "name": "IWS Investment Holdings, LLC, series IWS Ivy Access Fund I, LLC",
   "offering": 10000000.0,
   "sold": 0.0
+ },
+ "0002171081-26-000001": {
+  "cik": "2171081",
+  "filed": "2026-12-18",
+  "first_sale": null,
+  "name": "PulsePoint Gulf ASC, LLC",
+  "offering": 3988000.0,
+  "sold": 0.0
+ },
+ "0002171093-26-000001": {
+  "cik": "2171093",
+  "filed": "2026-12-18",
+  "first_sale": "2025-12-22",
+  "name": "nudaLabs, LLC",
+  "offering": 1000000.0,
+  "sold": 150000.0
+ },
+ "0002171097-26-000001": {
+  "cik": "2171097",
+  "filed": "2026-12-18",
+  "first_sale": "2026-11-09",
+  "name": "Nomad Therapeutics LLC",
+  "offering": 1046511.0,
+  "sold": 1001377.0
+ },
+ "0002171113-26-000001": {
+  "cik": "2171113",
+  "filed": "2026-12-18",
+  "first_sale": null,
+  "name": "Maine Hospitality Collective LLC",
+  "offering": 3680000.0,
+  "sold": 0.0
+ },
+ "0002171133-26-000001": {
+  "cik": "2171133",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-08",
+  "name": "Tikali, Corp.",
+  "offering": 30000.0,
+  "sold": 30000.0
+ },
+ "0002171155-26-000001": {
+  "cik": "2171155",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-01",
+  "name": "ROOSTR INC",
+  "offering": 250000.0,
+  "sold": 250000.0
+ },
+ "0002171184-26-000001": {
+  "cik": "2171184",
+  "filed": "2026-12-18",
+  "first_sale": "2020-07-31",
+  "name": "UG FTW Highline LP",
+  "offering": null,
+  "sold": 26950000.0
+ },
+ "0002171187-26-000001": {
+  "cik": "2171187",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-04",
+  "name": "OmniBus, Inc.",
+  "offering": 500000.0,
+  "sold": 80000.0
+ },
+ "0002171203-26-000001": {
+  "cik": "2171203",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-01",
+  "name": "Paragility, Inc.",
+  "offering": 2000000.0,
+  "sold": 500000.0
+ },
+ "0002171245-26-000001": {
+  "cik": "2171245",
+  "filed": "2026-12-18",
+  "first_sale": "2026-12-11",
+  "name": "Averion Analytics Inc.",
+  "offering": null,
+  "sold": 200000.0
  }
 }

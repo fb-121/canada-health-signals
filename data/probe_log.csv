@@ -1802,3 +1802,24 @@ ts_utc,name,status,bytes,content_type,sha256_12,archived,data_links,error
 2026-12-18T16:45:56Z,ctgov_ai_count,200,19104,application/json,a25e872989cf,True,,
 2026-12-18T16:45:56Z,openfda_enforcement_sample,200,1840,application/json,3160ab61edf5,unchanged,,
 2026-12-18T16:45:56Z,fda_ai_devices_page,200,437788,text/html,f75a1ce95199,False,,
+2026-12-19T15:53:57Z,dpd_brand_advil,0,0,,,False,,URLError: <urlopen error timed out>
+2026-12-19T15:53:57Z,dpd_ingredient_acetaminophen,0,0,,,False,,URLError: <urlopen error timed out>
+2026-12-19T15:53:57Z,hc_recalls_opendata,200,15999120,application/json,2aa5607f4f34,True,,
+2026-12-19T15:53:57Z,phac_wastewater_aggregate,0,0,,,False,,URLError: <urlopen error timed out>
+2026-12-19T15:53:57Z,phac_wastewater_covid_trend,0,0,,,False,,URLError: <urlopen error timed out>
+2026-12-19T15:53:57Z,phac_wastewater_page,0,0,,,False,,URLError: <urlopen error timed out>
+2026-12-19T15:53:57Z,aqhi_calgary_bbox,0,0,,,False,,URLError: <urlopen error timed out>
+2026-12-19T15:53:57Z,qc_er_dataset_meta,200,11821,application/json,431463e39bbd,True,,
+2026-12-19T15:53:57Z,qc_er_resource_page,200,39871,text/html,dca1797bcf6d,False,https://www.msss.gouv.qc.ca/professionnels/statistiques/documents/urgences/Releve_horaire_urgences_7jours.csv,
+2026-12-19T15:53:57Z,qc_er_hourly_7day,200,17130,text/csv,b2fe28bca385,True,,
+2026-12-19T15:53:57Z,qc_er_hourly_7day_headcount,200,26834,text/csv,55b9faebc5d4,True,,
+2026-12-19T15:53:57Z,cdc_nhsn_admissions_meta,200,45132,application/json,338ee2edf62c,True,,
+2026-12-19T15:53:57Z,cdc_nhsn_admissions_sample,200,2948,application/json,196a0f97c075,unchanged,,
+2026-12-19T15:53:57Z,cdc_wastewater_fluA_sample,200,5975,application/json,d009aff8519d,unchanged,,
+2026-12-19T15:53:57Z,cdc_wastewater_covid_sample,200,5925,application/json,d49ee8a50e23,unchanged,,
+2026-12-19T15:53:57Z,cdc_wastewater_rsv_sample,200,5497,application/json,168f37dbb91f,unchanged,,
+2026-12-19T15:53:57Z,phac_resp_surveillance_page,0,0,,,False,,URLError: <urlopen error timed out>
+2026-12-19T15:53:57Z,pubmed_ai_rct_count,200,79,application/json,ea3fdb2b6fbd,True,,
+2026-12-19T15:53:57Z,ctgov_ai_count,200,19104,application/json,a25e872989cf,unchanged,,
+2026-12-19T15:53:57Z,openfda_enforcement_sample,200,1840,application/json,3160ab61edf5,unchanged,,
+2026-12-19T15:53:57Z,fda_ai_devices_page,401,0,text/html,,False,,"HTTP 401: <!DOCTYPE html> <html dir=""ltr"" prefix=""content: http://purl.org/rss/1.0/modules/content/ dc: http://purl.org/dc/terms/ foaf: http://xmlns.com/foaf/0.1/ og: http://ogp.me/ns# rdfs: http://www.w3.org/2"

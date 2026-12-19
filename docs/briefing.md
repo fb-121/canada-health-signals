@@ -1,4 +1,4 @@
-# HealthSignal, December 18, 2026
+# HealthSignal, December 19, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,30 +28,37 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record 2026-12-17; pipeline last ran 2026-12-18T16:48Z; live request ok 364 filings read, 0 unreadable
-- openFDA 510(k) clearances: newest source record 2026-12-04; pipeline last ran 2026-12-18T16:47Z; live request ok 25 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-18T16:47Z; live request ok 1709 rows read from the FDA list
+- SEC Form D daily index: newest source record 2026-12-18; pipeline last ran 2026-12-19T16:03Z; live request ok 358 filings read, 0 unreadable
+- openFDA 510(k) clearances: newest source record 2026-12-04; pipeline last ran 2026-12-19T16:02Z; live request ok 24 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-19T16:02Z; live request ok 1709 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-04T06:06Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-18T16:47Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-19T16:02Z. This does not show any source is reachable.
 
-## Today (4 records in 4 stories)
+## Today (6 records in 5 stories)
 
-1. **VDYNE, INC. reports $105.1M sold in a equity round** (money)
-   - VDYNE, INC. reports $105.1M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 2 days late]
-     First sale 2026-11-30, filed 2026-12-17, 2 days after the 2026-12-15 deadline. Sold $105.1M of $176.9M offering to 22 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-11-30, filed 2026-12-17, detected 2026-12-18. Record Form D 0001758658-26-000003: https://www.sec.gov/Archives/edgar/data/1758658/000175865826000003/0001758658-26-000003-index.htm
-2. **SPECIFIC BIOLOGICS INC reports $3.7M sold in a equity round** (money)
-   - SPECIFIC BIOLOGICS INC reports $3.7M sold in a equity round [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 36 days late]
-     First sale 2026-10-27, filed 2026-12-17, 36 days after the 2026-11-11 deadline. Sold $3.7M of $7.5M offering to 3 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-10-27, filed 2026-12-17, detected 2026-12-18. Record Form D 0001539497-26-003354: https://www.sec.gov/Archives/edgar/data/2168693/000153949726003354/0001539497-26-003354-index.htm
-3. **Avvio Medical, Inc. amended its offering: $28.0M sold (other securities)** (money)
-   - Avvio Medical, Inc. amended its offering: $28.0M sold (other securities) [historical | official filing | other securities | no listing or SEC reporting found (not verified private) | filed 778 days late]
-     First sale 2024-10-15, filed 2026-12-17, 778 days after the 2024-10-30 deadline. Sold $28.0M of $55.2M offering to 66 investors. Securities: debt, option to acquire, other (Simple Agreements for Future Equity, Convertible Promissory Notes, and Preferred Stock Warrants and the underlying capital stock issuable upon conversion and exercise thereof.). Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2024-10-15, filed 2026-12-17, detected 2026-12-18. Record Form D 0001672651-26-000001: https://www.sec.gov/Archives/edgar/data/1672651/000167265126000001/0001672651-26-000001-index.htm
-4. **SYNDEVRX INC amended its offering: $13.0M sold (debt financing)** (money)
-   - SYNDEVRX INC amended its offering: $13.0M sold (debt financing) [historical | official filing | debt financing | no listing or SEC reporting found (not verified private) | filed 758 days late]
-     First sale 2024-11-04, filed 2026-12-17, 758 days after the 2024-11-19 deadline. Sold $13.0M of $20.0M offering to 7 investors. Securities: debt. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2024-11-04, filed 2026-12-17, detected 2026-12-18. Record Form D 0001455364-26-000001: https://www.sec.gov/Archives/edgar/data/1455364/000145536426000001/0001455364-26-000001-index.htm
+1. **Rythm Health, Inc. reports $61.6M sold in a equity round** (money)
+   - Rythm Health, Inc. reports $61.6M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private)]
+     First sale 2026-12-04, filed 2026-12-18. Sold $61.6M of $61.6M offering to 13 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-12-04, filed 2026-12-18, detected 2026-12-19. Record Form D 0001123292-26-001703: https://www.sec.gov/Archives/edgar/data/2069950/000112329226001703/0001123292-26-001703-index.htm
+2. **QurAlis Corp reports $41.0M sold in a other securities** (money)
+   - QurAlis Corp reports $41.0M sold in a other securities [recent | official filing | other securities | no listing or SEC reporting found (not verified private) | filed 25 days late]
+     First sale 2026-11-06, filed 2026-12-18, 25 days after the 2026-11-23 deadline. Sold $41.0M of $86.8M offering to 26 investors. Securities: equity, option to acquire. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-06, filed 2026-12-18, detected 2026-12-19. Record Form D 0000929638-26-004746: https://www.sec.gov/Archives/edgar/data/1811817/000092963826004746/0000929638-26-004746-index.htm
+3. **EdenRoc Sciences LLC: 2 filings for the same company** (money)
+   - EdenRoc Sciences LLC reports $9.0M sold in a equity round [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 179 days late]
+     First sale 2026-06-05, filed 2026-12-18, 179 days after the 2026-06-22 deadline. Sold $9.0M of $40.0M offering to 11 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-06-05, filed 2026-12-18, detected 2026-12-19. Record Form D 0001685567-26-000003: https://www.sec.gov/Archives/edgar/data/1685567/000168556726000003/0001685567-26-000003-index.htm
+   - EdenRoc Sciences LLC amended its offering: $20.4M sold (equity round) [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 756 days late]
+     First sale 2024-11-07, filed 2026-12-18, 756 days after the 2024-11-22 deadline. Sold $20.4M of $20.4M offering to 15 investors. Securities: equity. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2024-11-07, filed 2026-12-18, detected 2026-12-19. Record Form D 0001685567-26-000002: https://www.sec.gov/Archives/edgar/data/1685567/000168556726000002/0001685567-26-000002-index.htm
+4. **Brave Health, Inc. reports $6.1M sold in a equity round** (money)
+   - Brave Health, Inc. reports $6.1M sold in a equity round [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 49 days late]
+     First sale 2026-10-15, filed 2026-12-18, 49 days after the 2026-10-30 deadline. Sold $6.1M of $9.1M offering to 43 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-10-15, filed 2026-12-18, detected 2026-12-19. Record Form D 0001493152-26-057372: https://www.sec.gov/Archives/edgar/data/1951717/000149315226057372/0001493152-26-057372-index.htm
+5. **MetaVia Inc. reports $5.0M sold in a public-company private placement** (money)
+   - MetaVia Inc. reports $5.0M sold in a public-company private placement [new | official filing | public-company private placement | listed (Nasdaq: MTVA)]
+     First sale 2026-12-11, filed 2026-12-18. Sold $5.0M of $15.0M offering to 3 investors. Securities: equity, option to acquire. Sales commissions $295,252 to Ladenburg Thalmann & Co. Inc.. Ownership: listed (Nasdaq: MTVA).
+     Dates: event 2026-12-11, filed 2026-12-18, detected 2026-12-19. Record Form D 0002080612-26-000078: https://www.sec.gov/Archives/edgar/data/1638287/000208061226000078/0002080612-26-000078-index.htm
 
 ## Open data-quality issues
 
@@ -68,6 +75,12 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 - [low] Public positioning (deferred to after the pilot (decision 2026-11-16)): The site root (index.html) is the earlier Canadian wastewater page, rebuilt daily by build_site.py, and does not link to HealthSignal, which lives at /briefing.html. Left unchanged for the pilot. After 2026-11-23 the direction is HealthSignal as the main offering, with the wastewater project kept as a separate archive. The GitHub repository description was set to the HealthSignal wording on 2026-11-16.
 
 ## Past week
+
+### 2026-12-18
+- VDYNE, INC. reports $105.1M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1758658/000175865826000003/0001758658-26-000003-index.htm
+- SPECIFIC BIOLOGICS INC reports $3.7M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2168693/000153949726003354/0001539497-26-003354-index.htm
+- Avvio Medical, Inc. amended its offering: $28.0M sold (other securities) (money): https://www.sec.gov/Archives/edgar/data/1672651/000167265126000001/0001672651-26-000001-index.htm
+- SYNDEVRX INC amended its offering: $13.0M sold (debt financing) (money): https://www.sec.gov/Archives/edgar/data/1455364/000145536426000001/0001455364-26-000001-index.htm
 
 ### 2026-12-17
 - Klothea Bio, Inc. reports $9.9M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/2042705/000204270526000008/0002042705-26-000008-index.htm
@@ -108,6 +121,6 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 
 ## Data quality
 
-25 of 25 checks passed.
+37 of 37 checks passed.
 
-Build: content id d0fbdb16f3, schema 2, generated 2026-12-18T16:48Z, workflow commit d66352c. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id 455375e30f, schema 2, generated 2026-12-19T16:03Z, workflow commit 5d3719b. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
