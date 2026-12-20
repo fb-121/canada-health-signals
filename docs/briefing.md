@@ -1,4 +1,4 @@
-# HealthSignal, December 19, 2026
+# HealthSignal, December 20, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,37 +28,15 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record 2026-12-18; pipeline last ran 2026-12-19T16:03Z; live request ok 358 filings read, 0 unreadable
-- openFDA 510(k) clearances: newest source record 2026-12-04; pipeline last ran 2026-12-19T16:02Z; live request ok 24 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-19T16:02Z; live request ok 1709 rows read from the FDA list
+- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-20T16:09Z; live request unproven 0 filings read, 0 unreadable; no new index to read this run, so no filing was retrieved
+- openFDA 510(k) clearances: newest source record 2026-12-04; pipeline last ran 2026-12-20T16:09Z; live request ok 23 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-20T16:09Z; live request ok 1709 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-04T06:06Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-19T16:02Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-20T16:09Z. This does not show any source is reachable.
 
-## Today (6 records in 5 stories)
+## Today (0 records in 0 stories)
 
-1. **Rythm Health, Inc. reports $61.6M sold in a equity round** (money)
-   - Rythm Health, Inc. reports $61.6M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private)]
-     First sale 2026-12-04, filed 2026-12-18. Sold $61.6M of $61.6M offering to 13 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-12-04, filed 2026-12-18, detected 2026-12-19. Record Form D 0001123292-26-001703: https://www.sec.gov/Archives/edgar/data/2069950/000112329226001703/0001123292-26-001703-index.htm
-2. **QurAlis Corp reports $41.0M sold in a other securities** (money)
-   - QurAlis Corp reports $41.0M sold in a other securities [recent | official filing | other securities | no listing or SEC reporting found (not verified private) | filed 25 days late]
-     First sale 2026-11-06, filed 2026-12-18, 25 days after the 2026-11-23 deadline. Sold $41.0M of $86.8M offering to 26 investors. Securities: equity, option to acquire. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-11-06, filed 2026-12-18, detected 2026-12-19. Record Form D 0000929638-26-004746: https://www.sec.gov/Archives/edgar/data/1811817/000092963826004746/0000929638-26-004746-index.htm
-3. **EdenRoc Sciences LLC: 2 filings for the same company** (money)
-   - EdenRoc Sciences LLC reports $9.0M sold in a equity round [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 179 days late]
-     First sale 2026-06-05, filed 2026-12-18, 179 days after the 2026-06-22 deadline. Sold $9.0M of $40.0M offering to 11 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-06-05, filed 2026-12-18, detected 2026-12-19. Record Form D 0001685567-26-000003: https://www.sec.gov/Archives/edgar/data/1685567/000168556726000003/0001685567-26-000003-index.htm
-   - EdenRoc Sciences LLC amended its offering: $20.4M sold (equity round) [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 756 days late]
-     First sale 2024-11-07, filed 2026-12-18, 756 days after the 2024-11-22 deadline. Sold $20.4M of $20.4M offering to 15 investors. Securities: equity. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2024-11-07, filed 2026-12-18, detected 2026-12-19. Record Form D 0001685567-26-000002: https://www.sec.gov/Archives/edgar/data/1685567/000168556726000002/0001685567-26-000002-index.htm
-4. **Brave Health, Inc. reports $6.1M sold in a equity round** (money)
-   - Brave Health, Inc. reports $6.1M sold in a equity round [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 49 days late]
-     First sale 2026-10-15, filed 2026-12-18, 49 days after the 2026-10-30 deadline. Sold $6.1M of $9.1M offering to 43 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-10-15, filed 2026-12-18, detected 2026-12-19. Record Form D 0001493152-26-057372: https://www.sec.gov/Archives/edgar/data/1951717/000149315226057372/0001493152-26-057372-index.htm
-5. **MetaVia Inc. reports $5.0M sold in a public-company private placement** (money)
-   - MetaVia Inc. reports $5.0M sold in a public-company private placement [new | official filing | public-company private placement | listed (Nasdaq: MTVA)]
-     First sale 2026-12-11, filed 2026-12-18. Sold $5.0M of $15.0M offering to 3 investors. Securities: equity, option to acquire. Sales commissions $295,252 to Ladenburg Thalmann & Co. Inc.. Ownership: listed (Nasdaq: MTVA).
-     Dates: event 2026-12-11, filed 2026-12-18, detected 2026-12-19. Record Form D 0002080612-26-000078: https://www.sec.gov/Archives/edgar/data/1638287/000208061226000078/0002080612-26-000078-index.htm
+No new records today.
 
 ## Open data-quality issues
 
@@ -75,6 +53,14 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 - [low] Public positioning (deferred to after the pilot (decision 2026-11-16)): The site root (index.html) is the earlier Canadian wastewater page, rebuilt daily by build_site.py, and does not link to HealthSignal, which lives at /briefing.html. Left unchanged for the pilot. After 2026-11-23 the direction is HealthSignal as the main offering, with the wastewater project kept as a separate archive. The GitHub repository description was set to the HealthSignal wording on 2026-11-16.
 
 ## Past week
+
+### 2026-12-19
+- Rythm Health, Inc. reports $61.6M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2069950/000112329226001703/0001123292-26-001703-index.htm
+- QurAlis Corp reports $41.0M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/1811817/000092963826004746/0000929638-26-004746-index.htm
+- EdenRoc Sciences LLC reports $9.0M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1685567/000168556726000003/0001685567-26-000003-index.htm
+- Brave Health, Inc. reports $6.1M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1951717/000149315226057372/0001493152-26-057372-index.htm
+- MetaVia Inc. reports $5.0M sold in a public-company private placement (money): https://www.sec.gov/Archives/edgar/data/1638287/000208061226000078/0002080612-26-000078-index.htm
+- EdenRoc Sciences LLC amended its offering: $20.4M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/1685567/000168556726000002/0001685567-26-000002-index.htm
 
 ### 2026-12-18
 - VDYNE, INC. reports $105.1M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1758658/000175865826000003/0001758658-26-000003-index.htm
@@ -121,6 +107,6 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 
 ## Data quality
 
-37 of 37 checks passed.
+1 of 1 checks passed.
 
-Build: content id 455375e30f, schema 2, generated 2026-12-19T16:03Z, workflow commit 5d3719b. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id 59b4762923, schema 2, generated 2026-12-20T16:09Z, workflow commit 4e45cb7. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
