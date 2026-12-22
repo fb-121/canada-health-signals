@@ -1,4 +1,4 @@
-# HealthSignal, December 21, 2026
+# HealthSignal, December 22, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,15 +28,58 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-21T20:14Z; live request unproven 0 filings read, 0 unreadable; no new index to read this run, so no filing was retrieved
-- openFDA 510(k) clearances: newest source record 2026-12-04; pipeline last ran 2026-12-21T20:14Z; live request ok 21 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-21T20:14Z; live request ok 1709 rows read from the FDA list
+- SEC Form D daily index: newest source record 2026-12-21; pipeline last ran 2026-12-22T18:00Z; live request ok 301 filings read, 0 unreadable
+- openFDA 510(k) clearances: newest source record 2026-12-11; pipeline last ran 2026-12-22T17:59Z; live request ok 36 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-22T17:59Z; live request ok 1709 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-04T06:06Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-21T20:14Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-22T17:59Z. This does not show any source is reachable.
 
-## Today (0 records in 0 stories)
+## Today (11 records in 11 stories)
 
-No new records today.
+1. **FDA clears a2z-Chest-Triage (A2z Radiology Ai, Inc.)** (rules)
+   - FDA clears a2z-Chest-Triage (A2z Radiology Ai, Inc.) [new | manufacturer_reported]
+     Product code QFM. The device or company name says AI. Not yet checked against FDA documents.
+     Dates: event 2026-12-10, filed None, detected 2026-12-22. Record K262768: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262768
+2. **FDA clears Orion CXR PleuraScan Triage (v1.0) (mlHealth 360, Inc.)** (rules)
+   - FDA clears Orion CXR PleuraScan Triage (v1.0) (mlHealth 360, Inc.) [new | inferred]
+     Product code QFM. Not on FDA's AI list. Guess from product code QFM, where 95% of clearances since 2016 are AI.
+     Dates: event 2026-12-10, filed None, detected 2026-12-22. Record K261577: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261577
+3. **FDA clears Rebrain Software Suite (v1) (Rebrain, Sas)** (rules)
+   - FDA clears Rebrain Software Suite (v1) (Rebrain, Sas) [new | inferred]
+     Product code QIH. Not on FDA's AI list. Guess from product code QIH, where 94% of clearances since 2016 are AI.
+     Dates: event 2026-12-09, filed None, detected 2026-12-22. Record K262577: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262577
+4. **FDA clears NavIQ Software (Akura Medical, Inc.)** (rules)
+   - FDA clears NavIQ Software (Akura Medical, Inc.) [new | inferred]
+     Product code QIH. Not on FDA's AI list. Guess from product code QIH, where 94% of clearances since 2016 are AI.
+     Dates: event 2026-12-11, filed None, detected 2026-12-22. Record K261972: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261972
+5. **FDA clears ellumenate lung check (1.0) (Ellumen, Inc.)** (rules)
+   - FDA clears ellumenate lung check (1.0) (Ellumen, Inc.) [new | inferred]
+     Product code QIH. Not on FDA's AI list. Guess from product code QIH, where 94% of clearances since 2016 are AI.
+     Dates: event 2026-12-08, filed None, detected 2026-12-22. Record K261460: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261460
+6. **Nyra Medical, Inc. reports $47.4M sold in a equity round** (money)
+   - Nyra Medical, Inc. reports $47.4M sold in a equity round [new | official filing | equity round | no listing or SEC reporting found (not verified private)]
+     First sale 2026-12-14, filed 2026-12-21. Sold $47.4M of $77.8M offering to 10 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-12-14, filed 2026-12-21, detected 2026-12-22. Record Form D 0001955347-26-000003: https://www.sec.gov/Archives/edgar/data/1955347/000195534726000003/0001955347-26-000003-index.htm
+7. **Huxley Medical, Inc. amended its offering: $11.7M sold (debt financing)** (money)
+   - Huxley Medical, Inc. amended its offering: $11.7M sold (debt financing) [historical | official filing | debt financing | no listing or SEC reporting found (not verified private) | filed 81 days late]
+     First sale 2026-09-16, filed 2026-12-21, 81 days after the 2026-10-01 deadline. Sold $11.7M of $11.7M offering to 46 investors. Securities: debt. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-09-16, filed 2026-12-21, detected 2026-12-22. Record Form D 0001869701-26-000005: https://www.sec.gov/Archives/edgar/data/1869701/000186970126000005/0001869701-26-000005-index.htm
+8. **FDA clears OB Access (GE Medical Systems Ultrasound & Primary Care Diagnostics, LLC)** (rules)
+   - FDA clears OB Access (GE Medical Systems Ultrasound & Primary Care Diagnostics, LLC) [new | inferred]
+     Product code QIH. Not on FDA's AI list. Guess from product code QIH, where 94% of clearances since 2016 are AI.
+     Dates: event 2026-12-11, filed None, detected 2026-12-22. Record K262914: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262914
+9. **FDA clears Rapid ICHq (iSchemaview)** (rules)
+   - FDA clears Rapid ICHq (iSchemaview) [new | inferred]
+     Product code QIH. Not on FDA's AI list. Guess from product code QIH, where 94% of clearances since 2016 are AI.
+     Dates: event 2026-12-08, filed None, detected 2026-12-22. Record K262930: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262930
+10. **FDA clears The Heart Rate and Respiratory Measurement of FaceHeart Vitals Software Development Kit (… (FaceHeart Corporation)** (rules)
+   - FDA clears The Heart Rate and Respiratory Measurement of FaceHeart Vitals Software Development Kit (… (FaceHeart Corporation) [new | inferred]
+     Product code QME. Not on FDA's AI list. Guess from product code QME, where 50% of clearances since 2016 are AI.
+     Dates: event 2026-12-08, filed None, detected 2026-12-22. Record K260395: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260395
+11. **FDA clears ClearRead CT Aorta (Riverain Technologies, Inc.)** (rules)
+   - FDA clears ClearRead CT Aorta (Riverain Technologies, Inc.) [recent | inferred]
+     Product code QIH. Not on FDA's AI list. Guess from product code QIH, where 94% of clearances since 2016 are AI.
+     Dates: event 2026-12-07, filed None, detected 2026-12-22. Record K262261: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262261
 
 ## Open data-quality issues
 
@@ -107,6 +150,6 @@ No new records today.
 
 ## Data quality
 
-1 of 1 checks passed.
+49 of 49 checks passed.
 
-Build: content id 59b4762923, schema 2, generated 2026-12-21T20:14Z, workflow commit 06980cf. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id e56f009914, schema 2, generated 2026-12-22T18:00Z, workflow commit 0eac3e7. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
