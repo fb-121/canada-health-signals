@@ -1,4 +1,4 @@
-# HealthSignal, December 22, 2026
+# HealthSignal, December 23, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,58 +28,34 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record 2026-12-21; pipeline last ran 2026-12-22T18:00Z; live request ok 301 filings read, 0 unreadable
-- openFDA 510(k) clearances: newest source record 2026-12-11; pipeline last ran 2026-12-22T17:59Z; live request ok 36 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-22T17:59Z; live request ok 1709 rows read from the FDA list
+- SEC Form D daily index: newest source record 2026-12-22; pipeline last ran 2026-12-23T17:56Z; live request ok 344 filings read, 0 unreadable
+- openFDA 510(k) clearances: newest source record 2026-12-11; pipeline last ran 2026-12-23T17:54Z; live request ok 36 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-23T17:54Z; live request ok 1709 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-04T06:06Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-22T17:59Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-23T17:54Z. This does not show any source is reachable.
 
-## Today (11 records in 11 stories)
+## Today (5 records in 5 stories)
 
-1. **FDA clears a2z-Chest-Triage (A2z Radiology Ai, Inc.)** (rules)
-   - FDA clears a2z-Chest-Triage (A2z Radiology Ai, Inc.) [new | manufacturer_reported]
-     Product code QFM. The device or company name says AI. Not yet checked against FDA documents.
-     Dates: event 2026-12-10, filed None, detected 2026-12-22. Record K262768: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262768
-2. **FDA clears Orion CXR PleuraScan Triage (v1.0) (mlHealth 360, Inc.)** (rules)
-   - FDA clears Orion CXR PleuraScan Triage (v1.0) (mlHealth 360, Inc.) [new | inferred]
-     Product code QFM. Not on FDA's AI list. Guess from product code QFM, where 95% of clearances since 2016 are AI.
-     Dates: event 2026-12-10, filed None, detected 2026-12-22. Record K261577: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261577
-3. **FDA clears Rebrain Software Suite (v1) (Rebrain, Sas)** (rules)
-   - FDA clears Rebrain Software Suite (v1) (Rebrain, Sas) [new | inferred]
-     Product code QIH. Not on FDA's AI list. Guess from product code QIH, where 94% of clearances since 2016 are AI.
-     Dates: event 2026-12-09, filed None, detected 2026-12-22. Record K262577: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262577
-4. **FDA clears NavIQ Software (Akura Medical, Inc.)** (rules)
-   - FDA clears NavIQ Software (Akura Medical, Inc.) [new | inferred]
-     Product code QIH. Not on FDA's AI list. Guess from product code QIH, where 94% of clearances since 2016 are AI.
-     Dates: event 2026-12-11, filed None, detected 2026-12-22. Record K261972: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261972
-5. **FDA clears ellumenate lung check (1.0) (Ellumen, Inc.)** (rules)
-   - FDA clears ellumenate lung check (1.0) (Ellumen, Inc.) [new | inferred]
-     Product code QIH. Not on FDA's AI list. Guess from product code QIH, where 94% of clearances since 2016 are AI.
-     Dates: event 2026-12-08, filed None, detected 2026-12-22. Record K261460: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261460
-6. **Nyra Medical, Inc. reports $47.4M sold in a equity round** (money)
-   - Nyra Medical, Inc. reports $47.4M sold in a equity round [new | official filing | equity round | no listing or SEC reporting found (not verified private)]
-     First sale 2026-12-14, filed 2026-12-21. Sold $47.4M of $77.8M offering to 10 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-12-14, filed 2026-12-21, detected 2026-12-22. Record Form D 0001955347-26-000003: https://www.sec.gov/Archives/edgar/data/1955347/000195534726000003/0001955347-26-000003-index.htm
-7. **Huxley Medical, Inc. amended its offering: $11.7M sold (debt financing)** (money)
-   - Huxley Medical, Inc. amended its offering: $11.7M sold (debt financing) [historical | official filing | debt financing | no listing or SEC reporting found (not verified private) | filed 81 days late]
-     First sale 2026-09-16, filed 2026-12-21, 81 days after the 2026-10-01 deadline. Sold $11.7M of $11.7M offering to 46 investors. Securities: debt. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-09-16, filed 2026-12-21, detected 2026-12-22. Record Form D 0001869701-26-000005: https://www.sec.gov/Archives/edgar/data/1869701/000186970126000005/0001869701-26-000005-index.htm
-8. **FDA clears OB Access (GE Medical Systems Ultrasound & Primary Care Diagnostics, LLC)** (rules)
-   - FDA clears OB Access (GE Medical Systems Ultrasound & Primary Care Diagnostics, LLC) [new | inferred]
-     Product code QIH. Not on FDA's AI list. Guess from product code QIH, where 94% of clearances since 2016 are AI.
-     Dates: event 2026-12-11, filed None, detected 2026-12-22. Record K262914: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262914
-9. **FDA clears Rapid ICHq (iSchemaview)** (rules)
-   - FDA clears Rapid ICHq (iSchemaview) [new | inferred]
-     Product code QIH. Not on FDA's AI list. Guess from product code QIH, where 94% of clearances since 2016 are AI.
-     Dates: event 2026-12-08, filed None, detected 2026-12-22. Record K262930: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262930
-10. **FDA clears The Heart Rate and Respiratory Measurement of FaceHeart Vitals Software Development Kit (… (FaceHeart Corporation)** (rules)
-   - FDA clears The Heart Rate and Respiratory Measurement of FaceHeart Vitals Software Development Kit (… (FaceHeart Corporation) [new | inferred]
-     Product code QME. Not on FDA's AI list. Guess from product code QME, where 50% of clearances since 2016 are AI.
-     Dates: event 2026-12-08, filed None, detected 2026-12-22. Record K260395: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260395
-11. **FDA clears ClearRead CT Aorta (Riverain Technologies, Inc.)** (rules)
-   - FDA clears ClearRead CT Aorta (Riverain Technologies, Inc.) [recent | inferred]
-     Product code QIH. Not on FDA's AI list. Guess from product code QIH, where 94% of clearances since 2016 are AI.
-     Dates: event 2026-12-07, filed None, detected 2026-12-22. Record K262261: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262261
+1. **BioSkryb Genomics, Inc. reports $18.6M sold in a equity round** (money)
+   - BioSkryb Genomics, Inc. reports $18.6M sold in a equity round [new | official filing | equity round | no listing or SEC reporting found (not verified private)]
+     First sale 2026-12-15, filed 2026-12-22. Sold $18.6M of $30.0M offering to 33 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-12-15, filed 2026-12-22, detected 2026-12-23. Record Form D 0002170570-26-000001: https://www.sec.gov/Archives/edgar/data/2170570/000217057026000001/0002170570-26-000001-index.htm
+2. **Abscopex Inc. reports $5.3M sold in a equity round** (money)
+   - Abscopex Inc. reports $5.3M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private)]
+     First sale 2026-12-08, filed 2026-12-22. Sold $5.3M of $5.3M offering to 6 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-12-08, filed 2026-12-22, detected 2026-12-23. Record Form D 0002171246-26-000001: https://www.sec.gov/Archives/edgar/data/2171246/000217124626000001/0002171246-26-000001-index.htm
+3. **Mediar Therapeutics, Inc. amended its offering: $37.8M sold (equity round)** (money)
+   - Mediar Therapeutics, Inc. amended its offering: $37.8M sold (equity round) [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 362 days late]
+     First sale 2025-12-10, filed 2026-12-22, 362 days after the 2025-12-25 deadline. Sold $37.8M of $75.7M offering to 18 investors. Securities: equity. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2025-12-10, filed 2026-12-22, detected 2026-12-23. Record Form D 0001766784-26-000003: https://www.sec.gov/Archives/edgar/data/1766784/000176678426000003/0001766784-26-000003-index.htm
+4. **Auron Therapeutics, Inc. amended its offering: $27.3M sold (equity round)** (money)
+   - Auron Therapeutics, Inc. amended its offering: $27.3M sold (equity round) [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 719 days late]
+     First sale 2024-12-18, filed 2026-12-22, 719 days after the 2025-01-02 deadline. Sold $27.3M of $42.3M offering to 16 investors. Securities: equity. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2024-12-18, filed 2026-12-22, detected 2026-12-23. Record Form D 0001746139-26-000003: https://www.sec.gov/Archives/edgar/data/1746139/000174613926000003/0001746139-26-000003-index.htm
+5. **Haku Bio, Inc. amended its offering: $2.0M sold (other securities)** (money)
+   - Haku Bio, Inc. amended its offering: $2.0M sold (other securities) [historical | official filing | other securities | no listing or SEC reporting found (not verified private) | filed 197 days late]
+     First sale 2026-05-22, filed 2026-12-22, 197 days after the 2026-06-08 deadline. Sold $2.0M of $5.0M offering to 7 investors. Securities: other (Simple Agreement for Future Equity (SAFE)). Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-05-22, filed 2026-12-22, detected 2026-12-23. Record Form D 0002114425-26-000004: https://www.sec.gov/Archives/edgar/data/2114425/000211442526000004/0002114425-26-000004-index.htm
 
 ## Open data-quality issues
 
@@ -96,6 +72,19 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 - [low] Public positioning (deferred to after the pilot (decision 2026-11-16)): The site root (index.html) is the earlier Canadian wastewater page, rebuilt daily by build_site.py, and does not link to HealthSignal, which lives at /briefing.html. Left unchanged for the pilot. After 2026-11-23 the direction is HealthSignal as the main offering, with the wastewater project kept as a separate archive. The GitHub repository description was set to the HealthSignal wording on 2026-11-16.
 
 ## Past week
+
+### 2026-12-22
+- Nyra Medical, Inc. reports $47.4M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1955347/000195534726000003/0001955347-26-000003-index.htm
+- Huxley Medical, Inc. amended its offering: $11.7M sold (debt financing) (money): https://www.sec.gov/Archives/edgar/data/1869701/000186970126000005/0001869701-26-000005-index.htm
+- FDA clears a2z-Chest-Triage (A2z Radiology Ai, Inc.) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262768
+- FDA clears Orion CXR PleuraScan Triage (v1.0) (mlHealth 360, Inc.) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261577
+- FDA clears Rebrain Software Suite (v1) (Rebrain, Sas) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262577
+- FDA clears NavIQ Software (Akura Medical, Inc.) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261972
+- FDA clears ellumenate lung check (1.0) (Ellumen, Inc.) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261460
+- FDA clears OB Access (GE Medical Systems Ultrasound & Primary Care Diagnostics, LLC) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262914
+- FDA clears Rapid ICHq (iSchemaview) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262930
+- FDA clears The Heart Rate and Respiratory Measurement of FaceHeart Vitals Software Development Kit (… (FaceHeart Corporation) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260395
+- FDA clears ClearRead CT Aorta (Riverain Technologies, Inc.) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262261
 
 ### 2026-12-19
 - Rythm Health, Inc. reports $61.6M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2069950/000112329226001703/0001123292-26-001703-index.htm
@@ -125,31 +114,9 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 - Mountain View Hospital, LLC amended its offering: $7.3M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/2099108/000091228226001662/0000912282-26-001662-index.htm
 - Pantera, Inc. amended its offering: $4.5M sold (option-based (SAFE or warrant, not stated)) (money): https://www.sec.gov/Archives/edgar/data/2126768/000212676826000003/0002126768-26-000003-index.htm
 
-### 2026-12-15
-- Vivace Therapeutics, Inc. reports $151.2M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1630575/000163057526000005/0001630575-26-000005-index.htm
-- Phoenix Kinetics Holdings, Inc. reports $6.2M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2166970/000216697026000001/0002166970-26-000001-index.htm
-- Cymbiotika Inc. reports $69.8M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/2168456/000216845626000001/0002168456-26-000001-index.htm
-- Magnus Medical, Inc. reports $19.0M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2057312/000205731226000003/0002057312-26-000003-index.htm
-- Goldfinch Health Inc. reports $10.6M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1849219/000184921926000004/0001849219-26-000004-index.htm
-- Archimedes Vascular, Inc. reports $9.4M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2169698/000216969826000001/0002169698-26-000001-index.htm
-- KeyCare, Inc. reports $6.6M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1898572/000189857226000003/0001898572-26-000003-index.htm
-- ADENOCYTE INC. reports $5.7M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2167600/000121465926015209/0001214659-26-015209-index.htm
-- Linus Biotechnology Inc. reports $4.0M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1918153/000191815326000001/0001918153-26-000001-index.htm
-- Balosmark, Inc. reports $2.9M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2168397/000208061226000072/0002080612-26-000072-index.htm
-- Inbox Health Corp. reports $2.0M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/1693862/000169386226000002/0001693862-26-000002-index.htm
-- AJNA BioSciences PBC reports $2.5M sold in a mixed equity and debt (money): https://www.sec.gov/Archives/edgar/data/1900590/000190059026000004/0001900590-26-000004-index.htm
-- Bionano Genomics, Inc. reports $25.0M sold in a public-company private placement (money): https://www.sec.gov/Archives/edgar/data/1411690/000141169026000064/0001411690-26-000064-index.htm
-- Pneuma Respiratory, Inc. amended its offering: $18.9M sold (other securities) (money): https://www.sec.gov/Archives/edgar/data/1701794/000093583626000669/0000935836-26-000669-index.htm
-- Biomimetics Innovations Ltd amended its offering: $4.3M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/2080802/000208080226000001/0002080802-26-000001-index.htm
-- Luminary Therapeutics, Inc. amended its offering: $3.0M sold (other securities) (money): https://www.sec.gov/Archives/edgar/data/1793860/000143774926039376/0001437749-26-039376-index.htm
-- FDA clears a2z-Head-Triage (A2z Radiology Ai, Inc.) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262771
-- FDA clears HipCheck 3D (Stryker Endoscopy) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K263215
-- FDA clears Neurophet AQUA AD Plus (Neurophet., Inc.) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262831
-- FDA clears NeuroBell Luna (NeuroBell, Ltd.) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262480
-
 
 ## Data quality
 
-49 of 49 checks passed.
+31 of 31 checks passed.
 
-Build: content id e56f009914, schema 2, generated 2026-12-22T18:00Z, workflow commit 0eac3e7. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id c0d10b4382, schema 2, generated 2026-12-23T17:56Z, workflow commit f8a1679. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
