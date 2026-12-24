@@ -1,4 +1,4 @@
-# HealthSignal, December 23, 2026
+# HealthSignal, December 24, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,34 +28,33 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record 2026-12-22; pipeline last ran 2026-12-23T17:56Z; live request ok 344 filings read, 0 unreadable
-- openFDA 510(k) clearances: newest source record 2026-12-11; pipeline last ran 2026-12-23T17:54Z; live request ok 36 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-23T17:54Z; live request ok 1709 rows read from the FDA list
+- SEC Form D daily index: newest source record 2026-12-23; pipeline last ran 2026-12-24T17:45Z; live request ok 285 filings read, 0 unreadable
+- openFDA 510(k) clearances: newest source record 2026-12-11; pipeline last ran 2026-12-24T17:44Z; live request ok 33 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-24T17:43Z; live request ok 1709 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-04T06:06Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-23T17:54Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-24T17:43Z. This does not show any source is reachable.
 
-## Today (5 records in 5 stories)
+## Today (5 records in 4 stories)
 
-1. **BioSkryb Genomics, Inc. reports $18.6M sold in a equity round** (money)
-   - BioSkryb Genomics, Inc. reports $18.6M sold in a equity round [new | official filing | equity round | no listing or SEC reporting found (not verified private)]
-     First sale 2026-12-15, filed 2026-12-22. Sold $18.6M of $30.0M offering to 33 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-12-15, filed 2026-12-22, detected 2026-12-23. Record Form D 0002170570-26-000001: https://www.sec.gov/Archives/edgar/data/2170570/000217057026000001/0002170570-26-000001-index.htm
-2. **Abscopex Inc. reports $5.3M sold in a equity round** (money)
-   - Abscopex Inc. reports $5.3M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private)]
-     First sale 2026-12-08, filed 2026-12-22. Sold $5.3M of $5.3M offering to 6 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-12-08, filed 2026-12-22, detected 2026-12-23. Record Form D 0002171246-26-000001: https://www.sec.gov/Archives/edgar/data/2171246/000217124626000001/0002171246-26-000001-index.htm
-3. **Mediar Therapeutics, Inc. amended its offering: $37.8M sold (equity round)** (money)
-   - Mediar Therapeutics, Inc. amended its offering: $37.8M sold (equity round) [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 362 days late]
-     First sale 2025-12-10, filed 2026-12-22, 362 days after the 2025-12-25 deadline. Sold $37.8M of $75.7M offering to 18 investors. Securities: equity. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2025-12-10, filed 2026-12-22, detected 2026-12-23. Record Form D 0001766784-26-000003: https://www.sec.gov/Archives/edgar/data/1766784/000176678426000003/0001766784-26-000003-index.htm
-4. **Auron Therapeutics, Inc. amended its offering: $27.3M sold (equity round)** (money)
-   - Auron Therapeutics, Inc. amended its offering: $27.3M sold (equity round) [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 719 days late]
-     First sale 2024-12-18, filed 2026-12-22, 719 days after the 2025-01-02 deadline. Sold $27.3M of $42.3M offering to 16 investors. Securities: equity. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2024-12-18, filed 2026-12-22, detected 2026-12-23. Record Form D 0001746139-26-000003: https://www.sec.gov/Archives/edgar/data/1746139/000174613926000003/0001746139-26-000003-index.htm
-5. **Haku Bio, Inc. amended its offering: $2.0M sold (other securities)** (money)
-   - Haku Bio, Inc. amended its offering: $2.0M sold (other securities) [historical | official filing | other securities | no listing or SEC reporting found (not verified private) | filed 197 days late]
-     First sale 2026-05-22, filed 2026-12-22, 197 days after the 2026-06-08 deadline. Sold $2.0M of $5.0M offering to 7 investors. Securities: other (Simple Agreement for Future Equity (SAFE)). Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-05-22, filed 2026-12-22, detected 2026-12-23. Record Form D 0002114425-26-000004: https://www.sec.gov/Archives/edgar/data/2114425/000211442526000004/0002114425-26-000004-index.htm
+1. **Kayak Therapeutics, Inc.: 2 filings for the same company** (money)
+   - Kayak Therapeutics, Inc. reports $37.7M sold in a equity round [new | official filing | equity round | no listing or SEC reporting found (not verified private)]
+     First sale 2026-12-15, filed 2026-12-23. Sold $37.7M of $38.7M offering to 143 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-12-15, filed 2026-12-23, detected 2026-12-24. Record Form D 0002088831-26-000003: https://www.sec.gov/Archives/edgar/data/2088831/000208883126000003/0002088831-26-000003-index.htm
+   - Kayak Therapeutics, Inc. amended its offering: $37.7M sold (equity round) [new | official filing | equity round | no listing or SEC reporting found (not verified private)]
+     First sale 2026-12-15, filed 2026-12-23. Sold $37.7M of $38.7M offering to 143 investors. Securities: equity. Amendment: sold was $37.7M in the earlier filing ($0 change). Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-12-15, filed 2026-12-23, detected 2026-12-24. Record Form D 0002088831-26-000004: https://www.sec.gov/Archives/edgar/data/2088831/000208883126000004/0002088831-26-000004-index.htm
+2. **Basking Biosciences, Inc. reports $15.8M sold in a other securities** (money)
+   - Basking Biosciences, Inc. reports $15.8M sold in a other securities [new | official filing | other securities | no listing or SEC reporting found (not verified private)]
+     First sale 2026-12-17, filed 2026-12-23. Sold $15.8M of $25.0M offering to 9 investors. Securities: debt, option to acquire. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-12-17, filed 2026-12-23, detected 2026-12-24. Record Form D 0001824142-26-000001: https://www.sec.gov/Archives/edgar/data/1824142/000182414226000001/0001824142-26-000001-index.htm
+3. **Continuity Biosciences, LLC reports $12.1M sold in a equity round** (money)
+   - Continuity Biosciences, LLC reports $12.1M sold in a equity round [new | official filing | equity round | no listing or SEC reporting found (not verified private)]
+     First sale 2026-12-17, filed 2026-12-23. Sold $12.1M of $25.0M offering to 16 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-12-17, filed 2026-12-23, detected 2026-12-24. Record Form D 0002029079-26-000002: https://www.sec.gov/Archives/edgar/data/2029079/000202907926000002/0002029079-26-000002-index.htm
+4. **Zenflow, Inc. reports $28.7M sold in a equity round** (money)
+   - Zenflow, Inc. reports $28.7M sold in a equity round [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 120 days late]
+     First sale 2026-08-10, filed 2026-12-23, 120 days after the 2026-08-25 deadline. Sold $28.7M of $35.0M offering to 19 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-08-10, filed 2026-12-23, detected 2026-12-24. Record Form D 0001231919-26-001776: https://www.sec.gov/Archives/edgar/data/1718715/000123191926001776/0001231919-26-001776-index.htm
 
 ## Open data-quality issues
 
@@ -72,6 +71,13 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 - [low] Public positioning (deferred to after the pilot (decision 2026-11-16)): The site root (index.html) is the earlier Canadian wastewater page, rebuilt daily by build_site.py, and does not link to HealthSignal, which lives at /briefing.html. Left unchanged for the pilot. After 2026-11-23 the direction is HealthSignal as the main offering, with the wastewater project kept as a separate archive. The GitHub repository description was set to the HealthSignal wording on 2026-11-16.
 
 ## Past week
+
+### 2026-12-23
+- BioSkryb Genomics, Inc. reports $18.6M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2170570/000217057026000001/0002170570-26-000001-index.htm
+- Abscopex Inc. reports $5.3M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2171246/000217124626000001/0002171246-26-000001-index.htm
+- Mediar Therapeutics, Inc. amended its offering: $37.8M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/1766784/000176678426000003/0001766784-26-000003-index.htm
+- Auron Therapeutics, Inc. amended its offering: $27.3M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/1746139/000174613926000003/0001746139-26-000003-index.htm
+- Haku Bio, Inc. amended its offering: $2.0M sold (other securities) (money): https://www.sec.gov/Archives/edgar/data/2114425/000211442526000004/0002114425-26-000004-index.htm
 
 ### 2026-12-22
 - Nyra Medical, Inc. reports $47.4M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1955347/000195534726000003/0001955347-26-000003-index.htm
@@ -105,18 +111,9 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 - Beckley Clinical, P.B.C. reports $8.6M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/2134887/000213488726000002/0002134887-26-000002-index.htm
 - Medley Therapeutics, Inc amended its offering: $33.2M sold (other securities) (money): https://www.sec.gov/Archives/edgar/data/1907867/000190786726000002/0001907867-26-000002-index.htm
 
-### 2026-12-16
-- Federated Biologics Inc. reports $26.8M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2130284/000213028426000003/0002130284-26-000003-index.htm
-- Soar Health Inc. reports $5.0M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1839365/000183936526000001/0001839365-26-000001-index.htm
-- Dosentrx Ltd. reports $3.2M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/2121365/000212136526000002/0002121365-26-000002-index.htm
-- Better Life Health, Inc. reports $50.0M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/2060240/000206024026000003/0002060240-26-000003-index.htm
-- Circadian Health, Inc. amended its offering: $10.9M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/2123603/000212360326000004/0002123603-26-000004-index.htm
-- Mountain View Hospital, LLC amended its offering: $7.3M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/2099108/000091228226001662/0000912282-26-001662-index.htm
-- Pantera, Inc. amended its offering: $4.5M sold (option-based (SAFE or warrant, not stated)) (money): https://www.sec.gov/Archives/edgar/data/2126768/000212676826000003/0002126768-26-000003-index.htm
-
 
 ## Data quality
 
 31 of 31 checks passed.
 
-Build: content id c0d10b4382, schema 2, generated 2026-12-23T17:56Z, workflow commit f8a1679. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id 7a558c93a6, schema 2, generated 2026-12-24T17:45Z, workflow commit d9d884a. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
