@@ -1,4 +1,4 @@
-# HealthSignal, December 24, 2026
+# HealthSignal, December 25, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,33 +28,15 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record 2026-12-23; pipeline last ran 2026-12-24T17:45Z; live request ok 285 filings read, 0 unreadable
-- openFDA 510(k) clearances: newest source record 2026-12-11; pipeline last ran 2026-12-24T17:44Z; live request ok 33 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-24T17:43Z; live request ok 1709 rows read from the FDA list
+- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-25T17:44Z; live request unproven 0 filings read, 0 unreadable; daily index not retrieved for 2026-12-24 (HTTP 403)
+- openFDA 510(k) clearances: newest source record 2026-12-11; pipeline last ran 2026-12-25T17:44Z; live request ok 31 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-25T17:44Z; live request ok 1709 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-04T06:06Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-24T17:43Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-25T17:44Z. This does not show any source is reachable.
 
-## Today (5 records in 4 stories)
+## Today (0 records in 0 stories)
 
-1. **Kayak Therapeutics, Inc.: 2 filings for the same company** (money)
-   - Kayak Therapeutics, Inc. reports $37.7M sold in a equity round [new | official filing | equity round | no listing or SEC reporting found (not verified private)]
-     First sale 2026-12-15, filed 2026-12-23. Sold $37.7M of $38.7M offering to 143 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-12-15, filed 2026-12-23, detected 2026-12-24. Record Form D 0002088831-26-000003: https://www.sec.gov/Archives/edgar/data/2088831/000208883126000003/0002088831-26-000003-index.htm
-   - Kayak Therapeutics, Inc. amended its offering: $37.7M sold (equity round) [new | official filing | equity round | no listing or SEC reporting found (not verified private)]
-     First sale 2026-12-15, filed 2026-12-23. Sold $37.7M of $38.7M offering to 143 investors. Securities: equity. Amendment: sold was $37.7M in the earlier filing ($0 change). Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-12-15, filed 2026-12-23, detected 2026-12-24. Record Form D 0002088831-26-000004: https://www.sec.gov/Archives/edgar/data/2088831/000208883126000004/0002088831-26-000004-index.htm
-2. **Basking Biosciences, Inc. reports $15.8M sold in a other securities** (money)
-   - Basking Biosciences, Inc. reports $15.8M sold in a other securities [new | official filing | other securities | no listing or SEC reporting found (not verified private)]
-     First sale 2026-12-17, filed 2026-12-23. Sold $15.8M of $25.0M offering to 9 investors. Securities: debt, option to acquire. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-12-17, filed 2026-12-23, detected 2026-12-24. Record Form D 0001824142-26-000001: https://www.sec.gov/Archives/edgar/data/1824142/000182414226000001/0001824142-26-000001-index.htm
-3. **Continuity Biosciences, LLC reports $12.1M sold in a equity round** (money)
-   - Continuity Biosciences, LLC reports $12.1M sold in a equity round [new | official filing | equity round | no listing or SEC reporting found (not verified private)]
-     First sale 2026-12-17, filed 2026-12-23. Sold $12.1M of $25.0M offering to 16 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-12-17, filed 2026-12-23, detected 2026-12-24. Record Form D 0002029079-26-000002: https://www.sec.gov/Archives/edgar/data/2029079/000202907926000002/0002029079-26-000002-index.htm
-4. **Zenflow, Inc. reports $28.7M sold in a equity round** (money)
-   - Zenflow, Inc. reports $28.7M sold in a equity round [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 120 days late]
-     First sale 2026-08-10, filed 2026-12-23, 120 days after the 2026-08-25 deadline. Sold $28.7M of $35.0M offering to 19 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-08-10, filed 2026-12-23, detected 2026-12-24. Record Form D 0001231919-26-001776: https://www.sec.gov/Archives/edgar/data/1718715/000123191926001776/0001231919-26-001776-index.htm
+No new records today.
 
 ## Open data-quality issues
 
@@ -71,6 +53,13 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 - [low] Public positioning (deferred to after the pilot (decision 2026-11-16)): The site root (index.html) is the earlier Canadian wastewater page, rebuilt daily by build_site.py, and does not link to HealthSignal, which lives at /briefing.html. Left unchanged for the pilot. After 2026-11-23 the direction is HealthSignal as the main offering, with the wastewater project kept as a separate archive. The GitHub repository description was set to the HealthSignal wording on 2026-11-16.
 
 ## Past week
+
+### 2026-12-24
+- Kayak Therapeutics, Inc. reports $37.7M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2088831/000208883126000003/0002088831-26-000003-index.htm
+- Basking Biosciences, Inc. reports $15.8M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/1824142/000182414226000001/0001824142-26-000001-index.htm
+- Continuity Biosciences, LLC reports $12.1M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2029079/000202907926000002/0002029079-26-000002-index.htm
+- Zenflow, Inc. reports $28.7M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1718715/000123191926001776/0001231919-26-001776-index.htm
+- Kayak Therapeutics, Inc. amended its offering: $37.7M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/2088831/000208883126000004/0002088831-26-000004-index.htm
 
 ### 2026-12-23
 - BioSkryb Genomics, Inc. reports $18.6M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2170570/000217057026000001/0002170570-26-000001-index.htm
@@ -106,14 +95,9 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 - Avvio Medical, Inc. amended its offering: $28.0M sold (other securities) (money): https://www.sec.gov/Archives/edgar/data/1672651/000167265126000001/0001672651-26-000001-index.htm
 - SYNDEVRX INC amended its offering: $13.0M sold (debt financing) (money): https://www.sec.gov/Archives/edgar/data/1455364/000145536426000001/0001455364-26-000001-index.htm
 
-### 2026-12-17
-- Klothea Bio, Inc. reports $9.9M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/2042705/000204270526000008/0002042705-26-000008-index.htm
-- Beckley Clinical, P.B.C. reports $8.6M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/2134887/000213488726000002/0002134887-26-000002-index.htm
-- Medley Therapeutics, Inc amended its offering: $33.2M sold (other securities) (money): https://www.sec.gov/Archives/edgar/data/1907867/000190786726000002/0001907867-26-000002-index.htm
-
 
 ## Data quality
 
-31 of 31 checks passed.
+1 of 1 checks passed.
 
-Build: content id 7a558c93a6, schema 2, generated 2026-12-24T17:45Z, workflow commit d9d884a. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id 141028c543, schema 2, generated 2026-12-25T17:44Z, workflow commit b30142b. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
