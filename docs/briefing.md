@@ -1,4 +1,4 @@
-# HealthSignal, December 25, 2026
+# HealthSignal, December 26, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,11 +28,11 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-25T17:44Z; live request unproven 0 filings read, 0 unreadable; daily index not retrieved for 2026-12-24 (HTTP 403)
-- openFDA 510(k) clearances: newest source record 2026-12-11; pipeline last ran 2026-12-25T17:44Z; live request ok 31 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-25T17:44Z; live request ok 1709 rows read from the FDA list
+- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-26T16:52Z; live request unproven 0 filings read, 0 unreadable; daily index not retrieved for 2026-12-24 (HTTP 403)
+- openFDA 510(k) clearances: newest source record 2026-12-11; pipeline last ran 2026-12-26T16:52Z; live request ok 28 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-26T16:52Z; live request ok 1709 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-04T06:06Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-25T17:44Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-26T16:52Z. This does not show any source is reachable.
 
 ## Today (0 records in 0 stories)
 
@@ -89,15 +89,9 @@ No new records today.
 - MetaVia Inc. reports $5.0M sold in a public-company private placement (money): https://www.sec.gov/Archives/edgar/data/1638287/000208061226000078/0002080612-26-000078-index.htm
 - EdenRoc Sciences LLC amended its offering: $20.4M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/1685567/000168556726000002/0001685567-26-000002-index.htm
 
-### 2026-12-18
-- VDYNE, INC. reports $105.1M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1758658/000175865826000003/0001758658-26-000003-index.htm
-- SPECIFIC BIOLOGICS INC reports $3.7M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2168693/000153949726003354/0001539497-26-003354-index.htm
-- Avvio Medical, Inc. amended its offering: $28.0M sold (other securities) (money): https://www.sec.gov/Archives/edgar/data/1672651/000167265126000001/0001672651-26-000001-index.htm
-- SYNDEVRX INC amended its offering: $13.0M sold (debt financing) (money): https://www.sec.gov/Archives/edgar/data/1455364/000145536426000001/0001455364-26-000001-index.htm
-
 
 ## Data quality
 
 1 of 1 checks passed.
 
-Build: content id 141028c543, schema 2, generated 2026-12-25T17:44Z, workflow commit b30142b. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id 141028c543, schema 2, generated 2026-12-26T16:52Z, workflow commit 585cc36. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
