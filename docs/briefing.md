@@ -1,4 +1,4 @@
-# HealthSignal, December 26, 2026
+# HealthSignal, December 27, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,11 +28,11 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-26T16:52Z; live request unproven 0 filings read, 0 unreadable; daily index not retrieved for 2026-12-24 (HTTP 403)
-- openFDA 510(k) clearances: newest source record 2026-12-11; pipeline last ran 2026-12-26T16:52Z; live request ok 28 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-26T16:52Z; live request ok 1709 rows read from the FDA list
+- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-27T17:24Z; live request unproven 0 filings read, 0 unreadable; daily index not retrieved for 2026-12-24 (HTTP 403)
+- openFDA 510(k) clearances: newest source record 2026-12-11; pipeline last ran 2026-12-27T17:24Z; live request ok 28 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-27T17:24Z; live request ok 1709 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-04T06:06Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-26T16:52Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-27T17:24Z. This does not show any source is reachable.
 
 ## Today (0 records in 0 stories)
 
@@ -81,17 +81,9 @@ No new records today.
 - FDA clears The Heart Rate and Respiratory Measurement of FaceHeart Vitals Software Development Kit (… (FaceHeart Corporation) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260395
 - FDA clears ClearRead CT Aorta (Riverain Technologies, Inc.) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262261
 
-### 2026-12-19
-- Rythm Health, Inc. reports $61.6M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2069950/000112329226001703/0001123292-26-001703-index.htm
-- QurAlis Corp reports $41.0M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/1811817/000092963826004746/0000929638-26-004746-index.htm
-- EdenRoc Sciences LLC reports $9.0M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1685567/000168556726000003/0001685567-26-000003-index.htm
-- Brave Health, Inc. reports $6.1M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1951717/000149315226057372/0001493152-26-057372-index.htm
-- MetaVia Inc. reports $5.0M sold in a public-company private placement (money): https://www.sec.gov/Archives/edgar/data/1638287/000208061226000078/0002080612-26-000078-index.htm
-- EdenRoc Sciences LLC amended its offering: $20.4M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/1685567/000168556726000002/0001685567-26-000002-index.htm
-
 
 ## Data quality
 
 1 of 1 checks passed.
 
-Build: content id 141028c543, schema 2, generated 2026-12-26T16:52Z, workflow commit 585cc36. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id 141028c543, schema 2, generated 2026-12-27T17:24Z, workflow commit 69bc961. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
