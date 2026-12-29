@@ -1,8 +1,8 @@
 {
  "title": "HealthSignal",
  "schema_version": 2,
- "generated_utc": "2026-12-28T21:30Z",
- "date": "2026-12-28",
+ "generated_utc": "2026-12-29T18:52Z",
+ "date": "2026-12-29",
  "method": {
   "what_this_is": "HealthSignal is a source-linked healthcare technology intelligence briefing for founders, operators and people interested in the future of medicine. It is designed from a Canadian perspective and is US-first: current coverage is FDA clearances of AI-enabled medical devices and private financings by healthcare companies from SEC Form D filings, both US sources. It does not yet cover Canadian regulatory or financing data. Every record links to an official source. Facts come from those records. Analysis is written by a reviewer and labelled as interpretation. Nothing here is investment or legal advice.",
   "evidence_classes": {
@@ -39,11 +39,11 @@
   ]
  },
  "build": {
-  "generated_utc": "2026-12-28T21:30Z",
+  "generated_utc": "2026-12-29T18:52Z",
   "schema_version": 2,
-  "records_today": 0,
-  "content_id": "141028c543",
-  "workflow_commit": "c60dc11"
+  "records_today": 3,
+  "content_id": "16ca76baf1",
+  "workflow_commit": "73fe57a"
  },
  "source_freshness": {
   "fda_510k_summaries": {
@@ -61,27 +61,27 @@
    "verdict": "access_restriction"
   },
   "fda_ai_device_list": {
-   "checked_at": "2026-12-28T21:30Z",
+   "checked_at": "2026-12-29T18:50Z",
    "devices": 1709,
    "latest_decision_date": "2026-09-30",
    "live": "ok",
    "live_detail": "1709 rows read from the FDA list"
   },
   "openfda_510k": {
-   "checked_at": "2026-12-28T21:30Z",
+   "checked_at": "2026-12-29T18:50Z",
    "errors": 0,
-   "fetched": 26,
+   "fetched": 25,
    "latest_decision_date": "2026-12-11",
    "live": "ok",
-   "live_detail": "26 clearances returned by the API"
+   "live_detail": "25 clearances returned by the API"
   },
   "sec_form_d": {
-   "checked_at": "2026-12-28T21:30Z",
-   "filings_read": 0,
-   "items": 0,
-   "latest_index_date": null,
-   "live": "unproven",
-   "live_detail": "0 filings read, 0 unreadable; daily index not retrieved for 2026-12-24 (HTTP 403)",
+   "checked_at": "2026-12-29T18:52Z",
+   "filings_read": 340,
+   "items": 3,
+   "latest_index_date": "2026-12-28",
+   "live": "degraded",
+   "live_detail": "340 filings read, 0 unreadable; daily index not retrieved for 2026-12-24 (HTTP 403)",
    "unreadable": 0
   }
  },
@@ -92,12 +92,12 @@
    "failures": 0,
    "errors": 0,
    "passed": 70,
-   "ran_at": "2026-12-28T21:30Z"
+   "ran_at": "2026-12-29T18:50Z"
   },
   "note": "Fixture tests use reconstructed records and no network. They do not show a source is reachable. See live in source_freshness."
  },
  "data_quality": {
-  "checks_run": 1,
+  "checks_run": 19,
   "issues": [],
   "open_issues": [
    {
@@ -191,10 +191,280 @@
   ]
  },
  "today": {
-  "count": 0,
-  "story_count": 0,
-  "stories": [],
-  "items": [],
+  "count": 3,
+  "story_count": 3,
+  "stories": [
+   {
+    "rank": 1,
+    "shown_on_page": true,
+    "company_id": "cik:0001782226",
+    "section": "money",
+    "headline": "i2O Therapeutics, Inc. reports $5.6M sold in a other securities",
+    "analysis": null,
+    "records": [
+     {
+      "section": "money",
+      "headline": "i2O Therapeutics, Inc. reports $5.6M sold in a other securities",
+      "detail": "First sale 2026-12-15, filed 2026-12-28. Sold $5.6M of $25.0M offering to 4 investors. Securities: debt, option to acquire. Ownership: no listing or SEC reporting found (not verified private).",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1782226/000178222626000005/0001782226-26-000005-index.htm",
+      "event_date": "2026-12-15",
+      "key": "formd:0001782226-26-000005",
+      "filing_date": "2026-12-28",
+      "signed_date": null,
+      "published_date": "2026-12-28",
+      "first_detected": "2026-12-29",
+      "why": null,
+      "watch": null,
+      "company_id": "cik:0001782226",
+      "company": "i2O Therapeutics, Inc.",
+      "category": "other securities",
+      "ownership": "no listing or SEC reporting found (not verified private)",
+      "kind": "new offering",
+      "amount": 5599081.0,
+      "offering": 25000000.0,
+      "remaining": 19400919.0,
+      "investors": 4.0,
+      "industry": "Biotechnology",
+      "security_types": [
+       "debt",
+       "option to acquire"
+      ],
+      "late_days": 0,
+      "deadline": "2026-12-30",
+      "entity_type": "Corporation",
+      "jurisdiction": "DELAWARE",
+      "state": "MASSACHUSETTS",
+      "previous_accession": null,
+      "source": "SEC Form D",
+      "form": "D",
+      "accession": "0001782226-26-000005",
+      "evidence": "official filing",
+      "recency": "new"
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "shown_on_page": true,
+    "company_id": "cik:0002172205",
+    "section": "money",
+    "headline": "Substrate Biotechnologies Inc. reports $38.4M sold in a equity round",
+    "analysis": null,
+    "records": [
+     {
+      "section": "money",
+      "headline": "Substrate Biotechnologies Inc. reports $38.4M sold in a equity round",
+      "detail": "First sale 2026-12-11, filed 2026-12-28. Sold $38.4M of $38.4M offering to 15 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2172205/000217220526000001/0002172205-26-000001-index.htm",
+      "event_date": "2026-12-11",
+      "key": "formd:0002172205-26-000001",
+      "filing_date": "2026-12-28",
+      "signed_date": null,
+      "published_date": "2026-12-28",
+      "first_detected": "2026-12-29",
+      "why": null,
+      "watch": null,
+      "company_id": "cik:0002172205",
+      "company": "Substrate Biotechnologies Inc.",
+      "category": "equity round",
+      "ownership": "no listing or SEC reporting found (not verified private)",
+      "kind": "new offering",
+      "amount": 38414214.0,
+      "offering": 38414214.0,
+      "remaining": 0.0,
+      "investors": 15.0,
+      "industry": "Biotechnology",
+      "security_types": [
+       "equity"
+      ],
+      "late_days": 0,
+      "deadline": "2026-12-28",
+      "entity_type": "Corporation",
+      "jurisdiction": "DELAWARE",
+      "state": "UNITED KINGDOM",
+      "previous_accession": null,
+      "source": "SEC Form D",
+      "form": "D",
+      "accession": "0002172205-26-000001",
+      "evidence": "official filing",
+      "recency": "recent"
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "shown_on_page": true,
+    "company_id": "cik:0001976619",
+    "section": "money",
+    "headline": "CURADEL SURGICAL INNOVATIONS, INC. amended its offering: $56.8M sold (other securities)",
+    "analysis": null,
+    "records": [
+     {
+      "section": "money",
+      "headline": "CURADEL SURGICAL INNOVATIONS, INC. amended its offering: $56.8M sold (other securities)",
+      "detail": "First sale 2026-09-18, filed 2026-12-28, 84 days after the 2026-10-05 deadline. Sold $56.8M of $60.0M offering to 47 investors. Securities: equity, other (Convertible Notes converting into equity.). Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1976619/000197661926000002/0001976619-26-000002-index.htm",
+      "event_date": "2026-09-18",
+      "key": "formd:0001976619-26-000002",
+      "filing_date": "2026-12-28",
+      "signed_date": null,
+      "published_date": "2026-12-28",
+      "first_detected": "2026-12-29",
+      "why": null,
+      "watch": null,
+      "company_id": "cik:0001976619",
+      "company": "CURADEL SURGICAL INNOVATIONS, INC.",
+      "category": "other securities",
+      "ownership": "no listing or SEC reporting found (not verified private)",
+      "kind": "update",
+      "amount": 56773982.0,
+      "offering": 60000000.0,
+      "remaining": 3226018.0,
+      "investors": 47.0,
+      "industry": "Biotechnology",
+      "security_types": [
+       "equity",
+       "other (Convertible Notes converting into equity.)"
+      ],
+      "late_days": 84,
+      "deadline": "2026-10-05",
+      "entity_type": "Corporation",
+      "jurisdiction": "DELAWARE",
+      "state": "FLORIDA",
+      "previous_accession": "0001976619-26-000001",
+      "source": "SEC Form D",
+      "form": "D/A",
+      "accession": "0001976619-26-000002",
+      "evidence": "official filing",
+      "recency": "historical"
+     }
+    ]
+   }
+  ],
+  "items": [
+   {
+    "section": "money",
+    "headline": "i2O Therapeutics, Inc. reports $5.6M sold in a other securities",
+    "detail": "First sale 2026-12-15, filed 2026-12-28. Sold $5.6M of $25.0M offering to 4 investors. Securities: debt, option to acquire. Ownership: no listing or SEC reporting found (not verified private).",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1782226/000178222626000005/0001782226-26-000005-index.htm",
+    "event_date": "2026-12-15",
+    "key": "formd:0001782226-26-000005",
+    "filing_date": "2026-12-28",
+    "signed_date": null,
+    "published_date": "2026-12-28",
+    "first_detected": "2026-12-29",
+    "why": null,
+    "watch": null,
+    "company_id": "cik:0001782226",
+    "company": "i2O Therapeutics, Inc.",
+    "category": "other securities",
+    "ownership": "no listing or SEC reporting found (not verified private)",
+    "kind": "new offering",
+    "amount": 5599081.0,
+    "offering": 25000000.0,
+    "remaining": 19400919.0,
+    "investors": 4.0,
+    "industry": "Biotechnology",
+    "security_types": [
+     "debt",
+     "option to acquire"
+    ],
+    "late_days": 0,
+    "deadline": "2026-12-30",
+    "entity_type": "Corporation",
+    "jurisdiction": "DELAWARE",
+    "state": "MASSACHUSETTS",
+    "previous_accession": null,
+    "source": "SEC Form D",
+    "form": "D",
+    "accession": "0001782226-26-000005",
+    "evidence": "official filing",
+    "recency": "new",
+    "rank": 1,
+    "shown_on_page": true
+   },
+   {
+    "section": "money",
+    "headline": "Substrate Biotechnologies Inc. reports $38.4M sold in a equity round",
+    "detail": "First sale 2026-12-11, filed 2026-12-28. Sold $38.4M of $38.4M offering to 15 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2172205/000217220526000001/0002172205-26-000001-index.htm",
+    "event_date": "2026-12-11",
+    "key": "formd:0002172205-26-000001",
+    "filing_date": "2026-12-28",
+    "signed_date": null,
+    "published_date": "2026-12-28",
+    "first_detected": "2026-12-29",
+    "why": null,
+    "watch": null,
+    "company_id": "cik:0002172205",
+    "company": "Substrate Biotechnologies Inc.",
+    "category": "equity round",
+    "ownership": "no listing or SEC reporting found (not verified private)",
+    "kind": "new offering",
+    "amount": 38414214.0,
+    "offering": 38414214.0,
+    "remaining": 0.0,
+    "investors": 15.0,
+    "industry": "Biotechnology",
+    "security_types": [
+     "equity"
+    ],
+    "late_days": 0,
+    "deadline": "2026-12-28",
+    "entity_type": "Corporation",
+    "jurisdiction": "DELAWARE",
+    "state": "UNITED KINGDOM",
+    "previous_accession": null,
+    "source": "SEC Form D",
+    "form": "D",
+    "accession": "0002172205-26-000001",
+    "evidence": "official filing",
+    "recency": "recent",
+    "rank": 2,
+    "shown_on_page": true
+   },
+   {
+    "section": "money",
+    "headline": "CURADEL SURGICAL INNOVATIONS, INC. amended its offering: $56.8M sold (other securities)",
+    "detail": "First sale 2026-09-18, filed 2026-12-28, 84 days after the 2026-10-05 deadline. Sold $56.8M of $60.0M offering to 47 investors. Securities: equity, other (Convertible Notes converting into equity.). Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1976619/000197661926000002/0001976619-26-000002-index.htm",
+    "event_date": "2026-09-18",
+    "key": "formd:0001976619-26-000002",
+    "filing_date": "2026-12-28",
+    "signed_date": null,
+    "published_date": "2026-12-28",
+    "first_detected": "2026-12-29",
+    "why": null,
+    "watch": null,
+    "company_id": "cik:0001976619",
+    "company": "CURADEL SURGICAL INNOVATIONS, INC.",
+    "category": "other securities",
+    "ownership": "no listing or SEC reporting found (not verified private)",
+    "kind": "update",
+    "amount": 56773982.0,
+    "offering": 60000000.0,
+    "remaining": 3226018.0,
+    "investors": 47.0,
+    "industry": "Biotechnology",
+    "security_types": [
+     "equity",
+     "other (Convertible Notes converting into equity.)"
+    ],
+    "late_days": 84,
+    "deadline": "2026-10-05",
+    "entity_type": "Corporation",
+    "jurisdiction": "DELAWARE",
+    "state": "FLORIDA",
+    "previous_accession": "0001976619-26-000001",
+    "source": "SEC Form D",
+    "form": "D/A",
+    "accession": "0001976619-26-000002",
+    "evidence": "official filing",
+    "recency": "historical",
+    "rank": 3,
+    "shown_on_page": true
+   }
+  ],
   "updated_records": []
  },
  "past_week": [

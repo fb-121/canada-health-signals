@@ -1,4 +1,4 @@
-# HealthSignal, December 28, 2026
+# HealthSignal, December 29, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,15 +28,26 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-28T21:30Z; live request unproven 0 filings read, 0 unreadable; daily index not retrieved for 2026-12-24 (HTTP 403)
-- openFDA 510(k) clearances: newest source record 2026-12-11; pipeline last ran 2026-12-28T21:30Z; live request ok 26 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-28T21:30Z; live request ok 1709 rows read from the FDA list
+- SEC Form D daily index: newest source record 2026-12-28; pipeline last ran 2026-12-29T18:52Z; live request degraded 340 filings read, 0 unreadable; daily index not retrieved for 2026-12-24 (HTTP 403)
+- openFDA 510(k) clearances: newest source record 2026-12-11; pipeline last ran 2026-12-29T18:50Z; live request ok 25 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-29T18:50Z; live request ok 1709 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-04T06:06Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-28T21:30Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-29T18:50Z. This does not show any source is reachable.
 
-## Today (0 records in 0 stories)
+## Today (3 records in 3 stories)
 
-No new records today.
+1. **i2O Therapeutics, Inc. reports $5.6M sold in a other securities** (money)
+   - i2O Therapeutics, Inc. reports $5.6M sold in a other securities [new | official filing | other securities | no listing or SEC reporting found (not verified private)]
+     First sale 2026-12-15, filed 2026-12-28. Sold $5.6M of $25.0M offering to 4 investors. Securities: debt, option to acquire. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-12-15, filed 2026-12-28, detected 2026-12-29. Record Form D 0001782226-26-000005: https://www.sec.gov/Archives/edgar/data/1782226/000178222626000005/0001782226-26-000005-index.htm
+2. **Substrate Biotechnologies Inc. reports $38.4M sold in a equity round** (money)
+   - Substrate Biotechnologies Inc. reports $38.4M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private)]
+     First sale 2026-12-11, filed 2026-12-28. Sold $38.4M of $38.4M offering to 15 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-12-11, filed 2026-12-28, detected 2026-12-29. Record Form D 0002172205-26-000001: https://www.sec.gov/Archives/edgar/data/2172205/000217220526000001/0002172205-26-000001-index.htm
+3. **CURADEL SURGICAL INNOVATIONS, INC. amended its offering: $56.8M sold (other securities)** (money)
+   - CURADEL SURGICAL INNOVATIONS, INC. amended its offering: $56.8M sold (other securities) [historical | official filing | other securities | no listing or SEC reporting found (not verified private) | filed 84 days late]
+     First sale 2026-09-18, filed 2026-12-28, 84 days after the 2026-10-05 deadline. Sold $56.8M of $60.0M offering to 47 investors. Securities: equity, other (Convertible Notes converting into equity.). Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-09-18, filed 2026-12-28, detected 2026-12-29. Record Form D 0001976619-26-000002: https://www.sec.gov/Archives/edgar/data/1976619/000197661926000002/0001976619-26-000002-index.htm
 
 ## Open data-quality issues
 
@@ -84,6 +95,6 @@ No new records today.
 
 ## Data quality
 
-1 of 1 checks passed.
+19 of 19 checks passed.
 
-Build: content id 141028c543, schema 2, generated 2026-12-28T21:30Z, workflow commit c60dc11. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id 16ca76baf1, schema 2, generated 2026-12-29T18:52Z, workflow commit 73fe57a. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
