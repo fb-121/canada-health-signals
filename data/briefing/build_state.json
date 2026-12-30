@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "run_utc": "2026-12-29T18:52Z",
- "run_url": "https://github.com/fb-121/canada-health-signals/actions/runs/52589639153",
+ "run_utc": "2026-12-30T18:27Z",
+ "run_url": "https://github.com/fb-121/canada-health-signals/actions/runs/52812731856",
  "critical": {
   "tests": "success",
   "build": "success"
@@ -17,7 +17,7 @@
  "optional_failed": [],
  "published": {
   "is_current": true,
-  "generated_utc": "2026-12-29T18:52Z",
-  "content_id": "16ca76baf1"
+  "generated_utc": "2026-12-30T18:27Z",
+  "content_id": "d7ba90bc95"
  }
 }

@@ -1,4 +1,4 @@
-# HealthSignal, December 29, 2026
+# HealthSignal, December 30, 2026
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,26 +28,15 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record 2026-12-28; pipeline last ran 2026-12-29T18:52Z; live request degraded 340 filings read, 0 unreadable; daily index not retrieved for 2026-12-24 (HTTP 403)
-- openFDA 510(k) clearances: newest source record 2026-12-11; pipeline last ran 2026-12-29T18:50Z; live request ok 25 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-29T18:50Z; live request ok 1709 rows read from the FDA list
+- SEC Form D daily index: newest source record n/a; pipeline last ran 2026-12-30T18:27Z; live request unproven 0 filings read, 0 unreadable; daily index not retrieved for 2026-12-24 (HTTP 403), 2026-12-29 (HTTP 403)
+- openFDA 510(k) clearances: newest source record 2026-12-11; pipeline last ran 2026-12-30T18:27Z; live request ok 24 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-30T18:27Z; live request ok 1709 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-04T06:06Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-29T18:50Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2026-12-30T18:27Z. This does not show any source is reachable.
 
-## Today (3 records in 3 stories)
+## Today (0 records in 0 stories)
 
-1. **i2O Therapeutics, Inc. reports $5.6M sold in a other securities** (money)
-   - i2O Therapeutics, Inc. reports $5.6M sold in a other securities [new | official filing | other securities | no listing or SEC reporting found (not verified private)]
-     First sale 2026-12-15, filed 2026-12-28. Sold $5.6M of $25.0M offering to 4 investors. Securities: debt, option to acquire. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-12-15, filed 2026-12-28, detected 2026-12-29. Record Form D 0001782226-26-000005: https://www.sec.gov/Archives/edgar/data/1782226/000178222626000005/0001782226-26-000005-index.htm
-2. **Substrate Biotechnologies Inc. reports $38.4M sold in a equity round** (money)
-   - Substrate Biotechnologies Inc. reports $38.4M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private)]
-     First sale 2026-12-11, filed 2026-12-28. Sold $38.4M of $38.4M offering to 15 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-12-11, filed 2026-12-28, detected 2026-12-29. Record Form D 0002172205-26-000001: https://www.sec.gov/Archives/edgar/data/2172205/000217220526000001/0002172205-26-000001-index.htm
-3. **CURADEL SURGICAL INNOVATIONS, INC. amended its offering: $56.8M sold (other securities)** (money)
-   - CURADEL SURGICAL INNOVATIONS, INC. amended its offering: $56.8M sold (other securities) [historical | official filing | other securities | no listing or SEC reporting found (not verified private) | filed 84 days late]
-     First sale 2026-09-18, filed 2026-12-28, 84 days after the 2026-10-05 deadline. Sold $56.8M of $60.0M offering to 47 investors. Securities: equity, other (Convertible Notes converting into equity.). Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-09-18, filed 2026-12-28, detected 2026-12-29. Record Form D 0001976619-26-000002: https://www.sec.gov/Archives/edgar/data/1976619/000197661926000002/0001976619-26-000002-index.htm
+No new records today.
 
 ## Open data-quality issues
 
@@ -65,6 +54,11 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 
 ## Past week
 
+### 2026-12-29
+- i2O Therapeutics, Inc. reports $5.6M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/1782226/000178222626000005/0001782226-26-000005-index.htm
+- Substrate Biotechnologies Inc. reports $38.4M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2172205/000217220526000001/0002172205-26-000001-index.htm
+- CURADEL SURGICAL INNOVATIONS, INC. amended its offering: $56.8M sold (other securities) (money): https://www.sec.gov/Archives/edgar/data/1976619/000197661926000002/0001976619-26-000002-index.htm
+
 ### 2026-12-24
 - Kayak Therapeutics, Inc. reports $37.7M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2088831/000208883126000003/0002088831-26-000003-index.htm
 - Basking Biosciences, Inc. reports $15.8M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/1824142/000182414226000001/0001824142-26-000001-index.htm
@@ -79,22 +73,9 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 - Auron Therapeutics, Inc. amended its offering: $27.3M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/1746139/000174613926000003/0001746139-26-000003-index.htm
 - Haku Bio, Inc. amended its offering: $2.0M sold (other securities) (money): https://www.sec.gov/Archives/edgar/data/2114425/000211442526000004/0002114425-26-000004-index.htm
 
-### 2026-12-22
-- Nyra Medical, Inc. reports $47.4M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1955347/000195534726000003/0001955347-26-000003-index.htm
-- Huxley Medical, Inc. amended its offering: $11.7M sold (debt financing) (money): https://www.sec.gov/Archives/edgar/data/1869701/000186970126000005/0001869701-26-000005-index.htm
-- FDA clears a2z-Chest-Triage (A2z Radiology Ai, Inc.) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262768
-- FDA clears Orion CXR PleuraScan Triage (v1.0) (mlHealth 360, Inc.) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261577
-- FDA clears Rebrain Software Suite (v1) (Rebrain, Sas) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262577
-- FDA clears NavIQ Software (Akura Medical, Inc.) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261972
-- FDA clears ellumenate lung check (1.0) (Ellumen, Inc.) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261460
-- FDA clears OB Access (GE Medical Systems Ultrasound & Primary Care Diagnostics, LLC) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262914
-- FDA clears Rapid ICHq (iSchemaview) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262930
-- FDA clears The Heart Rate and Respiratory Measurement of FaceHeart Vitals Software Development Kit (… (FaceHeart Corporation) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260395
-- FDA clears ClearRead CT Aorta (Riverain Technologies, Inc.) (rules): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262261
-
 
 ## Data quality
 
-19 of 19 checks passed.
+1 of 1 checks passed.
 
-Build: content id 16ca76baf1, schema 2, generated 2026-12-29T18:52Z, workflow commit 73fe57a. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id d7ba90bc95, schema 2, generated 2026-12-30T18:27Z, workflow commit 213741e. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
