@@ -1,0 +1,15 @@
+{
+ "cik": "0001585608",
+ "exchanges": [
+  "Nasdaq"
+ ],
+ "fetched": "2026-12-31",
+ "files_periodic_reports": true,
+ "name": "Jaguar Health, Inc.",
+ "sic": "2834",
+ "sic_description": "Pharmaceutical Preparations",
+ "state_of_incorporation": "DE",
+ "tickers": [
+  "JAGX"
+ ]
+}
