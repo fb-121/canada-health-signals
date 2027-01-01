@@ -14,27 +14,27 @@
   "verdict": "access_restriction"
  },
  "fda_ai_device_list": {
-  "checked_at": "2026-12-31T18:44Z",
+  "checked_at": "2027-01-01T18:52Z",
   "devices": 1709,
   "latest_decision_date": "2026-09-30",
   "live": "ok",
   "live_detail": "1709 rows read from the FDA list"
  },
  "openfda_510k": {
-  "checked_at": "2026-12-31T18:44Z",
+  "checked_at": "2027-01-01T18:52Z",
   "errors": 0,
-  "fetched": 23,
+  "fetched": 22,
   "latest_decision_date": "2026-12-11",
   "live": "ok",
-  "live_detail": "23 clearances returned by the API"
+  "live_detail": "22 clearances returned by the API"
  },
  "sec_form_d": {
-  "checked_at": "2026-12-31T18:47Z",
-  "filings_read": 641,
-  "items": 7,
-  "latest_index_date": "2026-12-30",
-  "live": "degraded",
-  "live_detail": "641 filings read, 0 unreadable; daily index not retrieved for 2026-12-24 (HTTP 403)",
+  "checked_at": "2027-01-01T18:53Z",
+  "filings_read": 239,
+  "items": 5,
+  "latest_index_date": "2026-12-31",
+  "live": "ok",
+  "live_detail": "239 filings read, 0 unreadable",
   "unreadable": 0
  }
 }

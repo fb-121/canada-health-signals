@@ -1,4 +1,4 @@
-# HealthSignal, December 31, 2026
+# HealthSignal, January 1, 2027
 
 North American Healthcare Technology Intelligence. US-first, Canada-aware.
 
@@ -28,42 +28,34 @@ HealthSignal is a source-linked healthcare technology intelligence briefing for 
 
 Source data freshness (newest record) and pipeline freshness (last run) are separate. Live is whether the request worked.
 
-- SEC Form D daily index: newest source record 2026-12-30; pipeline last ran 2026-12-31T18:47Z; live request degraded 641 filings read, 0 unreadable; daily index not retrieved for 2026-12-24 (HTTP 403)
-- openFDA 510(k) clearances: newest source record 2026-12-11; pipeline last ran 2026-12-31T18:44Z; live request ok 23 clearances returned by the API
-- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2026-12-31T18:44Z; live request ok 1709 rows read from the FDA list
+- SEC Form D daily index: newest source record 2026-12-31; pipeline last ran 2027-01-01T18:53Z; live request ok 239 filings read, 0 unreadable
+- openFDA 510(k) clearances: newest source record 2026-12-11; pipeline last ran 2027-01-01T18:52Z; live request ok 22 clearances returned by the API
+- FDA AI-enabled device list: newest source record 2026-09-30; pipeline last ran 2027-01-01T18:52Z; live request ok 1709 rows read from the FDA list
 - FDA 510(k) summaries: newest source record n/a; pipeline last ran 2026-12-04T06:06Z; live request blocked FDA redirects scripts to an abuse-detection page; automated reading off, manual review in use
-- Fixture unit tests (no network): 70 of 70 passed at 2026-12-31T18:44Z. This does not show any source is reachable.
+- Fixture unit tests (no network): 70 of 70 passed at 2027-01-01T18:52Z. This does not show any source is reachable.
 
-## Today (7 records in 7 stories)
+## Today (5 records in 5 stories)
 
-1. **Tesa Medical, Inc. reports $4.2M sold in a equity round** (money)
-   - Tesa Medical, Inc. reports $4.2M sold in a equity round [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 134 days late]
-     First sale 2026-07-31, filed 2026-12-29, 134 days after the 2026-08-17 deadline. Sold $4.2M of $8.1M offering to 91 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2026-07-31, filed 2026-12-29, detected 2026-12-31. Record Form D 0002170564-26-000001: https://www.sec.gov/Archives/edgar/data/2170564/000217056426000001/0002170564-26-000001-index.htm
-2. **Jaguar Health, Inc. reports $2.0M sold in a public-company private placement** (money)
-   - Jaguar Health, Inc. reports $2.0M sold in a public-company private placement [new | official filing | public-company private placement | listed (Nasdaq: JAGX)]
-     First sale 2026-12-18, filed 2026-12-29. Sold $2.0M of $2.0M offering to 1 investors. Securities: equity, option to acquire. Ownership: listed (Nasdaq: JAGX).
-     Dates: event 2026-12-18, filed 2026-12-29, detected 2026-12-31. Record Form D 0001193125-26-513504: https://www.sec.gov/Archives/edgar/data/1585608/000119312526513504/0001193125-26-513504-index.htm
-3. **Vergent Bioscience, Inc. amended its offering: $32.5M sold (other securities)** (money)
-   - Vergent Bioscience, Inc. amended its offering: $32.5M sold (other securities) [historical | official filing | other securities | no listing or SEC reporting found (not verified private) | filed 434 days late]
-     First sale 2025-10-07, filed 2026-12-30, 434 days after the 2025-10-22 deadline. Sold $32.5M of $34.5M offering to 46 investors. Securities: equity, option to acquire. Sales commissions $100,000 to Wavecrest Securities, LLC. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2025-10-07, filed 2026-12-30, detected 2026-12-31. Record Form D 0001741495-26-000003: https://www.sec.gov/Archives/edgar/data/1741495/000174149526000003/0001741495-26-000003-index.htm
-4. **SPINEOLOGY INC amended its offering: $16.6M sold (other securities)** (money)
-   - SPINEOLOGY INC amended its offering: $16.6M sold (other securities) [historical | official filing | other securities | no listing or SEC reporting found (not verified private) | filed 401 days late]
-     First sale 2025-11-07, filed 2026-12-30, 401 days after the 2025-11-24 deadline. Sold $16.6M of $16.6M offering to 12 investors. Securities: equity, option to acquire. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2025-11-07, filed 2026-12-30, detected 2026-12-31. Record Form D 0001165842-26-000002: https://www.sec.gov/Archives/edgar/data/1165842/000116584226000002/0001165842-26-000002-index.htm
-5. **Adze Biotechnology Inc amended its offering: $9.3M sold (equity round)** (money)
-   - Adze Biotechnology Inc amended its offering: $9.3M sold (equity round) [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 1373 days late]
-     First sale 2023-03-10, filed 2026-12-29, 1373 days after the 2023-03-27 deadline. Sold $9.3M of $11.8M offering to 28 investors. Securities: equity. Amendment: sold was $9.3M in the earlier filing ($0 change). Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2023-03-10, filed 2026-12-29, detected 2026-12-31. Record Form D 0001787508-26-000002: https://www.sec.gov/Archives/edgar/data/1787508/000178750826000002/0001787508-26-000002-index.htm
-6. **Corfigo, Inc. amended its offering: $2.6M sold (equity round)** (money)
-   - Corfigo, Inc. amended its offering: $2.6M sold (equity round) [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 362 days late]
-     First sale 2025-12-17, filed 2026-12-29, 362 days after the 2026-01-01 deadline. Sold $2.6M of $3.0M offering to 10 investors. Securities: equity. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2025-12-17, filed 2026-12-29, detected 2026-12-31. Record Form D 0001437749-26-040837: https://www.sec.gov/Archives/edgar/data/1702709/000143774926040837/0001437749-26-040837-index.htm
-7. **Nocturnal Inc. amended its offering: $2.2M sold (option-based (SAFE or warrant, not stated))** (money)
-   - Nocturnal Inc. amended its offering: $2.2M sold (option-based (SAFE or warrant, not stated)) [historical | official filing | option-based (SAFE or warrant, not stated) | no listing or SEC reporting found (not verified private) | filed 446 days late]
-     First sale 2025-09-25, filed 2026-12-30, 446 days after the 2025-10-10 deadline. Sold $2.2M of $4.0M offering to 11 investors. Securities: option to acquire. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
-     Dates: event 2025-09-25, filed 2026-12-30, detected 2026-12-31. Record Form D 0002042126-26-000004: https://www.sec.gov/Archives/edgar/data/2042126/000204212626000004/0002042126-26-000004-index.htm
+1. **Mindset Medical, Inc. reports $2.9M sold in a equity round** (money)
+   - Mindset Medical, Inc. reports $2.9M sold in a equity round [recent | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 22 days late]
+     First sale 2026-11-24, filed 2026-12-31, 22 days after the 2026-12-09 deadline. Sold $2.9M of $3.5M offering to 9 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2026-11-24, filed 2026-12-31, detected 2027-01-01. Record Form D 0002016773-26-000002: https://www.sec.gov/Archives/edgar/data/2016773/000201677326000002/0002016773-26-000002-index.htm
+2. **BC3 Technologies, Inc. reports $2.4M sold in a equity round** (money)
+   - BC3 Technologies, Inc. reports $2.4M sold in a equity round [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 394 days late]
+     First sale 2025-11-17, filed 2026-12-31, 394 days after the 2025-12-02 deadline. Sold $2.4M of $3.5M offering to 34 investors. Securities: equity. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2025-11-17, filed 2026-12-31, detected 2027-01-01. Record Form D 0002026343-26-000005: https://www.sec.gov/Archives/edgar/data/2026343/000202634326000005/0002026343-26-000005-index.htm
+3. **Artificial Intelligence Medical Services, Inc. amended its offering: $6.4M sold (mixed equity and debt)** (money)
+   - Artificial Intelligence Medical Services, Inc. amended its offering: $6.4M sold (mixed equity and debt) [historical | official filing | mixed equity and debt | no listing or SEC reporting found (not verified private) | filed 1220 days late]
+     First sale 2023-08-14, filed 2026-12-31, 1220 days after the 2023-08-29 deadline. Sold $6.4M of $10.0M offering to 91 investors. Securities: equity, debt, option to acquire. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2023-08-14, filed 2026-12-31, detected 2027-01-01. Record Form D 0001846100-26-000003: https://www.sec.gov/Archives/edgar/data/1846100/000184610026000003/0001846100-26-000003-index.htm
+4. **Retropsoas Technologies, LLC amended its offering: $3.3M sold (equity round)** (money)
+   - Retropsoas Technologies, LLC amended its offering: $3.3M sold (equity round) [historical | official filing | equity round | no listing or SEC reporting found (not verified private) | filed 700 days late]
+     First sale 2025-01-15, filed 2026-12-31, 700 days after the 2025-01-30 deadline. Sold $3.3M of $3.8M offering to 50 investors. Securities: equity. Sales commissions $1,750 to Wilmington Capital Securities, LLC. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2025-01-15, filed 2026-12-31, detected 2027-01-01. Record Form D 0001798662-26-000002: https://www.sec.gov/Archives/edgar/data/1798662/000179866226000002/0001798662-26-000002-index.htm
+5. **SLAM BioTherapeutics, Inc. amended its offering: $2.0M sold (other securities)** (money)
+   - SLAM BioTherapeutics, Inc. amended its offering: $2.0M sold (other securities) [historical | official filing | other securities | no listing or SEC reporting found (not verified private) | filed 360 days late]
+     First sale 2025-12-19, filed 2026-12-31, 360 days after the 2026-01-05 deadline. Sold $2.0M of $4.0M offering to 2 investors. Securities: debt, option to acquire. Amendment to an earlier offering; the earlier amount is not in this pipeline's records. Ownership: no listing or SEC reporting found (not verified private).
+     Dates: event 2025-12-19, filed 2026-12-31, detected 2027-01-01. Record Form D 0001983523-26-000001: https://www.sec.gov/Archives/edgar/data/1983523/000198352326000001/0001983523-26-000001-index.htm
 
 ## Open data-quality issues
 
@@ -81,21 +73,23 @@ Source data freshness (newest record) and pipeline freshness (last run) are sepa
 
 ## Past week
 
+### 2026-12-31
+- Tesa Medical, Inc. reports $4.2M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2170564/000217056426000001/0002170564-26-000001-index.htm
+- Jaguar Health, Inc. reports $2.0M sold in a public-company private placement (money): https://www.sec.gov/Archives/edgar/data/1585608/000119312526513504/0001193125-26-513504-index.htm
+- Vergent Bioscience, Inc. amended its offering: $32.5M sold (other securities) (money): https://www.sec.gov/Archives/edgar/data/1741495/000174149526000003/0001741495-26-000003-index.htm
+- SPINEOLOGY INC amended its offering: $16.6M sold (other securities) (money): https://www.sec.gov/Archives/edgar/data/1165842/000116584226000002/0001165842-26-000002-index.htm
+- Adze Biotechnology Inc amended its offering: $9.3M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/1787508/000178750826000002/0001787508-26-000002-index.htm
+- Corfigo, Inc. amended its offering: $2.6M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/1702709/000143774926040837/0001437749-26-040837-index.htm
+- Nocturnal Inc. amended its offering: $2.2M sold (option-based (SAFE or warrant, not stated)) (money): https://www.sec.gov/Archives/edgar/data/2042126/000204212626000004/0002042126-26-000004-index.htm
+
 ### 2026-12-29
 - i2O Therapeutics, Inc. reports $5.6M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/1782226/000178222626000005/0001782226-26-000005-index.htm
 - Substrate Biotechnologies Inc. reports $38.4M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2172205/000217220526000001/0002172205-26-000001-index.htm
 - CURADEL SURGICAL INNOVATIONS, INC. amended its offering: $56.8M sold (other securities) (money): https://www.sec.gov/Archives/edgar/data/1976619/000197661926000002/0001976619-26-000002-index.htm
 
-### 2026-12-24
-- Kayak Therapeutics, Inc. reports $37.7M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2088831/000208883126000003/0002088831-26-000003-index.htm
-- Basking Biosciences, Inc. reports $15.8M sold in a other securities (money): https://www.sec.gov/Archives/edgar/data/1824142/000182414226000001/0001824142-26-000001-index.htm
-- Continuity Biosciences, LLC reports $12.1M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/2029079/000202907926000002/0002029079-26-000002-index.htm
-- Zenflow, Inc. reports $28.7M sold in a equity round (money): https://www.sec.gov/Archives/edgar/data/1718715/000123191926001776/0001231919-26-001776-index.htm
-- Kayak Therapeutics, Inc. amended its offering: $37.7M sold (equity round) (money): https://www.sec.gov/Archives/edgar/data/2088831/000208883126000004/0002088831-26-000004-index.htm
-
 
 ## Data quality
 
-43 of 43 checks passed.
+31 of 31 checks passed.
 
-Build: content id 3bd9a26400, schema 2, generated 2026-12-31T18:47Z, workflow commit 38d8763. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
+Build: content id ee4cbe9b3c, schema 2, generated 2027-01-01T18:53Z, workflow commit b878f58. Copies fetched through a cache can be minutes behind; compare the content id. Machine-readable version: briefing.json.
